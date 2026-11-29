@@ -702,6 +702,15 @@ public final class MainKeyboardView extends KeyboardView implements DrawingProxy
     }
 
     @Override
+    protected void onDraw(@NonNull final Canvas canvas) {
+        super.onDraw(canvas);
+        final Keyboard keyboard = getKeyboard();
+        if (keyboard != null) {
+            FlickSuggestions.INSTANCE.draw(canvas, keyboard, Settings.getValues().mColors, getPaddingLeft(), getPaddingTop());
+        }
+    }
+
+    @Override
     protected void onDrawKeyTopVisuals(@NonNull final Key key, @NonNull final Canvas canvas,
             @NonNull final Paint paint, @NonNull final KeyDrawParams params) {
         if (key.altCodeWhileTyping() && key.isEnabled()) {

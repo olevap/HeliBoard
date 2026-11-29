@@ -10,7 +10,7 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "helium314.keyboard"
+        applicationId = "olevap.tastierabb"
         minSdk = 21
         targetSdk = 37
         versionCode = 4301
@@ -22,8 +22,18 @@ android {
         proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
     }
 
+    signingConfigs {
+        create("tastierabb") {
+            storeFile = file("tastierabb.jks")
+            storePassword = "tastierabb"
+            keyAlias = "tastierabb"
+            keyPassword = "tastierabb"
+        }
+    }
+
     buildTypes {
         release {
+            signingConfig = signingConfigs.getByName("tastierabb")
             isMinifyEnabled = true
             isShrinkResources = false
             isDebuggable = false
@@ -66,7 +76,7 @@ android {
             }
             variant.outputs.forEach { output ->
                 if (output is com.android.build.api.variant.impl.VariantOutputImpl) {
-                    output.outputFileName = "HeliBoard_${defaultConfig.versionName}-${variant.buildType}.apk"
+                    output.outputFileName = "TastieraBB_${defaultConfig.versionName}-${variant.buildType}.apk"
                 }
             }
         }

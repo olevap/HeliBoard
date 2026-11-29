@@ -65,7 +65,11 @@ private constructor(val themeId: Int, @JvmField val mStyleId: Int) {
         const val THEME_PINK = "pink"
         const val THEME_SAND = "sand"
         const val THEME_VIOLETTE = "violette"
+        const val THEME_BB_DARK = "bb_dark"
+        const val THEME_BB_LIGHT = "bb_light"
         fun getAvailableDefaultColors(prefs: SharedPreferences, isNight: Boolean) = listOfNotNull(
+            THEME_BB_DARK,
+            if (!isNight) THEME_BB_LIGHT else null,
             if (!isNight) THEME_LIGHT else null, THEME_DARK,
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) THEME_DYNAMIC else null,
             if (prefs.getString(Settings.PREF_THEME_STYLE, Defaults.PREF_THEME_STYLE) == STYLE_HOLO) THEME_HOLO_WHITE else null,
@@ -152,6 +156,36 @@ private constructor(val themeId: Int, @JvmField val mStyleId: Int) {
                     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) DynamicColors(context, themeStyle, hasBorders, backgroundImage)
                     else getThemeColors(THEME_LIGHT, themeStyle, context, prefs, isNight)
                 }
+                THEME_BB_DARK -> DefaultColors(
+                    themeStyle,
+                    hasBorders,
+                    "#29A3E0".toColorInt(), // accent
+                    "#161718".toColorInt(), // background
+                    "#26282A".toColorInt(), // keys
+                    "#1E2022".toColorInt(), // functional keys
+                    "#26282A".toColorInt(), // space bar
+                    "#F2F2F2".toColorInt(), // key text
+                    "#8A8D90".toColorInt(), // hint text
+                    "#F2F2F2".toColorInt(), // suggestion text
+                    "#8A8D90".toColorInt(), // space bar text
+                    "#29A3E0".toColorInt(), // gesture
+                    keyboardBackground = backgroundImage
+                )
+                THEME_BB_LIGHT -> DefaultColors(
+                    themeStyle,
+                    hasBorders,
+                    "#0A84C6".toColorInt(),
+                    "#DADCDE".toColorInt(),
+                    "#FFFFFF".toColorInt(),
+                    "#C4C7CA".toColorInt(),
+                    "#FFFFFF".toColorInt(),
+                    "#1B1C1D".toColorInt(),
+                    "#6B6E71".toColorInt(),
+                    "#1B1C1D".toColorInt(),
+                    "#6B6E71".toColorInt(),
+                    "#0A84C6".toColorInt(),
+                    keyboardBackground = backgroundImage
+                )
                 THEME_LIGHT -> DefaultColors(
                     themeStyle,
                     hasBorders,

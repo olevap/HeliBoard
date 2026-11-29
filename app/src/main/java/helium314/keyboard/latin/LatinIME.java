@@ -45,6 +45,7 @@ import helium314.keyboard.keyboard.KeyboardId;
 import helium314.keyboard.keyboard.KeyboardLayoutSet;
 import helium314.keyboard.keyboard.KeyboardSwitcher;
 import helium314.keyboard.keyboard.MainKeyboardView;
+import helium314.keyboard.keyboard.FlickSuggestions;
 import helium314.keyboard.latin.common.ColorType;
 import helium314.keyboard.latin.common.Constants;
 import helium314.keyboard.latin.common.InputPointers;
@@ -487,6 +488,7 @@ public class LatinIME extends InputMethodService implements
     @Override
     public void onCreate() {
         mSettings.startListener();
+        FlickSuggestions.INSTANCE.setPicker(this::pickSuggestionManually);
         KeyboardIconsSet.Companion.getInstance().loadIcons(this);
         mRichImm = RichInputMethodManager.getInstance();
         AudioAndHapticFeedbackManager.init(this);
@@ -614,6 +616,7 @@ public class LatinIME extends InputMethodService implements
 
     @Override
     public void onDestroy() {
+        FlickSuggestions.INSTANCE.setPicker(null);
         mClipboardHistoryManager.onDestroy();
         mDictionaryFacilitator.closeDictionaries();
         mSettings.onDestroy();
@@ -1303,6 +1306,11 @@ public class LatinIME extends InputMethodService implements
             mainKeyboardView.showGestureFloatingPreviewText(suggestedWords, dismissGestureFloatingPreviewText);
     }
 
+    private void invalidateMainKeyboardView() {
+        final MainKeyboardView view = mKeyboardSwitcher.getMainKeyboardView();
+        if (view != null) view.invalidate();
+    }
+
     public boolean hasSuggestionStripView() {
         return null != mSuggestionStripView;
     }
@@ -1349,6 +1357,8 @@ public class LatinIME extends InputMethodService implements
         // Cache the auto-correction in accessibility code so we can speak it if the user
         // touches a key that will insert it.
         AccessibilityUtils.Companion.getInstance().setAutoCorrection(suggestedWords);
+        FlickSuggestions.INSTANCE.update(suggestedWords);
+        invalidateMainKeyboardView();
     }
 
     @Override
@@ -1388,6 +1398,8 @@ public class LatinIME extends InputMethodService implements
     // and there is a selection of text or it's the start of a line.
     @Override
     public void setNeutralSuggestionStrip() {
+        FlickSuggestions.INSTANCE.clear();
+        invalidateMainKeyboardView();
         final SettingsValues currentSettings = mSettings.getCurrent();
         if (tryShowClipboardSuggestion()) {
             // clipboard suggestion has been set

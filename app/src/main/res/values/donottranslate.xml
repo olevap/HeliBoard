@@ -70,8 +70,10 @@
     <!-- Description for Hebrew 2 subtype. -->
     <string name="subtype_hebrew_1452_2" translatable="false">%s (1452-2)</string>
 
-    <string name="english_ime_name" translatable="false">HeliBoard</string>
+    <string name="english_ime_name" translatable="false">Tastiera BB</string>
     <!-- App slogan-->
     <string name="app_slogan" translatable="false">100% FOSS keyboard, based on AOSP.</string>
 
+    <string name="theme_name_bb_dark" translatable="false">BlackBerry scuro</string>
+    <string name="theme_name_bb_light" translatable="false">BlackBerry chiaro</string>
 </resources>

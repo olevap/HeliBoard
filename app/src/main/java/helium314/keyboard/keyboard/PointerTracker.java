@@ -133,6 +133,8 @@ public final class PointerTracker implements PointerTrackerQueue.Element,
 
     // The current key where this pointer is.
     private Key mCurrentKey = null;
+    // Tastiera BB: tasto su cui è iniziato il tocco, per swipe a sinistra e flick verso l'alto
+    private Key mDownKey = null;
     // The position where the current key was recognized for the first time.
     private int mKeyX;
     private int mKeyY;
@@ -740,6 +742,7 @@ public final class PointerTracker implements PointerTrackerQueue.Element,
             mStartY = y;
             mStartTime = SystemClock.elapsedRealtime();
         }
+        mDownKey = key;
     }
 
     private void startKeySelectionByDraggingFinger(Key key) {
@@ -1064,6 +1067,32 @@ public final class PointerTracker implements PointerTrackerQueue.Element,
         cancelTrackingForAction();
     }
 
+    /**
+     * Gesti stile BlackBerry su un tasto lettera:
+     * - swipe veloce a sinistra: cancella l'ultima parola
+     * - flick verso l'alto: inserisce il suggerimento mostrato sopra il tasto
+     */
+    private boolean handleBlackBerryGesture(final Key downKey, final int x, final int y) {
+        if (downKey == null || mKeyboard == null || !mKeyboard.mId.getElement().isAlphabet()) {
+            return false;
+        }
+        final int code = downKey.getCode();
+        if (code <= 0 || !Character.isLetter(code)) {
+            return false;
+        }
+        final int dx = x - mStartX;
+        final int dy = y - mStartY;
+        final long dt = SystemClock.elapsedRealtime() - mStartTime;
+        if (dt < 700 && -dx > mKeyboard.mOccupiedWidth / 4 && abs(dy) < -dx / 2) {
+            sListener.onCodeInput(KeyCode.DELETE_WORD, Constants.NOT_A_COORDINATE, Constants.NOT_A_COORDINATE, false);
+            return true;
+        }
+        if (dt < 600 && -dy > downKey.getHeight() / 2 && abs(dx) < -dy) {
+            return FlickSuggestions.INSTANCE.pick(code);
+        }
+        return false;
+    }
+
     private void onUpEventInternal(final int x, final int y, final long eventTime) {
         sTimerProxy.cancelKeyTimersOf(this);
         final boolean isInDraggingFinger = mIsInDraggingFinger;
@@ -1123,6 +1152,12 @@ public final class PointerTracker implements PointerTrackerQueue.Element,
                 sInGesture = false;
             }
             showGestureTrail();
+            return;
+        }
+
+        final Key downKey = mDownKey;
+        mDownKey = null;
+        if (handleBlackBerryGesture(downKey, x, y)) {
             return;
         }
 
