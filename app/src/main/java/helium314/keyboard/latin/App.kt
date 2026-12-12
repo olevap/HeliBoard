@@ -28,6 +28,9 @@ class App : Application() {
         val ctx: Context = this
         DebugFlags.init(this) // needed by several other inits, so do it first
 
+        // Tastiera BB: SubtypeSettings.init usa Settings (isTablet) e in parallelo poteva trovarlo
+        // non ancora inizializzato al primo avvio (crash visto sull'emulatore), quindi va fatto prima
+        Settings.init(ctx)
         val scope = CoroutineScope(Dispatchers.Default)
         // other inits can be in parallel, except what depends on SubtypeSettings
         val jobs = listOf(
@@ -37,7 +40,6 @@ class App : Application() {
                 checkVersionUpgrade(ctx)
             },
             scope.launch { FoldableUtils.init(ctx) },
-            scope.launch { Settings.init(ctx) },
             // upgrade toolbar on every debug apk start because we may work on adding a new toolbar key
             scope.launch { if (BuildConfig.DEBUG) upgradeToolbarPrefs(prefs()) },
             scope.launch { transferOldPinnedClips(ctx) }, // todo: remove in a few months, maybe end 2026
