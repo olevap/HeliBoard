@@ -36,8 +36,12 @@ object WordProcessorCorrection {
         if (!tables.containsKey(language)) Thread { table(context.applicationContext, language) }.start()
     }
 
-    /** @return the corrected word, or null if nothing should change */
-    fun correct(context: Context, typed: String, locale: Locale): String? {
+    /**
+     * @param isKnownWord true se la parola esiste così com'è nei dizionari (es. "iOS", "mRNA"): le regole
+     *   sulle maiuscole non la toccano
+     * @return the corrected word, or null if nothing should change
+     */
+    fun correct(context: Context, typed: String, locale: Locale, isKnownWord: (String) -> Boolean): String? {
         if (typed.isEmpty() || typed.any { it.isDigit() }) return null
         val language = locale.language.lowercase(Locale.ROOT)
 
@@ -47,8 +51,8 @@ object WordProcessorCorrection {
             return applyCase(typed, replacement, locale)
         }
 
-        val letters = typed.filter { it.isLetter() }
-        if (letters.length < 3) return null
+        val letters = typed.count { it.isLetter() }
+        if (letters < 3 || !hasMixedCase(typed) || isKnownWord(typed)) return null
 
         // 2. two initial capitals: "CIao" -> "Ciao" (ma non sigle al plurale come "PCs")
         val rest = typed.substring(2)
@@ -57,12 +61,14 @@ object WordProcessorCorrection {
             return typed.substring(0, 1) + typed.substring(1).lowercase(locale)
         }
 
-        // 3. accidental caps lock: "cIAO" -> "Ciao"
-        if (typed[0].isLowerCase() && typed.drop(1).filter { it.isLetter() }.all { it.isUpperCase() }) {
+        // 3. accidental caps lock: "cIAOne" no, "cIAONE" -> "Ciaone"; parole corte come "iOS" o "eBAY" escluse
+        if (letters >= 5 && typed[0].isLowerCase() && typed.substring(1).all { !it.isLetter() || it.isUpperCase() }) {
             return typed.substring(0, 1).uppercase(locale) + typed.substring(1).lowercase(locale)
         }
         return null
     }
+
+    private fun hasMixedCase(s: String) = s.any { it.isUpperCase() } && s.any { it.isLowerCase() }
 
     private fun applyCase(typed: String, replacement: String, locale: Locale): String {
         val typedLetters = typed.filter { it.isLetter() }

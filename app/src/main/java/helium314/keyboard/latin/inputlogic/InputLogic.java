@@ -1145,7 +1145,8 @@ public final class InputLogic {
         if (mWordComposer.isComposingWord()) {
             final String wordProcessorFix = settingsValues.mWordProcessorCorrection && !isInlineEmojiSearchAction()
                     && !mWordComposer.isBatchMode()
-                    ? WordProcessorCorrection.INSTANCE.correct(mLatinIME, mWordComposer.getTypedWord(), getDictionaryFacilitatorLocale())
+                    ? WordProcessorCorrection.INSTANCE.correct(mLatinIME, mWordComposer.getTypedWord(), getDictionaryFacilitatorLocale(),
+                            word -> mDictionaryFacilitator.isValidSpellingWord(word))
                     : null;
             if (wordProcessorFix != null && !wordProcessorFix.equals(mWordComposer.getTypedWord())) {
                 final String separator = shouldAvoidSendingCode ? LastComposedWord.NOT_A_SEPARATOR

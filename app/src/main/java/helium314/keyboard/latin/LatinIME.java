@@ -526,7 +526,8 @@ public class LatinIME extends InputMethodService implements
         mInputLogic.updateEmojiDictionary(locale);
         if (currentSettingsValues.mWordProcessorCorrection)
             helium314.keyboard.latin.inputlogic.WordProcessorCorrection.INSTANCE.preload(this, locale);
-        if (helium314.keyboard.latin.utils.ToolbarUtilsKt.getEnabledToolbarKeys(KtxKt.prefs(this)).contains(helium314.keyboard.latin.utils.ToolbarKey.GRAMMAR))
+        // LanguageTool needs a few seconds and ~30 MB: preload it only for people who actually use the check
+        if (KtxKt.prefs(this).getBoolean(PREF_GRAMMAR_CHECK_USED, false))
             GrammarChecker.INSTANCE.preload(this, locale);
         mStatsUtilsManager.onLoadSettings(this, currentSettingsValues);
     }
@@ -1395,6 +1396,7 @@ public class LatinIME extends InputMethodService implements
     }
 
     private final GrammarSession mGrammar = new GrammarSession();
+    private static final String PREF_GRAMMAR_CHECK_USED = "tastierabb_grammar_check_used";
 
     private void grammarToast(final String text) {
         android.widget.Toast.makeText(this, text, android.widget.Toast.LENGTH_LONG).show();
@@ -1426,6 +1428,9 @@ public class LatinIME extends InputMethodService implements
             grammarToast(getString(R.string.grammar_check_not_supported));
             return;
         }
+        final android.content.SharedPreferences prefs = KtxKt.prefs(this);
+        if (!prefs.getBoolean(PREF_GRAMMAR_CHECK_USED, false))
+            prefs.edit().putBoolean(PREF_GRAMMAR_CHECK_USED, true).apply();
         final RichInputConnection conn = mInputLogic.mConnection;
         int resumeFrom = -1;
         if (mGrammar.active) {

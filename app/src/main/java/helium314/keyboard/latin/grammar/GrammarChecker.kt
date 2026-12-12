@@ -30,7 +30,7 @@ object GrammarChecker {
 
     private val executor = Executors.newSingleThreadExecutor { r -> Thread(r, "TastieraBB-grammar").apply { isDaemon = true } }
     private val mainHandler = Handler(Looper.getMainLooper())
-    private val tools = HashMap<String, JLanguageTool>() // only touched on the executor thread
+    private val tools = HashMap<String, JLanguageTool>() // guarded by synchronized(tools); built only on the executor thread
 
     fun isSupported(locale: Locale) = locale.language.lowercase(Locale.ROOT) in SUPPORTED_LANGUAGES
 
