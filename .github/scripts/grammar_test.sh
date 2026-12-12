@@ -3,14 +3,20 @@
 set -u
 PKG=olevap.tastierabb.debug
 adb install -r app/build/outputs/apk/debug/TastieraBB_*-debug.apk
+# HeliBoard kills its own process on BOOT_COMPLETED: let the fresh emulator finish its boot broadcasts first
+adb shell am wait-for-broadcast-idle || true
+sleep 20
 adb logcat -c
-adb shell am start -W -n $PKG/helium314.keyboard.latin.grammar.GrammarSelfTestActivity
-sleep 1
-PID=$(adb shell pidof $PKG | tr -d '\r')
 ok=1
-for i in $(seq 1 36); do
-  sleep 5
-  if adb logcat -d -s TastieraBBGrammar:* | grep -q "RESULT"; then ok=0; break; fi
+for attempt in 1 2 3; do
+  adb shell am start -W -n $PKG/helium314.keyboard.latin.grammar.GrammarSelfTestActivity
+  sleep 1
+  PID=$(adb shell pidof $PKG | tr -d '\r')
+  for i in $(seq 1 36); do
+    sleep 5
+    if adb logcat -d -s TastieraBBGrammar:* | grep -q "RESULT"; then ok=0; break 2; fi
+    if [ -z "$(adb shell pidof $PKG | tr -d '\r')" ]; then echo "process gone, retrying (attempt $attempt)"; break; fi
+  done
 done
 echo "===== grammar log ====="
 adb logcat -d -s TastieraBBGrammar:* TastieraBBRegex:* AndroidRuntime:E
