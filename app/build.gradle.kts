@@ -27,11 +27,13 @@ abstract class RegexCompatFactory : AsmClassVisitorFactory<InstrumentationParame
                         } else if (opcode == Opcodes.INVOKEVIRTUAL && owner == "java/lang/String"
                             && name in setOf("matches", "replaceAll", "replaceFirst", "split") && desc.startsWith("(Ljava/lang/String;")) {
                             super.visitMethodInsn(Opcodes.INVOKESTATIC, helper, "s_$name", "(Ljava/lang/String;" + desc.substring(1), false)
-                        } else if (owner == "org/xml/sax/XMLReader" && name == "setFeature") {
-                            super.visitMethodInsn(Opcodes.INVOKESTATIC, xml, "xr_setFeature", "(Lorg/xml/sax/XMLReader;" + desc.substring(1), false)
+                        } else if (owner == "org/xml/sax/XMLReader" && (name == "setFeature" || name == "setProperty")) {
+                            super.visitMethodInsn(Opcodes.INVOKESTATIC, xml, "xr_$name", "(Lorg/xml/sax/XMLReader;" + desc.substring(1), false)
+                        } else if (owner == "javax/xml/parsers/SAXParser" && name == "setProperty") {
+                            super.visitMethodInsn(Opcodes.INVOKESTATIC, xml, "sp_setProperty", "(Ljavax/xml/parsers/SAXParser;" + desc.substring(1), false)
                         } else if (owner == "javax/xml/parsers/SAXParserFactory" && (name == "setFeature" || name == "setXIncludeAware")) {
                             super.visitMethodInsn(Opcodes.INVOKESTATIC, xml, "spf_$name", "(Ljavax/xml/parsers/SAXParserFactory;" + desc.substring(1), false)
-                        } else if (owner == "javax/xml/parsers/DocumentBuilderFactory" && (name == "setFeature" || name == "setXIncludeAware")) {
+                        } else if (owner == "javax/xml/parsers/DocumentBuilderFactory" && (name == "setFeature" || name == "setXIncludeAware" || name == "setAttribute")) {
                             super.visitMethodInsn(Opcodes.INVOKESTATIC, xml, "dbf_$name", "(Ljavax/xml/parsers/DocumentBuilderFactory;" + desc.substring(1), false)
                         } else {
                             super.visitMethodInsn(opcode, owner, name, desc, isInterface)

@@ -20,6 +20,24 @@ public final class XmlCompat {
         } catch (Exception ignored) { } // SAXNotRecognizedException / SAXNotSupportedException
     }
 
+    public static void xr_setProperty(final XMLReader reader, final String name, final Object value) {
+        try {
+            reader.setProperty(name, value);
+        } catch (Exception ignored) { } // e.g. "jdk.xml.maxGeneralEntitySizeLimit", unknown to Expat
+    }
+
+    public static void sp_setProperty(final javax.xml.parsers.SAXParser parser, final String name, final Object value) {
+        try {
+            parser.setProperty(name, value);
+        } catch (Exception ignored) { }
+    }
+
+    public static void dbf_setAttribute(final DocumentBuilderFactory factory, final String name, final Object value) {
+        try {
+            factory.setAttribute(name, value);
+        } catch (Exception ignored) { }
+    }
+
     public static void spf_setFeature(final SAXParserFactory factory, final String name, final boolean value) {
         try {
             factory.setFeature(name, value);
