@@ -1,0 +1,15 @@
+plugins { id 'application' }
+repositories { mavenCentral() }
+java { toolchain { languageVersion = JavaLanguageVersion.of(17) } }
+dependencies { implementation 'org.languagetool:language-it:6.+' }
+application { mainClass = 'Probe' }
+tasks.register('jarSizes') {
+  doLast {
+    def total = 0L
+    configurations.runtimeClasspath.resolvedConfiguration.resolvedArtifacts.sort { -it.file.length() }.each {
+      total += it.file.length()
+      println String.format("JAR %8d KB  %s:%s:%s", (long)(it.file.length()/1024), it.moduleVersion.id.group, it.moduleVersion.id.name, it.moduleVersion.id.version)
+    }
+    println "JAR TOTAL ${(long)(total/1024)} KB"
+  }
+}
