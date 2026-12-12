@@ -50,7 +50,7 @@ configurations.all {
   exclude group: 'com.google.errorprone'
   exclude group: 'com.google.j2objc'
 }
-dependencies { implementation 'org.languagetool:language-it:6.8' }
+dependencies { implementation 'org.languagetool:language-it:6.8'; implementation 'io.grpc:grpc-api:1.75.0' }
 application { mainClass = 'Probe' }
 tasks.register('jarSizes') {
   doLast {
