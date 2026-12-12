@@ -1,4 +1,41 @@
 import com.android.build.api.variant.ApplicationVariant
+import com.android.build.api.instrumentation.AsmClassVisitorFactory
+import com.android.build.api.instrumentation.ClassContext
+import com.android.build.api.instrumentation.ClassData
+import com.android.build.api.instrumentation.InstrumentationParameters
+import com.android.build.api.instrumentation.InstrumentationScope
+import org.objectweb.asm.ClassVisitor
+import org.objectweb.asm.MethodVisitor
+import org.objectweb.asm.Opcodes
+
+/**
+ * Tastiera BB: dentro LanguageTool le chiamate regex vengono reindirizzate a RegexCompat,
+ * che adatta le espressioni di Java desktop al motore ICU di Android (es. toglie "(?U)").
+ */
+abstract class RegexCompatFactory : AsmClassVisitorFactory<InstrumentationParameters.None> {
+    override fun createClassVisitor(classContext: ClassContext, nextClassVisitor: ClassVisitor): ClassVisitor =
+        object : ClassVisitor(Opcodes.ASM9, nextClassVisitor) {
+            override fun visitMethod(access: Int, name: String?, descriptor: String?, signature: String?, exceptions: Array<out String>?): MethodVisitor {
+                val mv = super.visitMethod(access, name, descriptor, signature, exceptions)
+                return object : MethodVisitor(Opcodes.ASM9, mv) {
+                    override fun visitMethodInsn(opcode: Int, owner: String, name: String, desc: String, isInterface: Boolean) {
+                        val helper = "helium314/keyboard/latin/grammar/RegexCompat"
+                        if (opcode == Opcodes.INVOKESTATIC && owner == "java/util/regex/Pattern" && (name == "compile" || name == "matches")) {
+                            super.visitMethodInsn(Opcodes.INVOKESTATIC, helper, name, desc, false)
+                        } else if (opcode == Opcodes.INVOKEVIRTUAL && owner == "java/lang/String"
+                            && name in setOf("matches", "replaceAll", "replaceFirst", "split") && desc.startsWith("(Ljava/lang/String;")) {
+                            super.visitMethodInsn(Opcodes.INVOKESTATIC, helper, "s_$name", "(Ljava/lang/String;" + desc.substring(1), false)
+                        } else {
+                            super.visitMethodInsn(opcode, owner, name, desc, isInterface)
+                        }
+                    }
+                }
+            }
+        }
+
+    override fun isInstrumentable(classData: ClassData) =
+        classData.className.startsWith("org.languagetool.") || classData.className.startsWith("net.loomchild.")
+}
 
 plugins {
     id("com.android.application")
@@ -67,6 +104,7 @@ android {
         }
 
         androidComponents.onVariants { variant: ApplicationVariant ->
+            variant.instrumentation.transformClassesWith(RegexCompatFactory::class.java, InstrumentationScope.ALL) {}
             if (variant.buildType == "debug") {
                 // got a little too big for GitHub after some dependency upgrades, so we remove the largest dictionary
                 variant.androidResources.ignoreAssetsPatterns = listOf("main_ro.dict")
