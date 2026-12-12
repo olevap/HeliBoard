@@ -1,0 +1,69 @@
+// SPDX-License-Identifier: GPL-3.0-only
+package helium314.keyboard.latin.inputlogic
+
+import android.content.Context
+import java.util.Locale
+import java.util.concurrent.ConcurrentHashMap
+
+/**
+ * Tastiera BB: correzione automatica in stile word processor.
+ *
+ * Si applica alla parola appena digitata, quando si preme spazio o punteggiatura:
+ *  1. tabella di sostituzioni per la lingua (assets/autocorrect/<lingua>.txt), es. "piu" -> "più",
+ *     "perchè" -> "perché", "e'" -> "è", "qual'è" -> "qual è";
+ *  2. "DUe MAiuscole iniziali" -> "Due Maiuscole iniziali";
+ *  3. bLOC MAIUSC premuto per errore: "cIAO" -> "Ciao".
+ * Le maiuscole della parola digitata vengono mantenute nella sostituzione.
+ * Il backspace subito dopo annulla la correzione, come per la correzione normale.
+ */
+object WordProcessorCorrection {
+    private val tables = ConcurrentHashMap<String, Map<String, String>>()
+
+    private fun table(context: Context, language: String): Map<String, String> =
+        tables.getOrPut(language) {
+            runCatching {
+                context.assets.open("autocorrect/$language.txt").bufferedReader(Charsets.UTF_8).useLines { lines ->
+                    lines.filter { it.isNotBlank() && !it.startsWith("#") }
+                        .mapNotNull { l -> l.split('\t').takeIf { it.size >= 2 }?.let { it[0] to it[1] } }
+                        .toMap()
+                }
+            }.getOrDefault(emptyMap())
+        }
+
+    /** @return the corrected word, or null if nothing should change */
+    fun correct(context: Context, typed: String, locale: Locale): String? {
+        if (typed.length < 1 || typed.any { it.isDigit() }) return null
+        val language = locale.language.lowercase(Locale.ROOT)
+
+        // 1. replacement table, case-insensitive with case restored
+        val lower = typed.lowercase(locale)
+        table(context, language)[lower]?.let { replacement ->
+            return applyCase(typed, replacement, locale)
+        }
+
+        val letters = typed.filter { it.isLetter() }
+        if (letters.length < 3) return null
+
+        // 2. two initial capitals: "CIao" -> "Ciao"
+        if (typed[0].isUpperCase() && typed[1].isUpperCase() && typed.drop(2) != "s" && typed.drop(2).any { it.isLowerCase() }
+            && typed.drop(2).none { it.isUpperCase() }) {
+            return typed.substring(0, 1) + typed.substring(1).lowercase(locale)
+        }
+
+        // 3. accidental caps lock: "cIAO" -> "Ciao"
+        if (typed[0].isLowerCase() && typed.drop(1).filter { it.isLetter() }.all { it.isUpperCase() }) {
+            return typed.substring(0, 1).uppercase(locale) + typed.substring(1).lowercase(locale)
+        }
+        return null
+    }
+
+    private fun applyCase(typed: String, replacement: String, locale: Locale): String {
+        val typedLetters = typed.filter { it.isLetter() }
+        return when {
+            typedLetters.length > 1 && typedLetters.all { it.isUpperCase() } -> replacement.uppercase(locale)
+            typed.firstOrNull()?.isUpperCase() == true ->
+                replacement.replaceFirstChar { if (it.isLowerCase()) it.titlecase(locale) else it.toString() }
+            else -> replacement
+        }
+    }
+}

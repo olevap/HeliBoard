@@ -111,6 +111,8 @@
     <!-- Description for option enabling or disabling the double-space period feature that lets double tap on spacebar insert a period followed by a space -->
     <string name="use_double_space_period_summary">Double tap on spacebar inserts a period followed by a space</string>
     <!-- Option to enable auto capitalization of sentences -->
+    <string name="word_processor_correction">Word processor correction</string>
+    <string name="word_processor_correction_summary">Fix missing accents, TWo INitial capitals and accidental cAPS LOCK when you type a space</string>
     <string name="auto_cap">Auto-capitalization</string>
     <!-- Description for option to enable auto capitalization of sentences -->
     <string name="auto_cap_summary">Capitalize the first word of each sentence</string>

@@ -22,6 +22,8 @@
     <string name="use_personalized_dicts">"Suggerimenti personalizzati"</string>
     <string name="use_double_space_period">"Doppio spazio per punto"</string>
     <string name="use_double_space_period_summary">Doppio tocco sulla barra spaziatrice per inserire un punto seguito da uno spazio</string>
+    <string name="word_processor_correction">"Correzione stile word processor"</string>
+    <string name="word_processor_correction_summary">"Corregge accenti mancanti (piu → più, perchè → perché), DUe MAiuscole iniziali e bLOC MAIUSC premuto per errore"</string>
     <string name="auto_cap">"Maiuscole automatiche"</string>
     <string name="auto_cap_summary">"Iniziale maiuscola per la prima parola di ogni frase"</string>
     <string name="edit_personal_dictionary">"Dizionario personale"</string>

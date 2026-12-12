@@ -1143,7 +1143,16 @@ public final class InputLogic {
         }
         // isComposingWord() may have changed since we stored wasComposing
         if (mWordComposer.isComposingWord()) {
-            if (settingsValues.mAutoCorrectEnabled && ! isInlineEmojiSearchAction()) {
+            final String wordProcessorFix = settingsValues.mWordProcessorCorrection && !isInlineEmojiSearchAction()
+                    && !mWordComposer.isBatchMode()
+                    ? WordProcessorCorrection.INSTANCE.correct(mLatinIME, mWordComposer.getTypedWord(), getDictionaryFacilitatorLocale())
+                    : null;
+            if (wordProcessorFix != null && !wordProcessorFix.equals(mWordComposer.getTypedWord())) {
+                final String separator = shouldAvoidSendingCode ? LastComposedWord.NOT_A_SEPARATOR
+                        : StringUtils.newSingleCodePointString(codePoint);
+                commitWordProcessorCorrection(settingsValues, wordProcessorFix, separator, handler);
+                inputTransaction.setDidAutoCorrect();
+            } else if (settingsValues.mAutoCorrectEnabled && ! isInlineEmojiSearchAction()) {
                 final String separator = shouldAvoidSendingCode ? LastComposedWord.NOT_A_SEPARATOR
                         : StringUtils.newSingleCodePointString(codePoint);
                 commitCurrentAutoCorrection(settingsValues, separator, handler);
@@ -2363,6 +2372,16 @@ public final class InputLogic {
         } else {
             StatsUtils.onWordCommitUserTyped(stringToCommit, isBatchMode);
         }
+    }
+
+    /** Tastiera BB: commit a word-processor style correction (accents, double capitals, caps lock). */
+    private void commitWordProcessorCorrection(SettingsValues settingsValues, String correction, String separator,
+                                               LatinIME.UIHandler handler) {
+        if (handler.hasPendingUpdateSuggestions()) handler.cancelUpdateSuggestionStrip();
+        final String typedWord = mWordComposer.getTypedWord();
+        commitChosenWord(settingsValues, correction, null, LastComposedWord.COMMIT_TYPE_DECIDED_WORD, separator);
+        mConnection.commitCorrection(new CorrectionInfo(mConnection.getExpectedSelectionEnd() - correction.length(),
+                typedWord, correction));
     }
 
     /**
