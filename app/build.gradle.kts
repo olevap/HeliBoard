@@ -129,6 +129,9 @@ android {
     namespace = "helium314.keyboard.latin"
     lint {
         abortOnError = true
+        // commons-logging (usata da LanguageTool) ha le stesse classi della vecchia libreria Apache
+        // di Android, che dalle versioni recenti non è più visibile alle app: nessun conflitto reale
+        disable += "DuplicatePlatformClasses"
     }
 }
 
