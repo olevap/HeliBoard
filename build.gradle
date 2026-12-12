@@ -1,7 +1,56 @@
 plugins { id 'application' }
 repositories { mavenCentral() }
 java { toolchain { languageVersion = JavaLanguageVersion.of(17) } }
-dependencies { implementation 'org.languagetool:language-it:6.+' }
+configurations.all {
+  exclude group: 'io.grpc', module: 'grpc-netty-shaded'
+  exclude group: 'io.grpc', module: 'grpc-core'
+  exclude group: 'io.grpc', module: 'grpc-stub'
+  exclude group: 'io.grpc', module: 'grpc-protobuf'
+  exclude group: 'io.grpc', module: 'grpc-protobuf-lite'
+  exclude group: 'io.grpc', module: 'grpc-util'
+  exclude group: 'com.google.protobuf'
+  exclude group: 'com.google.api.grpc'
+  exclude group: 'org.apache.lucene'
+  exclude group: 'com.optimaize.languagedetector'
+  exclude group: 'net.java.dev.jna'
+  exclude group: 'com.gitlab.dumonts'
+  exclude group: 'com.fasterxml.jackson.core'
+  exclude group: 'com.sun.xml.bind'
+  exclude group: 'org.glassfish.jaxb'
+  exclude group: 'jakarta.xml.bind'
+  exclude group: 'com.sun.activation'
+  exclude group: 'jakarta.activation'
+  exclude group: 'javax.activation'
+  exclude group: 'com.sun.istack'
+  exclude group: 'org.eclipse.angus'
+  exclude group: 'io.vavr'
+  exclude group: 'io.micrometer'
+  exclude group: 'io.prometheus'
+  exclude group: 'io.github.resilience4j'
+  exclude group: 'tech.units'
+  exclude group: 'javax.measure'
+  exclude group: 'tech.uom.lib'
+  exclude group: 'org.hdrhistogram'
+  exclude group: 'org.latencyutils'
+  exclude group: 'io.perfmark'
+  exclude group: 'net.arnx'
+  exclude group: 'com.google.code.gson'
+  exclude group: 'org.json'
+  exclude group: 'io.opentelemetry', module: 'opentelemetry-semconv'
+  exclude group: 'commons-validator'
+  exclude group: 'commons-digester'
+  exclude group: 'org.apache.commons', module: 'commons-text'
+  exclude group: 'org.apache.commons', module: 'commons-pool2'
+  exclude group: 'io.github.java-diff-utils'
+  exclude group: 'edu.washington.cs.knowitall'
+  exclude group: 'com.hankcs'
+  exclude group: 'com.intellij'
+  exclude group: 'javax.annotation'
+  exclude group: 'com.google.code.findbugs'
+  exclude group: 'com.google.errorprone'
+  exclude group: 'com.google.j2objc'
+}
+dependencies { implementation 'org.languagetool:language-it:6.8' }
 application { mainClass = 'Probe' }
 tasks.register('jarSizes') {
   doLast {
