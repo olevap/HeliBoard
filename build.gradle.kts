@@ -3,8 +3,8 @@
 buildscript {
     val kotlinVersion = "2.4.0"
     repositories {
+        google() // Tastiera BB: prima google, così il plugin Android non passa da Maven Central (errori 429)
         mavenCentral()
-        google()
     }
     dependencies {
         classpath("com.android.tools.build:gradle:9.1.1")
@@ -24,7 +24,7 @@ allprojects {
             forRepository {
                 maven("https://repo.maven.apache.org/maven2") {
                     name = "MavenCentralGuavaPomOnly"
-                    metadataSources { mavenPom(); artifact() }
+                    metadataSources { mavenPom(); artifact(); ignoreGradleMetadataRedirection() }
                 }
             }
             filter { includeModule("com.google.guava", "guava") }
