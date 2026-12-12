@@ -13,3 +13,15 @@ tasks.register('jarSizes') {
     println "JAR TOTAL ${(long)(total/1024)} KB"
   }
 }
+run { jvmArgs '-Xlog:class+load=info:file=/tmp/classload.txt' }
+tasks.register('usedJars') {
+  dependsOn 'run'
+  doLast {
+    def counts = [:]
+    new File('/tmp/classload.txt').eachLine { l ->
+      def m = (l =~ /source: (?:jar:)?file:([^ !]+\.jar)/)
+      if (m.find()) { def j = new File(m.group(1)).name; counts[j] = (counts[j] ?: 0) + 1 }
+    }
+    counts.sort { -it.value }.each { k, v -> println "USED $v $k" }
+  }
+}
