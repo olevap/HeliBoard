@@ -55,6 +55,17 @@ for w in modern.split():
         final[w] = max(110, mapped(counts.get(w, 50)))
         added += 1
 
+# anglicisms common in Italian (shared list with the grammar checker)
+for l in open('/home/claude/heliboard/app/src/main/assets/grammar/anglicismi_it.txt', encoding='utf-8'):
+    w = l.strip()
+    if not w or w.startswith('#') or ' ' in w:
+        continue
+    if w not in final and w.lower() not in final:
+        final[w] = max(105, min(170, mapped(counts.get(w.lower(), 30)) - 2))
+        added += 1
+    elif final.get(w, 999) < 105:
+        final[w] = 105   # keep anglicisms visible in suggestions
+
 # common words the AOSP list is missing although they are basic Italian
 for w in ["po'", "be'"]:
     if w not in final and w in counts:

@@ -46,6 +46,7 @@ import helium314.keyboard.keyboard.KeyboardLayoutSet;
 import helium314.keyboard.keyboard.KeyboardSwitcher;
 import helium314.keyboard.keyboard.MainKeyboardView;
 import helium314.keyboard.keyboard.FlickSuggestions;
+import helium314.keyboard.latin.grammar.GrammarChecker;
 import helium314.keyboard.latin.common.ColorType;
 import helium314.keyboard.latin.common.Constants;
 import helium314.keyboard.latin.common.InputPointers;
@@ -776,6 +777,7 @@ public class LatinIME extends InputMethodService implements
     }
 
     void onStartInputViewInternal(EditorInfo editorInfo, boolean restarting) {
+        mGrammar.reset();
         super.onStartInputView(editorInfo, restarting);
 
         setGestureDataGatheringMode(editorInfo, restarting);
@@ -940,6 +942,7 @@ public class LatinIME extends InputMethodService implements
     }
 
     void onFinishInputInternal() {
+        mGrammar.reset();
         super.onFinishInput();
         Log.i(TAG, "onFinishInput");
 
@@ -1369,10 +1372,169 @@ public class LatinIME extends InputMethodService implements
         }
     }
 
+
+    // ---------------- Tastiera BB: controllo frase (LanguageTool) ----------------
+
+    private static final class GrammarSession {
+        boolean active;            // a check sequence is running (user did not type since)
+        int requestId;
+        int originalCursor = -1;   // where the user was writing
+        int shownFrom = -1, shownTo = -1; // absolute span of the highlighted issue, -1 if none
+        int resumeFrom = -1;       // next check starts from here (absolute)
+        java.util.List<SuggestedWordInfo> infos;
+
+        void reset() { active = false; requestId++; originalCursor = shownFrom = shownTo = resumeFrom = -1; infos = null; }
+        boolean isShowing() { return shownFrom >= 0; }
+        boolean owns(SuggestedWordInfo info) {
+            if (!active || infos == null) return false;
+            for (SuggestedWordInfo i : infos) if (i == info) return true;
+            return false;
+        }
+    }
+
+    private final GrammarSession mGrammar = new GrammarSession();
+
+    private void grammarToast(final String text) {
+        android.widget.Toast.makeText(this, text, android.widget.Toast.LENGTH_LONG).show();
+    }
+
+    /** Called before any other key: puts the cursor back where the user was writing and ends the check. */
+    public void endGrammarSession() {
+        if (!mGrammar.active) return;
+        restoreGrammarCursor();
+        mGrammar.reset();
+        setNeutralSuggestionStrip();
+    }
+
+    private void restoreGrammarCursor() {
+        final RichInputConnection conn = mInputLogic.mConnection;
+        if (mGrammar.isShowing() && mGrammar.originalCursor >= 0
+                && conn.getExpectedSelectionStart() == mGrammar.shownFrom
+                && conn.getExpectedSelectionEnd() == mGrammar.shownTo) {
+            conn.setSelection(mGrammar.originalCursor, mGrammar.originalCursor);
+        }
+        mGrammar.shownFrom = mGrammar.shownTo = -1;
+        mGrammar.infos = null;
+    }
+
+    /** Toolbar key "Controlla frase": finds the next issue, highlights it and offers corrections in the strip. */
+    public void runGrammarCheck() {
+        final java.util.Locale locale = mRichImm.getCurrentSubtypeLocale();
+        if (!GrammarChecker.INSTANCE.isSupported(locale)) {
+            grammarToast(getString(R.string.grammar_check_not_supported));
+            return;
+        }
+        final RichInputConnection conn = mInputLogic.mConnection;
+        int resumeFrom = -1;
+        if (mGrammar.active) {
+            final boolean stillValid = mGrammar.isShowing()
+                    ? conn.getExpectedSelectionStart() == mGrammar.shownFrom && conn.getExpectedSelectionEnd() == mGrammar.shownTo
+                    : !conn.hasSelection();
+            if (stillValid) resumeFrom = mGrammar.isShowing() ? mGrammar.shownTo : mGrammar.resumeFrom;
+            restoreGrammarCursor();
+            if (!stillValid) mGrammar.reset();
+        }
+        mInputLogic.commitTyped(mSettings.getCurrent(), LastComposedWord.NOT_A_SEPARATOR);
+        if (conn.hasSelection()) {
+            grammarToast(getString(R.string.grammar_check_selection));
+            return;
+        }
+        final int cursor = conn.getExpectedSelectionStart();
+        CharSequence before = conn.getTextBeforeCursor(2000, 0);
+        CharSequence after = conn.getTextAfterCursor(1000, 0);
+        if (before == null) before = "";
+        if (after == null) after = "";
+        final String text = before.toString() + after;
+        final int base = cursor - before.length();
+        if (text.trim().isEmpty() || cursor < 0) {
+            grammarToast(getString(R.string.grammar_check_empty));
+            return;
+        }
+        if (!GrammarChecker.INSTANCE.isLoaded(locale)) grammarToast(getString(R.string.grammar_check_loading));
+        mGrammar.active = true;
+        mGrammar.originalCursor = cursor;
+        final int requestId = ++mGrammar.requestId;
+        final int resume = resumeFrom;
+        GrammarChecker.INSTANCE.check(this, text, locale, (issues, error) -> {
+            if (requestId != mGrammar.requestId || !mGrammar.active) return;
+            if (conn.getExpectedSelectionStart() != cursor || conn.hasSelection()) { mGrammar.reset(); return; }
+            if (error != null || issues == null) {
+                mGrammar.reset();
+                grammarToast(getString(R.string.grammar_check_failed, String.valueOf(error)));
+                return;
+            }
+            GrammarChecker.Issue pick = null;
+            for (GrammarChecker.Issue issue : issues) {
+                if (base + issue.getFrom() < resume) continue;
+                if (issue.isSpelling()) {
+                    // words the keyboard knows (main dictionary, anglicisms, personal dictionary) are fine
+                    final String word = text.substring(issue.getFrom(), issue.getTo());
+                    if (mDictionaryFacilitator.isValidSpellingWord(word)
+                            || mDictionaryFacilitator.isValidSpellingWord(word.toLowerCase(locale))) continue;
+                }
+                pick = issue;
+                break;
+            }
+            if (pick == null) {
+                final boolean wasContinuing = resume >= 0;
+                mGrammar.reset();
+                grammarToast(getString(wasContinuing ? R.string.grammar_check_no_more : R.string.grammar_check_ok));
+                return;
+            }
+            showGrammarIssue(pick, base);
+        });
+    }
+
+    private void showGrammarIssue(final GrammarChecker.Issue issue, final int base) {
+        final RichInputConnection conn = mInputLogic.mConnection;
+        mGrammar.shownFrom = base + issue.getFrom();
+        mGrammar.shownTo = base + issue.getTo();
+        conn.setSelection(mGrammar.shownFrom, mGrammar.shownTo);
+        final java.util.ArrayList<SuggestedWordInfo> infos = new java.util.ArrayList<>();
+        for (String r : issue.getReplacements()) {
+            infos.add(new SuggestedWordInfo(r, "", SuggestedWordInfo.MAX_SCORE, SuggestedWordInfo.KIND_CORRECTION,
+                    helium314.keyboard.latin.dictionary.Dictionary.DICTIONARY_APPLICATION_DEFINED, SuggestedWordInfo.NOT_AN_INDEX,
+                    SuggestedWordInfo.NOT_A_CONFIDENCE, null));
+        }
+        mGrammar.infos = infos;
+        if (hasSuggestionStripView()) {
+            if (FlickSuggestions.INSTANCE.clear()) invalidateMainKeyboardView();
+            mSuggestionStripView.setSuggestions(new SuggestedWords(infos, null, null, false, false, false,
+                    InputStyle.PREDICTION, SuggestedWords.NOT_A_SEQUENCE_NUMBER), mRichImm.getCurrentSubtype().isRtlSubtype());
+            mSuggestionStripView.setToolbarVisibility(false);
+        }
+        grammarToast(issue.getMessage());
+    }
+
+    private void applyGrammarReplacement(final String replacement) {
+        final RichInputConnection conn = mInputLogic.mConnection;
+        final int from = mGrammar.shownFrom, to = mGrammar.shownTo, original = mGrammar.originalCursor;
+        if (from < 0 || conn.getExpectedSelectionStart() != from || conn.getExpectedSelectionEnd() != to) {
+            endGrammarSession();
+            return;
+        }
+        final int delta = replacement.length() - (to - from);
+        final int newCursor = original >= to ? original + delta : (original > from ? from + replacement.length() : original);
+        conn.commitText(replacement, 1); // replaces the highlighted text
+        conn.setSelection(newCursor, newCursor); // back to where the user was writing (also reloads the text cache)
+        mGrammar.shownFrom = mGrammar.shownTo = -1;
+        mGrammar.infos = null;
+        mGrammar.originalCursor = newCursor;
+        mGrammar.resumeFrom = from + replacement.length();
+        // session stays active: the next tap on "Controlla frase" continues after the fixed text
+        if (hasSuggestionStripView()) {
+            mSuggestionStripView.setSuggestions(SuggestedWords.getEmptyInstance(), mRichImm.getCurrentSubtype().isRtlSubtype());
+        }
+    }
+
     // Called from {@link SuggestionStripView} through the {@link SuggestionStripView#Listener}
     // interface
     @Override
     public void pickSuggestionManually(SuggestedWordInfo suggestionInfo) {
+        if (mGrammar.owns(suggestionInfo)) {
+            applyGrammarReplacement(suggestionInfo.getWord());
+            return;
+        }
         InputTransaction completeInputTransaction = mInputLogic.onPickSuggestionManually(
                 mSettings.getCurrent(), suggestionInfo, mKeyboardSwitcher.getKeyboardCapsMode(), mHandler);
         updateStateAfterInputTransaction(completeInputTransaction);

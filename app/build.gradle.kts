@@ -13,8 +13,8 @@ android {
         applicationId = "olevap.tastierabb"
         minSdk = 21
         targetSdk = 37
-        versionCode = 4303
-        versionName = "4.3-bb3"
+        versionCode = 4304
+        versionName = "4.3-bb4"
         ndk {
             abiFilters.clear()
             abiFilters.addAll(listOf("arm64-v8a")) // Tastiera BB: solo telefoni a 64 bit (CMF Phone 1, P40)
@@ -49,6 +49,7 @@ android {
             // "normal" debug has minify for smaller APK to fit the GitHub 25 MB limit when zipped
             // and for better performance in case users want to install a debug APK
             isMinifyEnabled = true
+            ndk { abiFilters += "x86_64" } // Tastiera BB: per il test sull'emulatore
             isJniDebuggable = false
             applicationIdSuffix = ".debug"
         }
@@ -100,6 +101,12 @@ android {
             // shrinks APK by 3 MB, zipped size unchanged
             useLegacyPackaging = true
         }
+        resources {
+            // file duplicati nelle librerie di LanguageTool
+            excludes += listOf("META-INF/DEPENDENCIES", "META-INF/LICENSE*", "META-INF/NOTICE*", "META-INF/INDEX.LIST",
+                "META-INF/*.md", "META-INF/maven/**", "META-INF/versions/**/module-info.class", "module-info.class",
+                "META-INF/AL2.0", "META-INF/LGPL2.1", "META-INF/*.txt")
+        }
     }
 
     testOptions {
@@ -145,6 +152,60 @@ dependencies {
     implementation("androidx.navigation:navigation-compose:2.9.8")
     implementation("sh.calvin.reorderable:reorderable:3.1.0") // for easier re-ordering
     implementation("com.github.skydoves:colorpicker-compose:1.1.3") // for user-defined colors, newer requires minSdk 23
+
+    // Tastiera BB: controllo grammaticale offline (LanguageTool, LGPL 2.1).
+    // Le dipendenze escluse servono solo al server, ai controlli remoti o ad altre lingue
+    // (verificato caricando l'italiano senza di esse).
+    implementation("org.languagetool:language-it:6.8") {
+        exclude(group = "io.grpc", module = "grpc-netty-shaded")
+        exclude(group = "io.grpc", module = "grpc-core")
+        exclude(group = "io.grpc", module = "grpc-stub")
+        exclude(group = "io.grpc", module = "grpc-protobuf")
+        exclude(group = "io.grpc", module = "grpc-protobuf-lite")
+        exclude(group = "io.grpc", module = "grpc-util")
+        exclude(group = "com.google.protobuf")
+        exclude(group = "com.google.api.grpc")
+        exclude(group = "org.apache.lucene")
+        exclude(group = "com.optimaize.languagedetector")
+        exclude(group = "net.java.dev.jna")
+        exclude(group = "com.gitlab.dumonts")
+        exclude(group = "com.fasterxml.jackson.core")
+        exclude(group = "com.sun.xml.bind")
+        exclude(group = "org.glassfish.jaxb")
+        exclude(group = "jakarta.xml.bind")
+        exclude(group = "com.sun.activation")
+        exclude(group = "jakarta.activation")
+        exclude(group = "javax.activation")
+        exclude(group = "com.sun.istack")
+        exclude(group = "org.eclipse.angus")
+        exclude(group = "io.vavr")
+        exclude(group = "io.micrometer")
+        exclude(group = "io.prometheus")
+        exclude(group = "io.github.resilience4j")
+        exclude(group = "tech.units")
+        exclude(group = "javax.measure")
+        exclude(group = "tech.uom.lib")
+        exclude(group = "org.hdrhistogram")
+        exclude(group = "org.latencyutils")
+        exclude(group = "io.perfmark")
+        exclude(group = "net.arnx")
+        exclude(group = "com.google.code.gson")
+        exclude(group = "org.json")
+        exclude(group = "io.opentelemetry", module = "opentelemetry-semconv")
+        exclude(group = "commons-validator")
+        exclude(group = "commons-digester")
+        exclude(group = "org.apache.commons", module = "commons-text")
+        exclude(group = "org.apache.commons", module = "commons-pool2")
+        exclude(group = "io.github.java-diff-utils")
+        exclude(group = "edu.washington.cs.knowitall")
+        exclude(group = "com.hankcs")
+        exclude(group = "com.intellij")
+        exclude(group = "javax.annotation")
+        exclude(group = "com.google.code.findbugs")
+        exclude(group = "com.google.errorprone")
+        exclude(group = "com.google.j2objc")
+    }
+    implementation("io.grpc:grpc-api:1.75.0") // poche classi referenziate dal motore di LanguageTool
 
     // test
     testImplementation(kotlin("test"))

@@ -374,6 +374,14 @@
     <string name="up" tools:keep="@string/up">Up</string>
     <string name="down" tools:keep="@string/down">Down</string>
     <string name="word_left" tools:keep="@string/word_left">Word left</string>
+    <string name="grammar" tools:keep="@string/grammar">Check sentence</string>
+    <string name="grammar_check_not_supported">Sentence check is available in Italian only</string>
+    <string name="grammar_check_loading">Loading the grammar checker…</string>
+    <string name="grammar_check_empty">No text to check</string>
+    <string name="grammar_check_selection">Remove the selection to check the text</string>
+    <string name="grammar_check_ok">No errors found</string>
+    <string name="grammar_check_no_more">No more errors</string>
+    <string name="grammar_check_failed">Grammar check not available: %s</string>
     <string name="word_right" tools:keep="@string/word_right">Word right</string>
     <string name="page_up" tools:keep="@string/page_up">Page up</string>
     <string name="page_down" tools:keep="@string/page_down">Page down</string>

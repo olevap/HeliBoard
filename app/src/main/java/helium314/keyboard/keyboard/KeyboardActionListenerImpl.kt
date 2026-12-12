@@ -104,6 +104,9 @@ class KeyboardActionListenerImpl(private val latinIME: LatinIME, private val inp
     }
 
     override fun onCodeInput(primaryCode: Int, x: Int, y: Int, isKeyRepeat: Boolean) {
+        // Tastiera BB: controllo frase; qualsiasi altro tasto chiude il controllo e rimette il cursore a posto
+        if (primaryCode == KeyCode.GRAMMAR_CHECK) return latinIME.runGrammarCheck()
+        latinIME.endGrammarSession()
         when (primaryCode) {
             KeyCode.TOGGLE_AUTOCORRECT -> return settings.toggleAutoCorrect()
             KeyCode.TOGGLE_INCOGNITO_MODE -> {

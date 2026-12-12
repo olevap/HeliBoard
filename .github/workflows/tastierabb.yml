@@ -36,3 +36,44 @@ jobs:
           name: reports
           path: '*/build/reports'
         if: ${{ failure() }}
+
+  grammar-test:
+    # prova LanguageTool su un vero Android (emulatore), con la build debug minimizzata come la release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - uses: gradle/actions/setup-gradle@v3
+
+      - name: Build debug APK
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Run grammar self-test on emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          script: |
+            adb install -r app/build/outputs/apk/debug/TastieraBB_*-debug.apk
+            adb logcat -c
+            adb shell am start -W -n olevap.tastierabb.debug/helium314.keyboard.latin.grammar.GrammarSelfTestActivity
+            sleep 30
+            adb logcat -d -s TastieraBBGrammar:* AndroidRuntime:E System.err:W > grammar.log || true
+            cat grammar.log
+            grep -q "RESULT OK" grammar.log

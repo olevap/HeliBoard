@@ -329,6 +329,14 @@
     <string name="load">Carica</string>
     <string name="button_save_file">Esporta (file)</string>
     <string name="word_left" tools:keep="@string/word_left">Parola a sinistra</string>
+    <string name="grammar" tools:keep="@string/grammar">Controlla frase</string>
+    <string name="grammar_check_not_supported">Il controllo della frase è disponibile solo in italiano</string>
+    <string name="grammar_check_loading">Carico il correttore grammaticale…</string>
+    <string name="grammar_check_empty">Non c\'è testo da controllare</string>
+    <string name="grammar_check_selection">Togli la selezione per controllare il testo</string>
+    <string name="grammar_check_ok">Nessun errore trovato ✓</string>
+    <string name="grammar_check_no_more">Non ci sono altri errori ✓</string>
+    <string name="grammar_check_failed">Controllo grammaticale non disponibile: %s</string>
     <string name="word_right" tools:keep="@string/word_right">Parola a destra</string>
     <string name="page_start" tools:keep="@string/page_start">Inizio documento</string>
     <string name="page_end" tools:keep="@string/page_end">Fine documento</string>
