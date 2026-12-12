@@ -17,6 +17,18 @@ buildscript {
 
 allprojects {
     repositories {
+        // Tastiera BB: LanguageTool è compilato per la versione "jre" di Guava. Con i metadati Gradle,
+        // su Android verrebbe scelta la versione "android", incompatibile (es. Supplier). Per Guava si usa
+        // quindi il solo file POM, così vale la versione indicata (33.5.0-jre).
+        exclusiveContent {
+            forRepository {
+                maven("https://repo.maven.apache.org/maven2") {
+                    name = "MavenCentralGuavaPomOnly"
+                    metadataSources { mavenPom(); artifact() }
+                }
+            }
+            filter { includeModule("com.google.guava", "guava") }
+        }
         google()
         mavenCentral()
         maven { url = uri("https://jitpack.io") }

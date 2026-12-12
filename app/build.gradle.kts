@@ -183,6 +183,10 @@ android {
     }
 }
 
+configurations.all {
+    resolutionStrategy.force("com.google.guava:guava:33.5.0-jre") // Tastiera BB: LanguageTool
+}
+
 dependencies {
     // androidx
     implementation("androidx.core:core-ktx:1.17.0") // 1.18.0 requires minSdk 23
@@ -258,6 +262,7 @@ dependencies {
         exclude(group = "com.google.j2objc")
     }
     implementation("io.grpc:grpc-api:1.75.0") // poche classi referenziate dal motore di LanguageTool
+    implementation("com.google.guava:guava:33.5.0-jre") // versione per cui è compilato LanguageTool (vedi build.gradle.kts principale)
 
     // test
     testImplementation(kotlin("test"))
