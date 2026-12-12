@@ -5,6 +5,8 @@ PKG=olevap.tastierabb.debug
 adb install -r app/build/outputs/apk/debug/TastieraBB_*-debug.apk
 adb logcat -c
 adb shell am start -W -n $PKG/helium314.keyboard.latin.grammar.GrammarSelfTestActivity
+sleep 1
+PID=$(adb shell pidof $PKG | tr -d '\r')
 ok=1
 for i in $(seq 1 36); do
   sleep 5
@@ -12,8 +14,13 @@ for i in $(seq 1 36); do
 done
 echo "===== grammar log ====="
 adb logcat -d -s TastieraBBGrammar:* TastieraBBRegex:* AndroidRuntime:E
-PID=$(adb shell pidof $PKG | tr -d '\r')
 echo "===== app log (pid $PID) ====="
-if [ -n "$PID" ]; then adb logcat -d --pid=$PID | tail -150; else adb logcat -d | grep -iE "tastierabb|FATAL|ANR|lowmemory|OutOfMemory" | tail -80; fi
+adb logcat -d | grep -E " $PID +[0-9]+ " | grep -vE "TastieraBBRegex" | tail -120
+echo "===== regex fallbacks ====="
+adb logcat -d -s TastieraBBRegex:* | tail -40
+echo "===== crash / kill ====="
+adb logcat -d | grep -iE "fatal signal|backtrace|DEBUG   :|lowmemorykiller.*kill|ANR in|has died" | tail -40
+echo "===== exit info ====="
+adb shell dumpsys activity exit-info $PKG | head -40
 if [ $ok -ne 0 ]; then echo "no result in 180 s"; exit 1; fi
 adb logcat -d -s TastieraBBGrammar:* | grep -q "RESULT OK"
