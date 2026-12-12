@@ -526,6 +526,8 @@ public class LatinIME extends InputMethodService implements
         mInputLogic.updateEmojiDictionary(locale);
         if (currentSettingsValues.mWordProcessorCorrection)
             helium314.keyboard.latin.inputlogic.WordProcessorCorrection.INSTANCE.preload(this, locale);
+        if (helium314.keyboard.latin.utils.ToolbarUtilsKt.getEnabledToolbarKeys(KtxKt.prefs(this)).contains(helium314.keyboard.latin.utils.ToolbarKey.GRAMMAR))
+            GrammarChecker.INSTANCE.preload(this, locale);
         mStatsUtilsManager.onLoadSettings(this, currentSettingsValues);
     }
 

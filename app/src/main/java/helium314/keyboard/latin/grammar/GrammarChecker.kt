@@ -41,6 +41,21 @@ object GrammarChecker {
         fun onResult(issues: List<Issue>?, error: Throwable?)
     }
 
+    /**
+     * Carica LanguageTool in background qualche secondo dopo l'avvio della tastiera, così il primo
+     * "Controlla frase" è immediato (il caricamento richiede alcuni secondi e circa 30 MB di memoria).
+     */
+    fun preload(context: Context, locale: Locale) {
+        if (!isSupported(locale) || isLoaded(locale)) return
+        val appContext = context.applicationContext
+        mainHandler.postDelayed({
+            executor.execute {
+                runCatching { getTool(appContext, locale.language.lowercase(Locale.ROOT)) }
+                    .exceptionOrNull()?.let { Log.e(TAG, "grammar preload failed", it) }
+            }
+        }, 8000)
+    }
+
     /** Controlla [text] in background; [callback] viene chiamato sul thread principale. */
     fun check(context: Context, text: String, locale: Locale, callback: Callback) {
         val appContext = context.applicationContext

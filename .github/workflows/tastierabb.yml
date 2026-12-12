@@ -54,10 +54,7 @@ jobs:
       - name: Build debug APK
         run: |
           chmod +x gradlew
-          ./gradlew :app:dependencyInsight --dependency com.google.guava:guava --configuration debugRuntimeClasspath | grep -vE "^\s*$" | head -40
           ./gradlew assembleDebug --stacktrace
-          unzip -l app/build/outputs/apk/debug/*.apk | tail -1
-          for f in app/build/outputs/apk/debug/*.apk; do unzip -p "$f" 'classes*.dex' > /tmp/all.dex; done; strings /tmp/all.dex | grep -c "Lcom/google/common/base/Supplier;" || true
 
       - name: Enable KVM
         run: |
