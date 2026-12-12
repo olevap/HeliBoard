@@ -5,6 +5,9 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -29,6 +32,16 @@ jobs:
         with:
           name: TastieraBB
           path: app/build/outputs/apk/release/*.apk
+
+      - name: Pubblica come Release (link diretto all'APK)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          APK=$(ls app/build/outputs/apk/release/*.apk | head -1)
+          NAME=$(basename "$APK" .apk)
+          gh release create "bb-${{ github.run_number }}" "$APK" --repo "${{ github.repository }}" --target "${{ github.sha }}" \
+            --title "Tastiera BB ${NAME#TastieraBB_} (build ${{ github.run_number }})" \
+            --notes "APK firmato compilato da GitHub Actions. Installa sopra la versione precedente." --latest
 
       - name: Archive reports for failed job
         uses: actions/upload-artifact@v4
