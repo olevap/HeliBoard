@@ -13,11 +13,11 @@ android {
         applicationId = "olevap.tastierabb"
         minSdk = 21
         targetSdk = 37
-        versionCode = 4302
-        versionName = "4.3-bb2"
+        versionCode = 4303
+        versionName = "4.3-bb3"
         ndk {
             abiFilters.clear()
-            abiFilters.addAll(listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64"))
+            abiFilters.addAll(listOf("arm64-v8a")) // Tastiera BB: solo telefoni a 64 bit (CMF Phone 1, P40)
         }
         proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
     }

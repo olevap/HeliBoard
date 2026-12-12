@@ -30,9 +30,15 @@ object WordProcessorCorrection {
             }.getOrDefault(emptyMap())
         }
 
+    /** Carica la tabella in anticipo (in background), così il primo spazio non legge file. */
+    fun preload(context: Context, locale: Locale) {
+        val language = locale.language.lowercase(Locale.ROOT)
+        if (!tables.containsKey(language)) Thread { table(context.applicationContext, language) }.start()
+    }
+
     /** @return the corrected word, or null if nothing should change */
     fun correct(context: Context, typed: String, locale: Locale): String? {
-        if (typed.length < 1 || typed.any { it.isDigit() }) return null
+        if (typed.isEmpty() || typed.any { it.isDigit() }) return null
         val language = locale.language.lowercase(Locale.ROOT)
 
         // 1. replacement table, case-insensitive with case restored
@@ -44,9 +50,10 @@ object WordProcessorCorrection {
         val letters = typed.filter { it.isLetter() }
         if (letters.length < 3) return null
 
-        // 2. two initial capitals: "CIao" -> "Ciao"
-        if (typed[0].isUpperCase() && typed[1].isUpperCase() && typed.drop(2) != "s" && typed.drop(2).any { it.isLowerCase() }
-            && typed.drop(2).none { it.isUpperCase() }) {
+        // 2. two initial capitals: "CIao" -> "Ciao" (ma non sigle al plurale come "PCs")
+        val rest = typed.substring(2)
+        if (typed[0].isUpperCase() && typed[1].isUpperCase() && rest != "s"
+            && rest.any { it.isLowerCase() } && rest.none { it.isUpperCase() }) {
             return typed.substring(0, 1) + typed.substring(1).lowercase(locale)
         }
 

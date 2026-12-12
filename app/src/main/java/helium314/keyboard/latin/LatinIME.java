@@ -523,6 +523,8 @@ public class LatinIME extends InputMethodService implements
         refreshPersonalizationDictionarySession(currentSettingsValues);
         mInputLogic.mSuggest.clearNextWordSuggestionsCache();
         mInputLogic.updateEmojiDictionary(locale);
+        if (currentSettingsValues.mWordProcessorCorrection)
+            helium314.keyboard.latin.inputlogic.WordProcessorCorrection.INSTANCE.preload(this, locale);
         mStatsUtilsManager.onLoadSettings(this, currentSettingsValues);
     }
 
@@ -1357,8 +1359,7 @@ public class LatinIME extends InputMethodService implements
         // Cache the auto-correction in accessibility code so we can speak it if the user
         // touches a key that will insert it.
         AccessibilityUtils.Companion.getInstance().setAutoCorrection(suggestedWords);
-        FlickSuggestions.INSTANCE.update(suggestedWords);
-        invalidateMainKeyboardView();
+        if (FlickSuggestions.INSTANCE.update(suggestedWords)) invalidateMainKeyboardView();
     }
 
     @Override
@@ -1398,8 +1399,7 @@ public class LatinIME extends InputMethodService implements
     // and there is a selection of text or it's the start of a line.
     @Override
     public void setNeutralSuggestionStrip() {
-        FlickSuggestions.INSTANCE.clear();
-        invalidateMainKeyboardView();
+        if (FlickSuggestions.INSTANCE.clear()) invalidateMainKeyboardView();
         final SettingsValues currentSettings = mSettings.getCurrent();
         if (tryShowClipboardSuggestion()) {
             // clipboard suggestion has been set
