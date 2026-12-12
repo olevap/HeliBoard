@@ -48,7 +48,7 @@ android {
 
     defaultConfig {
         applicationId = "olevap.tastierabb"
-        minSdk = 21
+        minSdk = 26 // Tastiera BB: niente desugaring dei metodi di interfaccia, che rompeva fastutil (LanguageTool)
         targetSdk = 37
         versionCode = 4304
         versionName = "4.3-bb4"
