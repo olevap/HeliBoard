@@ -14,7 +14,6 @@
 -dontobfuscate
 
 # Tastiera BB: LanguageTool carica lingue, regole e filtri per riflessione
--keep class helium314.keyboard.latin.grammar.compat.** { *; }
 -keep class org.languagetool.** { *; }
 -keep class morfologik.** { *; }
 -keep class net.loomchild.segment.** { *; }

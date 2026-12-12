@@ -160,6 +160,7 @@ dependencies {
     // Le dipendenze escluse servono solo al server, ai controlli remoti o ad altre lingue
     // (verificato caricando l'italiano senza di esse).
     implementation("org.languagetool:language-it:6.8") {
+        exclude(group = "net.loomchild", module = "segment") // copia adattata ad Android in src/main/java/net/loomchild
         exclude(group = "io.grpc", module = "grpc-netty-shaded")
         exclude(group = "io.grpc", module = "grpc-core")
         exclude(group = "io.grpc", module = "grpc-stub")
