@@ -69,11 +69,4 @@ jobs:
           arch: x86_64
           target: google_apis
           disable-animations: true
-          script: |
-            adb install -r app/build/outputs/apk/debug/TastieraBB_*-debug.apk
-            adb logcat -c
-            adb shell am start -W -n olevap.tastierabb.debug/helium314.keyboard.latin.grammar.GrammarSelfTestActivity
-            sleep 30
-            adb logcat -d -s TastieraBBGrammar:* TastieraBBRegex:* AndroidRuntime:E > grammar.log || true
-            cat grammar.log
-            grep -q "RESULT OK" grammar.log
+          script: bash .github/scripts/grammar_test.sh
