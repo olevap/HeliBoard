@@ -4,6 +4,7 @@ package helium314.keyboard.latin.grammar
 import android.content.Context
 import android.os.Handler
 import android.os.Looper
+import helium314.keyboard.latin.grammar.compat.XmlCompat
 import helium314.keyboard.latin.utils.Log
 import org.languagetool.JLanguageTool
 import org.languagetool.Languages
@@ -64,6 +65,9 @@ object GrammarChecker {
 
     private fun getTool(context: Context, language: String): JLanguageTool {
         synchronized(tools) { tools[language] }?.let { return it }
+        // le classi di compatibilità vengono cercate per nome con il class loader del thread
+        Thread.currentThread().contextClassLoader = GrammarChecker::class.java.classLoader
+        XmlCompat.install()
         val lt = JLanguageTool(Languages.getLanguageForShortCode(language))
         val ignore = loadWordList(context, "grammar/anglicismi_$language.txt")
         if (ignore.isNotEmpty()) {
