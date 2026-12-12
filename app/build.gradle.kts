@@ -10,7 +10,8 @@ import org.objectweb.asm.Opcodes
 
 /**
  * Tastiera BB: dentro LanguageTool le chiamate regex vengono reindirizzate a RegexCompat,
- * che adatta le espressioni di Java desktop al motore ICU di Android (es. toglie "(?U)").
+ * che adatta le espressioni di Java desktop al motore ICU di Android (es. toglie "(?U)"),
+ * e le opzioni dei parser XML a XmlCompat, che ignora quelle che il parser di Android non conosce.
  */
 abstract class RegexCompatFactory : AsmClassVisitorFactory<InstrumentationParameters.None> {
     override fun createClassVisitor(classContext: ClassContext, nextClassVisitor: ClassVisitor): ClassVisitor =
@@ -20,11 +21,18 @@ abstract class RegexCompatFactory : AsmClassVisitorFactory<InstrumentationParame
                 return object : MethodVisitor(Opcodes.ASM9, mv) {
                     override fun visitMethodInsn(opcode: Int, owner: String, name: String, desc: String, isInterface: Boolean) {
                         val helper = "helium314/keyboard/latin/grammar/RegexCompat"
+                        val xml = "helium314/keyboard/latin/grammar/XmlCompat"
                         if (opcode == Opcodes.INVOKESTATIC && owner == "java/util/regex/Pattern" && (name == "compile" || name == "matches")) {
                             super.visitMethodInsn(Opcodes.INVOKESTATIC, helper, name, desc, false)
                         } else if (opcode == Opcodes.INVOKEVIRTUAL && owner == "java/lang/String"
                             && name in setOf("matches", "replaceAll", "replaceFirst", "split") && desc.startsWith("(Ljava/lang/String;")) {
                             super.visitMethodInsn(Opcodes.INVOKESTATIC, helper, "s_$name", "(Ljava/lang/String;" + desc.substring(1), false)
+                        } else if (owner == "org/xml/sax/XMLReader" && name == "setFeature") {
+                            super.visitMethodInsn(Opcodes.INVOKESTATIC, xml, "xr_setFeature", "(Lorg/xml/sax/XMLReader;" + desc.substring(1), false)
+                        } else if (owner == "javax/xml/parsers/SAXParserFactory" && (name == "setFeature" || name == "setXIncludeAware")) {
+                            super.visitMethodInsn(Opcodes.INVOKESTATIC, xml, "spf_$name", "(Ljavax/xml/parsers/SAXParserFactory;" + desc.substring(1), false)
+                        } else if (owner == "javax/xml/parsers/DocumentBuilderFactory" && (name == "setFeature" || name == "setXIncludeAware")) {
+                            super.visitMethodInsn(Opcodes.INVOKESTATIC, xml, "dbf_$name", "(Ljavax/xml/parsers/DocumentBuilderFactory;" + desc.substring(1), false)
                         } else {
                             super.visitMethodInsn(opcode, owner, name, desc, isInterface)
                         }
