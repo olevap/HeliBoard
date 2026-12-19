@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Decode an AOSP/HeliBoard v202 static .dict into words, frequencies and bigrams.
-Output TSV lines:  W<TAB>word<TAB>freq[<TAB>flags]   and   B<TAB>word<TAB>next<TAB>freq4
+Output: the TSV read by BuildDict.java (H key value | W word freq offensive | B word next prob | S word shortcut freq);
+bigram probabilities are reconstructed from the 4-bit stored value.
 """
 import struct, sys
 
@@ -79,18 +80,28 @@ def decode(path):
                 pos = end
     return header, words, bigrams, shortcuts
 
-if __name__ == '__main__':
-    header, words, bigrams, shortcuts = decode(sys.argv[1])
-    out = open(sys.argv[2], 'w', encoding='utf-8')
-    out.write('H\t' + repr(header) + '\n')
+def bigram_probability(unigram, diff4):
+    """Undo the 4-bit encoding of a bigram: centre of the step chosen by
+    BinaryDictEncoderUtils.getBigramFrequencyDiff, so re-encoding gives the same value."""
+    step = (255 - unigram) / 16.5
+    return min(255, round(unigram + 1 + (diff4 + 1) * step))
+
+
+def to_tsv(path):
+    """Yield BuildDict TSV lines (H/W/B/S) that rebuild the same dictionary."""
+    header, words, bigrams, shortcuts = decode(path)
+    for k, v in header.items():
+        yield f'H\t{k}\t{v}\n'
     for w, f, fl in words.values():
-        out.write(f'W\t{w}\t{f}\t{fl}\n')
-    missing = 0
+        yield f'W\t{w}\t{f}\t{fl & 1}\n'
     for s, t, f in bigrams:
         if s in words and t in words:
-            out.write(f'B\t{words[s][0]}\t{words[t][0]}\t{f}\n')
-        else:
-            missing += 1
+            yield f'B\t{words[s][0]}\t{words[t][0]}\t{bigram_probability(words[t][1], f)}\n'
     for w, s, f in shortcuts:
-        out.write(f'S\t{w}\t{s}\t{f}\n')
-    print(header, len(words), 'words', len(bigrams), 'bigrams', missing, 'unresolved', len(shortcuts), 'shortcuts', file=sys.stderr)
+        yield f'S\t{w}\t{s}\t{f}\n'
+
+
+if __name__ == '__main__':
+    # uso: dictdump.py main_it.dict uscita.tsv
+    with open(sys.argv[2], 'w', encoding='utf-8') as out:
+        out.writelines(to_tsv(sys.argv[1]))

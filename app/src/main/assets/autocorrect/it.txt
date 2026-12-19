@@ -53,6 +53,7 @@ aggredi	aggredì
 aggressivita	aggressività
 aggressivita'	aggressività
 agilita	agilità
+agira	agirà
 agiro	agirò
 ahime	ahimè
 ahimé	ahimè
@@ -86,6 +87,7 @@ ando	andò
 ando'	andò
 andra	andrà
 andra'	andrà
+andro	andrò
 andro'	andrò
 annientero	annienterò
 annoiera	annoierà
@@ -606,6 +608,7 @@ falo'	falò
 falsita	falsità
 familiarita	familiarità
 familiarita'	familiarità
+fara	farà
 fara'	farà
 faro'	farò
 fatalita	fatalità
@@ -677,6 +680,7 @@ gettera	getterà
 gettero	getterò
 gia	già
 gia'	già
+giacchè	giacché
 gile	gilè
 giochera	giocherà
 giochero	giocherò
@@ -837,6 +841,7 @@ irregolarita	irregolarità
 irregolarita'	irregolarità
 irritabilita	irritabilità
 iscrivero	iscriverò
+l'attivita	l'attività
 la'	là
 laggiu	laggiù
 laggiu'	laggiù
@@ -868,6 +873,7 @@ li'	lì
 liberera	libererà
 liberera'	libererà
 liberero	libererò
+liberta	libertà
 liberta'	libertà
 licenziera	licenzierà
 licenziero	licenzierò
@@ -955,6 +961,7 @@ mostrero'	mostrerò
 mostro'	mostrò
 mostruosita	mostruosità
 multiproprieta	multiproprietà
+muni	munì
 muovera	muoverà
 muovero	muoverò
 narghile	narghilè
@@ -986,6 +993,7 @@ nudita	nudità
 nullita	nullità
 nutrira	nutrirà
 nutriro	nutrirò
+nè	né
 obbediro	obbedirò
 obblighera	obbligherà
 obesita	obesità
@@ -1067,6 +1075,7 @@ pensero'	penserò
 penso'	pensò
 pentira	pentirà
 pentiro	pentirò
+perche	perché
 perche'	perché
 perchè	perché
 percio	perciò
@@ -1153,6 +1162,7 @@ presentero	presenterò
 presentero'	presenterò
 presento'	presentò
 pressoche	pressoché
+pressochè	pressoché
 prestera	presterà
 prestero	presterò
 prevedibilita	prevedibilità
@@ -1443,6 +1453,7 @@ sapra	saprà
 sapra'	saprà
 sapro	saprò
 sapro'	saprò
+sara	sarà
 sara'	sarà
 saro	sarò
 saro'	sarò
@@ -1535,8 +1546,10 @@ servira	servirà
 servira'	servirà
 serviro	servirò
 servitu	servitù
+sessantatre	sessantatré
 sessualita	sessualità
 sessualita'	sessualità
+settantatre	settantatré
 severita	severità
 sfidero	sfiderò
 sforzero	sforzerò
@@ -1565,7 +1578,6 @@ sobrieta	sobrietà
 societa	società
 societa'	società
 soddisfera	soddisferà
-sofa	sofà
 soffochera	soffocherà
 soffrira	soffrirà
 soffriro	soffrirò

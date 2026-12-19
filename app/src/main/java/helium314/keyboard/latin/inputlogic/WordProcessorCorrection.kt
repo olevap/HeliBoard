@@ -37,8 +37,8 @@ object WordProcessorCorrection {
     }
 
     /**
-     * @param isKnownWord true se la parola esiste così com'è nei dizionari (es. "iOS", "mRNA"): le regole
-     *   sulle maiuscole non la toccano
+     * @param isKnownWord true se la parola esiste così com'è nei dizionari (es. "iOS", "mRNA", "Sara"): le
+     *   regole sulle maiuscole e la tabella non la toccano
      * @return the corrected word, or null if nothing should change
      */
     fun correct(context: Context, typed: String, locale: Locale, isKnownWord: (String) -> Boolean): String? {
@@ -48,6 +48,8 @@ object WordProcessorCorrection {
         // 1. replacement table, case-insensitive with case restored
         val lower = typed.lowercase(locale)
         table(context, language)[lower]?.let { replacement ->
+            // un nome con la maiuscola che esiste nel dizionario resta com'è: "Sara" non diventa "Sarà"
+            if (typed != lower && isKnownWord(typed)) return null
             return applyCase(typed, replacement, locale)
         }
 

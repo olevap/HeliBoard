@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Build the enlarged Italian word list + bigram language model for Tastiera BB."""
-import math, re, bisect, collections, time
+import math, os, re, bisect, collections, time
 
-D = '/home/claude/data/'
+D = os.environ.get('DATA', 'data') + '/'
+ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../app/src/main/assets')
 old, oldflags = {}, {}
 for l in open('it_old.tsv', encoding='utf-8'):
     p = l.rstrip('\n').split('\t')
@@ -56,7 +57,7 @@ for w in modern.split():
         added += 1
 
 # anglicisms common in Italian (shared list with the grammar checker)
-for l in open('/home/claude/heliboard/app/src/main/assets/grammar/anglicismi_it.txt', encoding='utf-8'):
+for l in open(ASSETS + '/grammar/anglicismi_it.txt', encoding='utf-8'):
     w = l.strip()
     if not w or w.startswith('#') or ' ' in w:
         continue

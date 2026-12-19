@@ -1,6 +1,6 @@
-import sys, time
+import os, sys, time
 from spylls.hunspell import Dictionary
-d = Dictionary.from_files('/home/claude/data/it_IT')
+d = Dictionary.from_files(os.environ.get('DATA', 'data') + '/it_IT')
 t=time.time(); n=0
 words=[l.split('\t') for l in open(sys.argv[1],encoding='utf-8')]
 lim=int(sys.argv[3]) if len(sys.argv)>3 else len(words)
