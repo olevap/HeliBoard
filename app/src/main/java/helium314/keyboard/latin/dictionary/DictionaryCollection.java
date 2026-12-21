@@ -91,6 +91,15 @@ public final class DictionaryCollection extends Dictionary {
     }
 
     @Override
+    public int getFrequencyAfter(final String previousWord, final String word) {
+        int maxFreq = -1;
+        for (int i = mDictionaries.size() - 1; i >= 0; --i) {
+            maxFreq = Math.max(mDictionaries.get(i).getFrequencyAfter(previousWord, word), maxFreq);
+        }
+        return maxFreq;
+    }
+
+    @Override
     public WordProperty getWordProperty(String word, boolean isBeginningOfSentence) {
         for (Dictionary dictionary : mDictionaries) {
             WordProperty property = dictionary.getWordProperty(word, isBeginningOfSentence);

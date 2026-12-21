@@ -56,6 +56,7 @@ import helium314.keyboard.latin.settings.Settings;
 import helium314.keyboard.latin.settings.SettingsValues;
 import helium314.keyboard.latin.settings.SpacingAndPunctuations;
 import helium314.keyboard.latin.suggestions.PunctuationSuggestions;
+import helium314.keyboard.latin.suggestions.SmartTyping;
 import helium314.keyboard.latin.suggestions.Suggest;
 import helium314.keyboard.latin.suggestions.Suggest.OnGetSuggestedWordsCallback;
 import helium314.keyboard.latin.suggestions.SuggestedWords;
@@ -1161,6 +1162,7 @@ public final class InputLogic {
             } else {
                 commitTyped(settingsValues, StringUtils.newSingleCodePointString(codePoint));
             }
+            fixTextWithPreviousWords(settingsValues);
         }
 
         final boolean swapWeakSpace = tryStripSpaceAndReturnWhetherShouldSwapInstead(event, inputTransaction);
@@ -1230,7 +1232,9 @@ public final class InputLogic {
                 // A double quote behaves like it's usually followed by space if we're inside
                 // a double quote.
                 if (wasComposingWord
-                        && settingsValues.mAutospaceAfterPunctuation
+                        && (settingsValues.mAutospaceAfterPunctuation
+                            // no colon, semicolon and period: they are used in emoticons, times and addresses
+                            || settingsValues.mSmartSpacing && (codePoint == ',' || codePoint == '!' || codePoint == '?'))
                         && (settingsValues.isUsuallyFollowedBySpace(codePoint) || isInsideDoubleQuoteOrAfterDigit)) {
                     mSpaceState = SpaceState.PHANTOM;
                 }
@@ -2373,6 +2377,22 @@ public final class InputLogic {
         } else {
             StatsUtils.onWordCommitUserTyped(stringToCommit, isBatchMode);
         }
+    }
+
+    /**
+     * Tastiera BB: corrections that need the words before the one just committed, like "rocca di mezzo" -> "Rocca di Mezzo".
+     * Called after committing the word and before its separator.
+     */
+    private void fixTextWithPreviousWords(SettingsValues settingsValues) {
+        if (!settingsValues.mSmartSpacing || !settingsValues.mAutoCorrectEnabled || isInlineEmojiSearchAction()) return;
+        final CharSequence before = mConnection.getTextBeforeCursor(60, 0);
+        if (TextUtils.isEmpty(before)) return;
+        final String text = before.toString();
+        final String fixed = SmartTyping.fixTextBeforeCursor(text);
+        if (fixed == null || fixed.length() > text.length()) return;
+        mConnection.deleteTextBeforeCursor(fixed.length());
+        mConnection.commitText(fixed, 1);
+        mLastComposedWord.deactivate(); // more than one word changed, so the last one can't be reverted alone
     }
 
     /** Tastiera BB: commit a word-processor style correction (accents, double capitals, caps lock). */

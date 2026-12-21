@@ -581,6 +581,26 @@ class DictionaryFacilitatorImpl : DictionaryFacilitator {
     override fun isValidSpellingWord(word: String): Boolean =
         dictionaryGroups.any { isValidWord(word, DictionaryFacilitator.ALL_DICTIONARY_TYPES, it) }
 
+    override fun getWordFrequency(word: String): Int {
+        if (word.isEmpty() || isBlacklisted(word)) return Dictionary.NOT_A_PROBABILITY
+        val main = maxOfMainDictionaries { it.getFrequency(word) }
+        if (main >= 0) return main
+        val isPersonal = dictionaryGroups.any { isValidWord(word, DictionaryFacilitator.DYNAMIC_DICTIONARY_TYPES, it) }
+        return if (isPersonal) PERSONAL_WORD_FREQUENCY else Dictionary.NOT_A_PROBABILITY
+    }
+
+    override fun getWordFrequencyIgnoringCaseAndAccents(word: String): Int =
+        maxOfMainDictionaries { it.getMaxFrequencyOfExactMatches(word) }
+
+    override fun getWordFrequencyAfter(previousWord: String, word: String): Int =
+        maxOfMainDictionaries { it.getFrequencyAfter(previousWord, word) }
+
+    private inline fun maxOfMainDictionaries(frequency: (Dictionary) -> Int): Int {
+        var max = Dictionary.NOT_A_PROBABILITY
+        dictionaryGroups.forEach { group -> group.getDict(Dictionary.TYPE_MAIN)?.let { max = maxOf(max, frequency(it)) } }
+        return max
+    }
+
     // this is unused, so leave it for now (redirecting to isValidWord seems to defeat the purpose...)
     override fun isValidSuggestionWord(word: String): Boolean {
         return isValidWord(word, DictionaryFacilitator.ALL_DICTIONARY_TYPES, dictionaryGroups[0])
@@ -617,6 +637,9 @@ class DictionaryFacilitatorImpl : DictionaryFacilitator {
         }
 
     companion object {
+        /** Tastiera BB: weight of personal words and contacts, compared to main dictionary frequencies */
+        private const val PERSONAL_WORD_FREQUENCY = 130
+
         private val TAG = DictionaryFacilitatorImpl::class.java.simpleName
 
         // HACK: This threshold is being used when adding a capitalized entry in the User History dictionary.

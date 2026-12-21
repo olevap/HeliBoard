@@ -359,6 +359,11 @@ public final class BinaryDictionary extends Dictionary {
         return getMaxProbabilityOfExactMatchesNative(mNativeDict, codePoints);
     }
 
+    @Override
+    public int getFrequencyAfter(final String previousWord, final String word) {
+        return getNgramProbability(new NgramContext(new NgramContext.WordInfo(previousWord)), word);
+    }
+
     public boolean isValidNgram(final NgramContext ngramContext, final String word) {
         return getNgramProbability(ngramContext, word) != NOT_A_PROBABILITY;
     }

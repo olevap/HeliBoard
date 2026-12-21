@@ -114,6 +114,11 @@ public abstract class Dictionary {
         return NOT_A_PROBABILITY;
     }
 
+    /** Get the frequency of the word when it follows previousWord, or the plain frequency if the pair is unknown. */
+    public int getFrequencyAfter(final String previousWord, final String word) {
+        return getFrequency(word);
+    }
+
     /**
      * Compares the contents of the character array with the typed word and returns true if they
      * are the same.

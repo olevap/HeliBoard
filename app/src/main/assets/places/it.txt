@@ -1,0 +1,7899 @@
+# Comuni italiani (dati ISTAT, progetto comuni-json, licenza MIT): nome<TAB>importanza 0-5
+Abano Terme	2
+Abbadia Cerreto	0
+Abbadia Lariana	1
+Abbadia San Salvatore	2
+Abbasanta	1
+Abbateggio	2
+Abbiategrasso	3
+Abetone Cutigliano	1
+Abriola	1
+Acate	2
+Accadia	1
+Acceglio	0
+Accettura	1
+Acciano	2
+Accumoli	0
+Acerenza	1
+Acerno	1
+Acerra	3
+Aci Bonaccorsi	1
+Aci Castello	2
+Aci Catena	3
+Aci Sant'Antonio	2
+Acireale	3
+Acquafondata	0
+Acquaformosa	0
+Acquafredda	1
+Acqualagna	1
+Acquanegra Cremonese	0
+Acquanegra sul Chiese	1
+Acquapendente	2
+Acquappesa	1
+Acquaro	1
+Acquasanta Terme	1
+Acquasparta	1
+Acquaviva Collecroce	0
+Acquaviva Picena	1
+Acquaviva Platani	0
+Acquaviva d'Isernia	0
+Acquaviva delle Fonti	3
+Acquedolci	2
+Acqui Terme	3
+Acri	3
+Acuto	1
+Adelfia	2
+Adrano	3
+Adrara San Martino	1
+Adrara San Rocco	0
+Adria	3
+Adro	2
+Affi	1
+Affile	1
+Afragola	4
+Africo	1
+Agazzano	1
+Agerola	2
+Aggius	1
+Agira	2
+Agliana	2
+Agliano Terme	1
+Aglientu	0
+Agliè	1
+Agna	1
+Agnadello	1
+Agnana Calabra	0
+Agnone	2
+Agnosine	1
+Agordo	1
+Agosta	1
+Agra	0
+Agrate Brianza	2
+Agrate Conturbia	1
+Agrigento	4
+Agropoli	3
+Agugliano	1
+Agugliaro	0
+Aicurzio	1
+Aidomaggiore	0
+Aidone	1
+Aielli	2
+Aiello Calabro	1
+Aiello del Friuli	1
+Aiello del Sabato	1
+Aieta	0
+Ailano	0
+Ailoche	0
+Airasca	1
+Airola	2
+Airole	0
+Airuno	1
+Aisone	0
+Ala	2
+Ala di Stura	0
+Alagna	0
+Alagna Valsesia	0
+Alanno	3
+Alano di Piave	1
+Alassio	2
+Alatri	3
+Alba	3
+Alba Adriatica	4
+Albagiara	0
+Albairate	1
+Albanella	2
+Albano Laziale	3
+Albano Sant'Alessandro	2
+Albano Vercellese	0
+Albano di Lucania	0
+Albaredo Arnaboldi	0
+Albaredo d'Adige	2
+Albaredo per San Marco	0
+Albareto	1
+Albaretto della Torre	0
+Albavilla	2
+Albenga	3
+Albera Ligure	0
+Alberobello	2
+Alberona	0
+Albese con Cassano	1
+Albettone	1
+Albi	0
+Albiano	1
+Albiano d'Ivrea	1
+Albiate	2
+Albidona	0
+Albignasego	3
+Albinea	2
+Albino	2
+Albiolo	1
+Albisola Superiore	2
+Albissola Marina	2
+Albizzate	2
+Albonese	0
+Albosaggia	1
+Albugnano	0
+Albuzzano	1
+Alcamo	3
+Alcara li Fusi	1
+Aldeno	1
+Aldino	1
+Ales	1
+Alessandria	4
+Alessandria del Carretto	0
+Alessandria della Rocca	1
+Alessano	2
+Alezio	2
+Alfano	0
+Alfedena	2
+Alfianello	1
+Alfiano Natta	0
+Alfonsine	2
+Alghero	3
+Algua	0
+Alia	1
+Aliano	0
+Alice Bel Colle	0
+Alice Castello	1
+Alife	2
+Alimena	1
+Aliminusa	0
+Allai	0
+Alleghe	0
+Allein	0
+Allerona	1
+Alliste	2
+Allumiere	1
+Alluvioni Piovera	1
+Almenno San Bartolomeo	2
+Almenno San Salvatore	2
+Almese	2
+Almè	2
+Alonte	1
+Alpago	2
+Alpette	0
+Alpignano	2
+Alseno	1
+Alserio	0
+Alta Val Tidone	1
+Alta Valle Intelvi	1
+Altamura	4
+Altare	1
+Altavalle	1
+Altavilla Irpina	1
+Altavilla Milicia	2
+Altavilla Monferrato	0
+Altavilla Silentina	2
+Altavilla Vicentina	2
+Altidona	1
+Altilia	0
+Altino	3
+Altissimo	1
+Altivole	2
+Alto	0
+Alto Reno Terme	2
+Alto Sermenza	0
+Altofonte	2
+Altomonte	1
+Altopascio	2
+Altopiano della Vigolana	1
+Alviano	1
+Alvignano	1
+Alvito	1
+Alzano Lombardo	2
+Alzano Scrivia	0
+Alzate Brianza	2
+Alà dei Sardi	1
+Alì	0
+Alì Terme	1
+Amalfi	2
+Amandola	1
+Amantea	2
+Amaro	0
+Amaroni	1
+Amaseno	1
+Amato	0
+Amatrice	1
+Ambivere	1
+Amblar-Don	0
+Ameglia	1
+Amelia	2
+Amendolara	1
+Ameno	0
+Amorosi	1
+Ampezzo	0
+Anacapri	2
+Anagni	3
+Ancarano	3
+Ancona	4
+Andali	0
+Andalo	0
+Andalo Valtellino	0
+Andezeno	1
+Andora	2
+Andorno Micca	1
+Andrano	1
+Andrate	0
+Andreis	0
+Andretta	1
+Andria	4
+Andriano	0
+Anela	0
+Anfo	0
+Angera	2
+Anghiari	2
+Angiari	1
+Angolo Terme	1
+Angri	3
+Angrogna	0
+Anguillara Sabazia	2
+Anguillara Veneta	1
+Annicco	1
+Annone Veneto	1
+Annone di Brianza	1
+Anoia	1
+Antegnate	1
+Anterivo	0
+Antey-Saint-André	0
+Anticoli Corrado	0
+Antignano	0
+Antillo	0
+Antonimina	0
+Antrodoco	1
+Antrona Schieranco	0
+Anversa degli Abruzzi	2
+Anzano del Parco	1
+Anzano di Puglia	1
+Anzi	1
+Anzio	3
+Anzola d'Ossola	0
+Anzola dell'Emilia	2
+Aosta	3
+Apecchio	1
+Apice	2
+Apiro	1
+Apollosa	1
+Appiano Gentile	2
+Appiano sulla strada del vino	2
+Appignano	1
+Appignano del Tronto	1
+Aprica	1
+Apricale	0
+Apricena	2
+Aprigliano	1
+Aprilia	4
+Aquara	1
+Aquila d'Arroscia	0
+Aquileia	1
+Aquilonia	1
+Aquino	2
+Aradeo	2
+Aragona	2
+Aramengo	0
+Arba	0
+Arborea	1
+Arborio	0
+Arbus	2
+Arcade	1
+Arce	2
+Arcene	1
+Arcevia	1
+Archi	3
+Arcidosso	1
+Arcinazzo Romano	0
+Arcisate	2
+Arco	2
+Arcola	2
+Arcole	2
+Arconate	2
+Arcore	2
+Arcugnano	2
+Ardara	0
+Ardauli	0
+Ardea	3
+Ardenno	1
+Ardesio	1
+Ardore	1
+Arena	1
+Arena Po	1
+Arenzano	2
+Arese	2
+Arezzo	4
+Argegno	0
+Argelato	2
+Argenta	3
+Argentera	0
+Arguello	0
+Argusto	0
+Ari	2
+Ariano Irpino	3
+Ariano nel Polesine	1
+Ariccia	2
+Arielli	2
+Arienzo	2
+Arignano	0
+Aritzo	0
+Arizzano	1
+Arlena di Castro	0
+Arluno	2
+Armeno	1
+Armento	0
+Armo	0
+Armungia	0
+Arnad	0
+Arnara	1
+Arnasco	0
+Arnesano	1
+Arola	0
+Arona	2
+Arosio	1
+Arpaia	1
+Arpaise	0
+Arpino	2
+Arquata Scrivia	2
+Arquata del Tronto	0
+Arquà Petrarca	1
+Arquà Polesine	1
+Arre	1
+Arrone	1
+Arsago Seprio	1
+Arsiero	1
+Arsita	2
+Arsiè	1
+Arsoli	1
+Arta Terme	1
+Artegna	1
+Artena	2
+Artogne	1
+Arvier	0
+Arzachena	2
+Arzago d'Adda	1
+Arzana	1
+Arzano	3
+Arzergrande	1
+Arzignano	3
+Ascea	2
+Asciano	2
+Ascoli Piceno	4
+Ascoli Satriano	2
+Ascrea	0
+Asiago	2
+Asigliano Veneto	0
+Asigliano Vercellese	0
+Asola	2
+Asolo	2
+Assago	2
+Assemini	3
+Assisi	3
+Asso	1
+Assolo	0
+Assoro	2
+Asti	4
+Asuni	0
+Ateleta	2
+Atella	1
+Atena Lucana	1
+Atessa	4
+Atina	1
+Atrani	0
+Atri	4
+Atripalda	2
+Attigliano	1
+Attimis	1
+Atzara	0
+Augusta	3
+Auletta	1
+Aulla	2
+Aurano	0
+Aurigo	0
+Auronzo di Cadore	1
+Ausonia	1
+Austis	0
+Avegno	1
+Avelengo	0
+Avella	2
+Avellino	4
+Averara	0
+Aversa	3
+Avetrana	2
+Avezzano	5
+Aviano	2
+Aviatico	0
+Avigliana	2
+Avigliano	2
+Avigliano Umbro	1
+Avio	1
+Avise	0
+Avola	3
+Avolasca	0
+Ayas	0
+Aymavilles	1
+Azeglio	0
+Azzanello	0
+Azzano Decimo	2
+Azzano Mella	1
+Azzano San Paolo	2
+Azzano d'Asti	0
+Azzate	1
+Azzio	0
+Azzone	0
+Baceno	0
+Bacoli	3
+Badalucco	0
+Badesi	1
+Badia	1
+Badia Calavena	1
+Badia Pavese	0
+Badia Polesine	2
+Badia Tedalda	0
+Badolato	1
+Bagaladi	0
+Bagheria	3
+Bagnacavallo	2
+Bagnara Calabra	2
+Bagnara di Romagna	1
+Bagnaria	0
+Bagnaria Arsa	1
+Bagnasco	0
+Bagnatica	1
+Bagni di Lucca	2
+Bagno a Ripoli	3
+Bagno di Romagna	2
+Bagnoli Irpino	1
+Bagnoli del Trigno	0
+Bagnoli di Sopra	1
+Bagnolo Cremasco	1
+Bagnolo Mella	2
+Bagnolo Piemonte	2
+Bagnolo San Vito	2
+Bagnolo del Salento	1
+Bagnolo di Po	0
+Bagnolo in Piano	2
+Bagnone	1
+Bagnoregio	1
+Bagolino	1
+Baia e Latina	1
+Baiano	1
+Bairo	0
+Baiso	1
+Bajardo	0
+Balangero	1
+Baldichieri d'Asti	0
+Baldissero Canavese	0
+Baldissero Torinese	1
+Baldissero d'Alba	0
+Balestrate	2
+Balestrino	0
+Ballabio	1
+Ballao	0
+Balme	0
+Balmuccia	0
+Balocco	0
+Balsorano	3
+Balvano	1
+Balzola	0
+Banari	0
+Banchette	1
+Bannio Anzino	0
+Banzi	0
+Baone	1
+Baradili	0
+Baragiano	1
+Baranello	1
+Barano d'Ischia	2
+Baranzate	2
+Barasso	1
+Baratili San Pietro	0
+Barbania	1
+Barbara	0
+Barbarano Mossano	2
+Barbarano Romano	0
+Barbaresco	0
+Barbariga	1
+Barbata	0
+Barberino Tavarnelle	2
+Barberino di Mugello	2
+Barbianello	0
+Barbiano	1
+Barbona	0
+Barcellona Pozzo di Gotto	3
+Barcis	0
+Bard	0
+Bardello	1
+Bardi	1
+Bardineto	0
+Bardolino	2
+Bardonecchia	1
+Bareggio	2
+Barengo	0
+Baressa	0
+Barete	2
+Barga	2
+Bargagli	1
+Barge	2
+Barghe	0
+Bari	5
+Bari Sardo	1
+Bariano	1
+Baricella	2
+Barile	1
+Barisciano	3
+Barlassina	2
+Barletta	4
+Barni	0
+Barolo	0
+Barone Canavese	0
+Baronissi	2
+Barrafranca	2
+Barrali	0
+Barrea	2
+Barumini	0
+Barzago	1
+Barzana	1
+Barzanò	2
+Barzio	0
+Basaluzzo	1
+Bascapè	1
+Baschi	1
+Basciano	3
+Baselga di Pinè	1
+Baselice	1
+Basiano	1
+Basicò	0
+Basiglio	2
+Basiliano	2
+Bassano Bresciano	1
+Bassano Romano	1
+Bassano del Grappa	3
+Bassano in Teverina	0
+Bassiano	1
+Bassignana	1
+Bastia Mondovì	0
+Bastia Umbra	3
+Bastida Pancarana	0
+Bastiglia	1
+Battaglia Terme	1
+Battifollo	0
+Battipaglia	3
+Battuda	0
+Baucina	1
+Bauladu	0
+Baunei	1
+Baveno	1
+Bedero Valcuvia	0
+Bedizzole	2
+Bedollo	0
+Bedonia	1
+Bedulita	0
+Bee	0
+Beinasco	2
+Beinette	1
+Belcastro	0
+Belfiore	1
+Belforte Monferrato	0
+Belforte all'Isauro	0
+Belforte del Chienti	1
+Belgioioso	2
+Belgirate	0
+Bella	2
+Bellagio	1
+Bellano	1
+Bellante	4
+Bellaria-Igea Marina	2
+Bellegra	1
+Bellino	0
+Bellinzago Lombardo	1
+Bellinzago Novarese	2
+Bellizzi	2
+Bellona	2
+Bellosguardo	0
+Belluno	4
+Bellusco	2
+Belmonte Calabro	1
+Belmonte Castello	0
+Belmonte Mezzagno	2
+Belmonte Piceno	0
+Belmonte del Sannio	0
+Belmonte in Sabina	0
+Belpasso	3
+Belsito	0
+Belvedere Langhe	0
+Belvedere Marittimo	2
+Belvedere Ostrense	1
+Belvedere di Spinello	1
+Belveglio	0
+Belvì	0
+Bema	0
+Bene Lario	0
+Bene Vagienna	1
+Benestare	1
+Benetutti	1
+Benevello	0
+Benevento	4
+Benna	0
+Bentivoglio	2
+Berbenno	1
+Berbenno di Valtellina	1
+Berceto	1
+Berchidda	1
+Beregazzo con Figliaro	1
+Bereguardo	1
+Bergamasco	0
+Bergamo	4
+Bergantino	1
+Bergeggi	0
+Bergolo	0
+Berlingo	1
+Bernalda	2
+Bernareggio	2
+Bernate Ticino	1
+Bernezzo	1
+Bertinoro	2
+Bertiolo	1
+Bertonico	0
+Berzano di San Pietro	0
+Berzano di Tortona	0
+Berzo Demo	1
+Berzo Inferiore	1
+Berzo San Fermo	0
+Besana in Brianza	2
+Besano	1
+Besate	1
+Besenello	1
+Besenzone	0
+Besnate	2
+Besozzo	2
+Bessude	0
+Bettola	1
+Bettona	1
+Beura-Cardezza	0
+Bevagna	2
+Beverino	1
+Bevilacqua	1
+Biancavilla	3
+Bianchi	0
+Bianco	1
+Biandrate	0
+Biandronno	1
+Bianzano	0
+Bianzone	0
+Bianzè	1
+Biassono	2
+Bibbiano	2
+Bibbiena	2
+Bibbona	1
+Bibiana	1
+Biccari	1
+Bicinicco	1
+Bidonì	0
+Biella	4
+Bienno	1
+Bieno	0
+Bientina	2
+Binago	1
+Binasco	2
+Binetto	1
+Bioglio	0
+Bionaz	0
+Bione	0
+Birori	0
+Bisaccia	1
+Bisacquino	1
+Bisceglie	3
+Bisegna	2
+Bisenti	3
+Bisignano	2
+Bistagno	1
+Bisuschio	1
+Bitetto	2
+Bitonto	3
+Bitritto	2
+Bitti	1
+Bivona	1
+Bivongi	0
+Bizzarone	1
+Bleggio Superiore	1
+Blello	0
+Blera	1
+Blessagno	0
+Blevio	0
+Blufi	0
+Boara Pisani	1
+Bobbio	1
+Bobbio Pellice	0
+Boca	0
+Bocchigliero	0
+Boccioleto	0
+Bocenago	0
+Bodio Lomnago	1
+Boffalora d'Adda	1
+Boffalora sopra Ticino	1
+Bogliasco	1
+Bognanco	0
+Bogogno	0
+Boissano	1
+Bojano	2
+Bolano	2
+Bolgare	2
+Bollate	3
+Bollengo	1
+Bologna	5
+Bolognano	2
+Bolognetta	1
+Bolognola	0
+Bolotana	1
+Bolsena	1
+Boltiere	2
+Bolzano	4
+Bolzano Novarese	0
+Bolzano Vicentino	2
+Bomarzo	1
+Bomba	2
+Bompensiere	0
+Bompietro	0
+Bomporto	2
+Bonarcado	1
+Bonassola	0
+Bonate Sopra	2
+Bonate Sotto	2
+Bonavigo	1
+Bondeno	2
+Bondone	0
+Bonea	0
+Bonefro	1
+Bonemerse	0
+Bonifati	1
+Bonito	1
+Bonnanaro	0
+Bono	1
+Bonorva	1
+Bonvicino	0
+Borbona	0
+Borca di Cadore	0
+Bordano	0
+Bordighera	2
+Bordolano	0
+Bore	0
+Boretto	2
+Borgarello	1
+Borgaro Torinese	2
+Borgetto	2
+Borghetto Lodigiano	1
+Borghetto Santo Spirito	2
+Borghetto d'Arroscia	0
+Borghetto di Borbera	1
+Borghetto di Vara	0
+Borghi	1
+Borgia	2
+Borgiallo	0
+Borgio Verezzi	1
+Borgo Chiese	1
+Borgo Lares	0
+Borgo Mantovano	2
+Borgo Pace	0
+Borgo Priolo	0
+Borgo San Dalmazzo	2
+Borgo San Giacomo	2
+Borgo San Giovanni	1
+Borgo San Lorenzo	2
+Borgo San Martino	0
+Borgo San Siro	0
+Borgo Ticino	1
+Borgo Tossignano	1
+Borgo Val di Taro	2
+Borgo Valbelluna	2
+Borgo Valsugana	2
+Borgo Velino	0
+Borgo Veneto	2
+Borgo Vercelli	1
+Borgo Virgilio	2
+Borgo a Mozzano	2
+Borgo d'Ale	1
+Borgo d'Anaunia	1
+Borgo di Terzo	0
+Borgocarbonara	1
+Borgofranco d'Ivrea	1
+Borgolavezzaro	1
+Borgomale	0
+Borgomanero	3
+Borgomaro	0
+Borgomasino	0
+Borgomezzavalle	0
+Borgone Susa	1
+Borgonovo Val Tidone	2
+Borgoratto Alessandrino	0
+Borgoratto Mormorolo	0
+Borgoricco	2
+Borgorose	1
+Borgosatollo	2
+Borgosesia	2
+Bormida	0
+Bormio	1
+Bornasco	1
+Borno	1
+Boroneddu	0
+Borore	1
+Borrello	2
+Borriana	0
+Borso del Grappa	2
+Bortigali	0
+Bortigiadas	0
+Borutta	0
+Borzonasca	1
+Bosa	2
+Bosaro	1
+Boschi Sant'Anna	0
+Bosco Chiesanuova	1
+Bosco Marengo	1
+Bosconero	1
+Boscoreale	3
+Boscotrecase	2
+Bosia	0
+Bosio	0
+Bosisio Parini	1
+Bosnasco	0
+Bossico	0
+Bossolasco	0
+Botricello	1
+Botrugno	1
+Bottanuco	2
+Botticino	2
+Bottidda	0
+Bova	0
+Bova Marina	1
+Bovalino	2
+Bovegno	1
+Boves	2
+Bovezzo	2
+Boville Ernica	2
+Bovino	1
+Bovisio-Masciago	2
+Bovolenta	1
+Bovolone	2
+Bozzole	0
+Bozzolo	1
+Bra	3
+Bracca	0
+Bracciano	2
+Bracigliano	2
+Braies	0
+Brallo di Pregola	0
+Brancaleone	1
+Brandico	1
+Brandizzo	2
+Branzi	0
+Braone	0
+Brebbia	1
+Breda di Piave	2
+Bregano	0
+Breganze	2
+Bregnano	2
+Brembate	2
+Brembate di Sopra	2
+Brembio	1
+Breme	0
+Brendola	2
+Brenna	1
+Brennero	1
+Breno	1
+Brenta	1
+Brentino Belluno	0
+Brentonico	1
+Brenzone sul Garda	1
+Brescello	2
+Brescia	4
+Bresimo	0
+Bressana Bottarone	1
+Bressanone	3
+Bressanvido	1
+Bresso	3
+Brezzo di Bedero	0
+Briaglia	0
+Briatico	1
+Bricherasio	1
+Brienno	0
+Brienza	1
+Briga Alta	0
+Briga Novarese	1
+Brignano Gera d'Adda	2
+Brignano-Frascata	0
+Brindisi	4
+Brindisi Montagna	0
+Brinzio	0
+Briona	0
+Brione	0
+Briosco	2
+Brisighella	2
+Brissago-Valtravaglia	0
+Brissogne	0
+Brittoli	2
+Brivio	1
+Broccostella	1
+Brogliano	1
+Brognaturo	0
+Brolo	2
+Brondello	0
+Broni	2
+Bronte	2
+Bronzolo	1
+Brossasco	0
+Brosso	0
+Brovello-Carpugnino	0
+Brozolo	0
+Brugherio	3
+Brugine	2
+Brugnato	0
+Brugnera	2
+Bruino	2
+Brumano	0
+Brunate	1
+Brunello	0
+Brunico	2
+Bruno	0
+Brusaporto	2
+Brusasco	1
+Brusciano	2
+Brusimpiano	0
+Brusnengo	1
+Brusson	0
+Bruzolo	1
+Bruzzano Zeffirio	0
+Bubbiano	1
+Bubbio	0
+Buccheri	1
+Bucchianico	4
+Bucciano	1
+Buccinasco	3
+Buccino	2
+Bucine	2
+Buddusò	1
+Budoia	1
+Budoni	1
+Budrio	2
+Buggerru	0
+Buggiano	2
+Buglio in Monte	1
+Bugnara	2
+Buguggiate	1
+Buja	2
+Bulciago	1
+Bulgarograsso	1
+Bultei	0
+Bulzi	0
+Buonabitacolo	1
+Buonalbergo	1
+Buonconvento	1
+Buonvicino	1
+Burago di Molgora	1
+Burcei	1
+Burgio	1
+Burgos	0
+Buriasco	0
+Burolo	0
+Buronzo	0
+Busachi	0
+Busalla	2
+Busano	1
+Busca	2
+Buscate	1
+Buscemi	0
+Buseto Palizzolo	1
+Busnago	2
+Bussero	2
+Busseto	2
+Bussi sul Tirino	3
+Busso	0
+Bussolengo	2
+Bussoleno	2
+Busto Arsizio	4
+Busto Garolfo	2
+Butera	1
+Buti	2
+Buttapietra	2
+Buttigliera Alta	2
+Buttigliera d'Asti	1
+Buttrio	1
+Cabella Ligure	0
+Cabiate	2
+Cabras	2
+Caccamo	2
+Caccuri	1
+Cadegliano-Viconago	1
+Cadelbosco di Sopra	2
+Cadeo	2
+Caderzone Terme	0
+Cadoneghe	2
+Cadorago	2
+Cadrezzate con Osmate	1
+Caerano di San Marco	2
+Cafasse	1
+Caggiano	1
+Cagli	2
+Cagliari	4
+Caglio	0
+Cagnano Amiterno	2
+Cagnano Varano	2
+Caianello	1
+Caiazzo	2
+Caines	0
+Caino	1
+Caiolo	0
+Cairano	0
+Cairate	2
+Cairo Montenotte	2
+Caivano	3
+Calabritto	1
+Calalzo di Cadore	1
+Calamandrana	1
+Calamonaci	0
+Calangianus	1
+Calanna	0
+Calasca-Castiglione	0
+Calascibetta	1
+Calascio	2
+Calasetta	1
+Calatabiano	2
+Calatafimi-Segesta	2
+Calcata	0
+Calceranica al Lago	0
+Calci	2
+Calciano	0
+Calcinaia	2
+Calcinate	2
+Calcinato	2
+Calcio	2
+Calco	2
+Caldaro sulla strada del vino	2
+Caldarola	1
+Calderara di Reno	2
+Caldes	0
+Caldiero	2
+Caldogno	2
+Caldonazzo	1
+Calendasco	1
+Calenzano	2
+Calestano	1
+Calice Ligure	1
+Calice al Cornoviglio	0
+Calimera	2
+Calitri	1
+Calizzano	1
+Callabiana	0
+Calliano	1
+Calolziocorte	2
+Calopezzati	0
+Calosso	0
+Caloveto	0
+Caltabellotta	1
+Caltagirone	3
+Caltanissetta	4
+Caltavuturo	1
+Caltignaga	1
+Calto	0
+Caltrano	1
+Calusco d'Adda	2
+Caluso	2
+Calvagese della Riviera	1
+Calvanico	1
+Calvatone	0
+Calvello	1
+Calvene	0
+Calvenzano	1
+Calvera	0
+Calvi	1
+Calvi Risorta	2
+Calvi dell'Umbria	1
+Calvignano	0
+Calvignasco	0
+Calvisano	2
+Calvizzano	2
+Camagna Monferrato	0
+Camaiore	3
+Camandona	0
+Camastra	1
+Cambiago	2
+Cambiano	2
+Cambiasca	1
+Camburzano	0
+Camerana	0
+Camerano	2
+Camerano Casasco	0
+Camerata Cornello	0
+Camerata Nuova	0
+Camerata Picena	1
+Cameri	2
+Camerino	2
+Camerota	2
+Camigliano	1
+Camini	0
+Camino	0
+Camino al Tagliamento	1
+Camisano	0
+Camisano Vicentino	2
+Cammarata	2
+Camogli	2
+Campagna	2
+Campagna Lupia	2
+Campagnano di Roma	2
+Campagnatico	1
+Campagnola Cremasca	0
+Campagnola Emilia	2
+Campana	1
+Camparada	1
+Campegine	2
+Campello sul Clitunno	1
+Campertogno	0
+Campi Bisenzio	3
+Campi Salentina	2
+Campiglia Cervo	0
+Campiglia Marittima	2
+Campiglia dei Berici	1
+Campiglione Fenile	0
+Campione d'Italia	1
+Campitello di Fassa	0
+Campli	4
+Campo Calabro	1
+Campo Ligure	1
+Campo San Martino	2
+Campo Tures	2
+Campo di Giove	2
+Campo di Trens	1
+Campo nell'Elba	1
+Campobasso	4
+Campobello di Licata	2
+Campobello di Mazara	2
+Campochiaro	0
+Campodarsego	2
+Campodenno	0
+Campodimele	0
+Campodipietra	1
+Campodolcino	0
+Campodoro	1
+Campofelice di Fitalia	0
+Campofelice di Roccella	2
+Campofilone	1
+Campofiorito	0
+Campoformido	2
+Campofranco	1
+Campogalliano	2
+Campolattaro	0
+Campoli Appennino	1
+Campoli del Monte Taburno	1
+Campolieto	0
+Campolongo Maggiore	2
+Campolongo Tapogliano	0
+Campomaggiore	0
+Campomarino	2
+Campomorone	2
+Camponogara	2
+Campora	0
+Camporeale	1
+Camporgiano	1
+Camporosso	2
+Camporotondo Etneo	1
+Camporotondo di Fiastrone	0
+Camposampiero	2
+Camposano	2
+Camposanto	1
+Campospinoso	0
+Campotosto	2
+Camugnano	1
+Canal San Bovo	1
+Canale	2
+Canale Monterano	1
+Canale d'Agordo	0
+Canaro	1
+Canazei	1
+Cancellara	0
+Cancello ed Arnone	2
+Canda	0
+Candela	1
+Candelo	2
+Candia Canavese	0
+Candia Lomellina	1
+Candiana	1
+Candida	0
+Candidoni	0
+Candiolo	2
+Canegrate	2
+Canelli	2
+Canepina	1
+Caneva	2
+Canicattini Bagni	2
+Canicattì	3
+Canino	2
+Canischio	0
+Canistro	2
+Canna	0
+Cannalonga	0
+Cannara	1
+Cannero Riviera	0
+Canneto Pavese	0
+Canneto sull'Oglio	1
+Cannobio	1
+Cannole	1
+Canolo	0
+Canonica d'Adda	1
+Canosa Sannita	2
+Canosa di Puglia	3
+Canosio	0
+Canossa	1
+Cansano	2
+Cantagallo	1
+Cantalice	1
+Cantalupa	1
+Cantalupo Ligure	0
+Cantalupo in Sabina	1
+Cantalupo nel Sannio	0
+Cantarana	0
+Cantello	1
+Canterano	0
+Cantiano	1
+Cantoira	0
+Cantù	3
+Canzano	3
+Canzo	2
+Caorle	2
+Caorso	1
+Capaccio Paestum	3
+Capaci	2
+Capalbio	1
+Capannoli	2
+Capannori	3
+Capena	2
+Capergnanica	1
+Capestrano	2
+Capiago Intimiano	2
+Capistrano	0
+Capistrello	4
+Capitignano	2
+Capizzi	1
+Capizzone	0
+Capo d'Orlando	2
+Capo di Ponte	1
+Capodimonte	1
+Capodrise	2
+Capoliveri	1
+Capolona	2
+Caponago	2
+Caporciano	2
+Caposele	1
+Capoterra	3
+Capovalle	0
+Cappadocia	2
+Cappella Cantone	0
+Cappella Maggiore	1
+Cappella de' Picenardi	0
+Cappelle sul Tavo	3
+Capracotta	0
+Capraia Isola	0
+Capraia e Limite	2
+Capralba	1
+Capranica	2
+Capranica Prenestina	0
+Caprarica di Lecce	1
+Caprarola	2
+Caprauna	0
+Caprese Michelangelo	1
+Caprezzo	0
+Capri	2
+Capri Leone	1
+Capriana	0
+Capriano del Colle	1
+Capriata d'Orba	1
+Capriate San Gervasio	2
+Capriati a Volturno	1
+Caprie	1
+Capriglia Irpina	1
+Capriglio	0
+Caprile	0
+Caprino Bergamasco	1
+Caprino Veronese	2
+Capriolo	2
+Capriva del Friuli	1
+Capua	2
+Capurso	2
+Caraffa del Bianco	0
+Caraffa di Catanzaro	1
+Caraglio	2
+Caramagna Piemonte	1
+Caramanico Terme	3
+Carapelle	2
+Carapelle Calvisio	2
+Carasco	1
+Carassai	0
+Carate Brianza	2
+Carate Urio	0
+Caravaggio	2
+Caravate	1
+Caravino	0
+Caravonica	0
+Carbognano	1
+Carbonara Scrivia	0
+Carbonara al Ticino	1
+Carbonara di Nola	1
+Carbonate	1
+Carbone	0
+Carbonera	2
+Carbonia	3
+Carcare	2
+Carceri	1
+Carcoforo	0
+Cardano al Campo	2
+Cardedu	1
+Cardeto	1
+Cardinale	1
+Cardito	3
+Cardè	0
+Careggine	0
+Carema	0
+Carenno	0
+Carentino	0
+Careri	1
+Caresana	0
+Caresanablot	0
+Carezzano	0
+Carfizzi	0
+Cargeghe	0
+Cariati	2
+Carife	0
+Carignano	2
+Carimate	1
+Carinaro	2
+Carini	3
+Carinola	2
+Carisio	0
+Carisolo	0
+Carlantino	0
+Carlazzo	1
+Carlentini	2
+Carlino	1
+Carloforte	2
+Carlopoli	1
+Carmagnola	3
+Carmiano	2
+Carmignano	2
+Carmignano di Brenta	2
+Carnago	2
+Carnate	2
+Carobbio degli Angeli	1
+Carolei	1
+Carona	0
+Caronia	1
+Caronno Pertusella	2
+Caronno Varesino	1
+Carosino	2
+Carovigno	2
+Carovilli	0
+Carpaneto Piacentino	2
+Carpanzano	0
+Carpegna	1
+Carpenedolo	2
+Carpeneto	0
+Carpi	4
+Carpiano	1
+Carpignano Salentino	1
+Carpignano Sesia	1
+Carpineti	1
+Carpineto Romano	1
+Carpineto Sinello	2
+Carpineto della Nora	2
+Carpino	1
+Carpinone	0
+Carrara	4
+Carrega Ligure	0
+Carro	0
+Carrodano	0
+Carrosio	0
+Carrè	1
+Carrù	1
+Carsoli	4
+Cartigliano	1
+Cartignano	0
+Cartoceto	2
+Cartosio	0
+Cartura	1
+Carugate	2
+Carugo	2
+Carunchio	2
+Carvico	1
+Carzano	0
+Casabona	1
+Casacalenda	1
+Casacanditella	2
+Casagiove	2
+Casal Cermelli	0
+Casal Velino	1
+Casal di Principe	3
+Casalanguida	2
+Casalattico	0
+Casalbeltrame	0
+Casalbordino	4
+Casalbore	1
+Casalborgone	1
+Casalbuono	0
+Casalbuttano ed Uniti	1
+Casalciprano	0
+Casalduni	0
+Casale Corte Cerro	1
+Casale Cremasco-Vidolasco	1
+Casale Litta	1
+Casale Marittimo	0
+Casale Monferrato	3
+Casale di Scodosia	1
+Casale sul Sile	2
+Casalecchio di Reno	3
+Casaleggio Boiro	0
+Casaleggio Novara	0
+Casaleone	2
+Casaletto Ceredano	0
+Casaletto Lodigiano	1
+Casaletto Spartano	0
+Casaletto Vaprio	1
+Casaletto di Sopra	0
+Casalfiumanese	1
+Casalgrande	2
+Casalgrasso	0
+Casali del Manco	2
+Casalincontrada	3
+Casalino	1
+Casalmaggiore	2
+Casalmaiocco	1
+Casalmorano	1
+Casalmoro	1
+Casalnoceto	0
+Casalnuovo Monterotaro	1
+Casalnuovo di Napoli	3
+Casaloldo	1
+Casalpusterlengo	2
+Casalromano	1
+Casalserugo	2
+Casaluce	2
+Casalvecchio Siculo	0
+Casalvecchio di Puglia	1
+Casalvieri	1
+Casalvolone	0
+Casalzuigno	0
+Casamarciano	1
+Casamassima	2
+Casamicciola Terme	2
+Casandrino	2
+Casanova Elvo	0
+Casanova Lerrone	0
+Casanova Lonati	0
+Casape	0
+Casapesenna	2
+Casapinta	0
+Casaprota	0
+Casapulla	2
+Casarano	3
+Casargo	0
+Casarile	1
+Casarsa della Delizia	2
+Casarza Ligure	2
+Casasco	0
+Casatenovo	2
+Casatisma	0
+Casavatore	2
+Casazza	1
+Cascia	1
+Casciago	1
+Casciana Terme Lari	2
+Cascina	3
+Cascinette d'Ivrea	0
+Casei Gerola	1
+Caselette	1
+Casella	1
+Caselle Landi	1
+Caselle Lurani	1
+Caselle Torinese	2
+Caselle in Pittari	1
+Caserta	4
+Casier	2
+Casignana	0
+Casina	1
+Casirate d'Adda	1
+Caslino d'Erba	1
+Casnate con Bernate	1
+Casnigo	1
+Casola Valsenio	1
+Casola di Napoli	1
+Casola in Lunigiana	0
+Casole d'Elsa	1
+Casoli	4
+Casorate Primo	2
+Casorate Sempione	2
+Casorezzo	2
+Casoria	4
+Casorzo	0
+Casperia	0
+Caspoggio	1
+Cassacco	1
+Cassago Brianza	1
+Cassano Irpino	0
+Cassano Magnago	3
+Cassano Spinola	1
+Cassano Valcuvia	0
+Cassano all'Ionio	2
+Cassano d'Adda	2
+Cassano delle Murge	2
+Cassaro	0
+Cassiglio	0
+Cassina Rizzardi	1
+Cassina Valsassina	0
+Cassina de' Pecchi	2
+Cassinasco	0
+Cassine	1
+Cassinelle	0
+Cassinetta di Lugagnano	1
+Cassino	3
+Cassola	2
+Cassolnovo	2
+Castagnaro	1
+Castagneto Carducci	2
+Castagneto Po	1
+Castagnito	1
+Castagnole Monferrato	0
+Castagnole Piemonte	1
+Castagnole delle Lanze	1
+Castana	0
+Castano Primo	2
+Casteggio	2
+Castegnato	2
+Castegnero	1
+Castel Baronia	0
+Castel Boglione	0
+Castel Bolognese	2
+Castel Campagnano	1
+Castel Castagna	2
+Castel Condino	0
+Castel Focognano	1
+Castel Frentano	3
+Castel Gabbiano	0
+Castel Gandolfo	2
+Castel Giorgio	1
+Castel Goffredo	2
+Castel Guelfo di Bologna	1
+Castel Ivano	1
+Castel Madama	2
+Castel Maggiore	2
+Castel Mella	2
+Castel Morrone	1
+Castel Ritaldi	1
+Castel Rocchero	0
+Castel Rozzone	1
+Castel San Giorgio	2
+Castel San Giovanni	2
+Castel San Lorenzo	1
+Castel San Niccolò	1
+Castel San Pietro Romano	0
+Castel San Pietro Terme	3
+Castel San Vincenzo	0
+Castel Sant'Angelo	0
+Castel Sant'Elia	1
+Castel Viscardo	1
+Castel Vittorio	0
+Castel Volturno	3
+Castel d'Aiano	1
+Castel d'Ario	1
+Castel d'Azzano	2
+Castel del Giudice	0
+Castel del Monte	2
+Castel del Piano	1
+Castel del Rio	0
+Castel di Casio	1
+Castel di Ieri	2
+Castel di Iudica	1
+Castel di Lama	2
+Castel di Lucio	0
+Castel di Sangro	4
+Castel di Sasso	0
+Castel di Tora	0
+Castelbaldo	1
+Castelbelforte	1
+Castelbellino	1
+Castelbello-Ciardes	1
+Castelbianco	0
+Castelbottaccio	0
+Castelbuono	2
+Castelcivita	1
+Castelcovati	2
+Castelcucco	1
+Casteldaccia	2
+Casteldelci	0
+Casteldelfino	0
+Casteldidone	0
+Castelfidardo	2
+Castelfiorentino	2
+Castelforte	1
+Castelfranci	1
+Castelfranco Emilia	3
+Castelfranco Piandiscò	2
+Castelfranco Veneto	3
+Castelfranco di Sotto	2
+Castelfranco in Miscano	0
+Castelgerundo	1
+Castelgomberto	2
+Castelgrande	0
+Castelguglielmo	1
+Castelguidone	2
+Castell'Alfero	1
+Castell'Arquato	1
+Castell'Azzara	1
+Castell'Umberto	1
+Castellabate	2
+Castellafiume	2
+Castellalto	4
+Castellammare del Golfo	2
+Castellammare di Stabia	4
+Castellamonte	2
+Castellana Grotte	2
+Castellana Sicula	1
+Castellaneta	2
+Castellania Coppi	0
+Castellanza	2
+Castellar Guidobono	0
+Castellarano	2
+Castellaro	0
+Castellazzo Bormida	1
+Castellazzo Novarese	0
+Castelleone	2
+Castelleone di Suasa	1
+Castellero	0
+Castelletto Cervo	0
+Castelletto Merli	0
+Castelletto Molina	0
+Castelletto Monferrato	1
+Castelletto Stura	0
+Castelletto Uzzone	0
+Castelletto d'Erro	0
+Castelletto d'Orba	1
+Castelletto di Branduzzo	0
+Castelletto sopra Ticino	2
+Castelli	2
+Castelli Calepio	2
+Castellina Marittima	1
+Castellina in Chianti	1
+Castellinaldo d'Alba	0
+Castellino Tanaro	0
+Castellino del Biferno	0
+Castelliri	1
+Castello Cabiaglio	0
+Castello Tesino	0
+Castello d'Agogna	0
+Castello d'Argile	2
+Castello del Matese	1
+Castello dell'Acqua	0
+Castello di Annone	1
+Castello di Brianza	1
+Castello di Cisterna	2
+Castello di Godego	2
+Castello-Molina di Fiemme	1
+Castellucchio	2
+Castelluccio Inferiore	1
+Castelluccio Superiore	0
+Castelluccio Valmaggiore	0
+Castelluccio dei Sauri	1
+Castelmagno	0
+Castelmarte	0
+Castelmassa	1
+Castelmauro	1
+Castelmezzano	0
+Castelmola	0
+Castelnovetto	0
+Castelnovo Bariano	1
+Castelnovo del Friuli	0
+Castelnovo di Sotto	2
+Castelnovo ne' Monti	2
+Castelnuovo	0
+Castelnuovo Belbo	0
+Castelnuovo Berardenga	2
+Castelnuovo Bocca d'Adda	1
+Castelnuovo Bormida	0
+Castelnuovo Bozzente	0
+Castelnuovo Calcea	0
+Castelnuovo Cilento	1
+Castelnuovo Don Bosco	1
+Castelnuovo Magra	2
+Castelnuovo Nigra	0
+Castelnuovo Parano	0
+Castelnuovo Rangone	2
+Castelnuovo Scrivia	2
+Castelnuovo del Garda	2
+Castelnuovo della Daunia	1
+Castelnuovo di Ceva	0
+Castelnuovo di Conza	0
+Castelnuovo di Farfa	0
+Castelnuovo di Garfagnana	2
+Castelnuovo di Porto	2
+Castelnuovo di Val di Cecina	1
+Castelpagano	1
+Castelpetroso	1
+Castelpizzuto	0
+Castelplanio	1
+Castelpoto	0
+Castelraimondo	1
+Castelrotto	2
+Castelsantangelo sul Nera	0
+Castelsaraceno	0
+Castelsardo	2
+Castelseprio	0
+Castelsilano	0
+Castelspina	0
+Casteltermini	2
+Castelveccana	1
+Castelvecchio Calvisio	2
+Castelvecchio Subequo	2
+Castelvecchio di Rocca Barbena	0
+Castelvenere	1
+Castelverde	2
+Castelverrino	0
+Castelvetere in Val Fortore	0
+Castelvetere sul Calore	1
+Castelvetrano	3
+Castelvetro Piacentino	2
+Castelvetro di Modena	2
+Castelvisconti	0
+Castenaso	2
+Castenedolo	2
+Castiadas	1
+Castiglion Fibocchi	1
+Castiglion Fiorentino	2
+Castiglione Chiavarese	1
+Castiglione Cosentino	1
+Castiglione Falletto	0
+Castiglione Messer Marino	3
+Castiglione Messer Raimondo	3
+Castiglione Olona	2
+Castiglione Tinella	0
+Castiglione Torinese	2
+Castiglione a Casauria	2
+Castiglione d'Adda	1
+Castiglione d'Orcia	1
+Castiglione dei Pepoli	2
+Castiglione del Genovesi	0
+Castiglione del Lago	2
+Castiglione della Pescaia	2
+Castiglione delle Stiviere	3
+Castiglione di Garfagnana	1
+Castiglione di Sicilia	1
+Castiglione in Teverina	1
+Castignano	1
+Castilenti	3
+Castino	0
+Castione Andevenno	1
+Castione della Presolana	1
+Castions di Strada	1
+Castiraga Vidardo	1
+Casto	1
+Castorano	1
+Castrezzato	2
+Castri di Lecce	1
+Castrignano de' Greci	1
+Castrignano del Capo	2
+Castro	1
+Castro dei Volsci	1
+Castrocaro Terme e Terra del Sole	2
+Castrocielo	1
+Castrofilippo	1
+Castrolibero	2
+Castronno	2
+Castronovo di Sicilia	1
+Castronuovo di Sant'Andrea	0
+Castropignano	0
+Castroreale	1
+Castroregio	0
+Castrovillari	3
+Catania	5
+Catanzaro	4
+Catenanuova	1
+Catignano	2
+Cattolica	2
+Cattolica Eraclea	1
+Caulonia	2
+Cautano	1
+Cava Manara	2
+Cava de' Tirreni	3
+Cavaglietto	0
+Cavaglio d'Agogna	0
+Cavaglià	1
+Cavagnolo	1
+Cavaion Veronese	2
+Cavalese	1
+Cavallerleone	0
+Cavallermaggiore	2
+Cavallino	2
+Cavallino-Treporti	2
+Cavallirio	0
+Cavareno	0
+Cavargna	0
+Cavaria con Premezzo	2
+Cavarzere	2
+Cavaso del Tomba	1
+Cavasso Nuovo	1
+Cavatore	0
+Cavazzo Carnico	0
+Cave	2
+Cavedago	0
+Cavedine	1
+Cavenago d'Adda	1
+Cavenago di Brianza	2
+Cavernago	1
+Cavezzo	2
+Cavizzana	0
+Cavour	2
+Cavriago	2
+Cavriana	1
+Cavriglia	2
+Cazzago Brabbia	0
+Cazzago San Martino	2
+Cazzano Sant'Andrea	1
+Cazzano di Tramigna	1
+Ceccano	3
+Cecima	0
+Cecina	3
+Cedegolo	0
+Cedrasco	0
+Cefalà Diana	0
+Cefalù	2
+Ceggia	2
+Ceglie Messapica	3
+Celano	4
+Celenza Valfortore	1
+Celenza sul Trigno	2
+Celico	1
+Cella Dati	0
+Cella Monte	0
+Cellamare	2
+Cellara	0
+Cellarengo	0
+Cellatica	1
+Celle Enomondo	0
+Celle Ligure	2
+Celle di Bulgheria	1
+Celle di Macra	0
+Celle di San Vito	0
+Celleno	0
+Cellere	0
+Cellino Attanasio	3
+Cellino San Marco	2
+Cellio con Breia	0
+Cellole	2
+Cembra Lisignago	1
+Cenadi	0
+Cenate Sopra	1
+Cenate Sotto	1
+Cencenighe Agordino	0
+Cene	1
+Ceneselli	1
+Cengio	1
+Centallo	2
+Cento	3
+Centola	2
+Centrache	0
+Centro Valle Intelvi	1
+Centuripe	2
+Cepagatti	4
+Ceppaloni	1
+Ceppo Morelli	0
+Ceprano	2
+Cerami	1
+Ceranesi	1
+Cerano	2
+Cerano d'Intelvi	0
+Ceranova	1
+Ceraso	1
+Cercemaggiore	1
+Cercenasco	1
+Cercepiccola	0
+Cerchiara di Calabria	1
+Cerchio	3
+Cercino	0
+Cercivento	0
+Cercola	2
+Cerda	2
+Cerea	2
+Ceregnano	1
+Cerenzia	0
+Ceres	0
+Ceresara	1
+Cereseto	0
+Ceresole Alba	1
+Ceresole Reale	0
+Cerete	1
+Ceretto Lomellina	0
+Cergnago	0
+Ceriale	2
+Ceriana	0
+Ceriano Laghetto	2
+Cerignale	0
+Cerignola	3
+Cerisano	1
+Cermenate	2
+Cermes	0
+Cermignano	3
+Cernobbio	2
+Cernusco Lombardone	1
+Cernusco sul Naviglio	3
+Cerreto Grue	0
+Cerreto Guidi	2
+Cerreto Laziale	0
+Cerreto Sannita	1
+Cerreto d'Asti	0
+Cerreto d'Esi	1
+Cerreto di Spoleto	0
+Cerretto Langhe	0
+Cerrina Monferrato	0
+Cerrione	1
+Cerro Maggiore	2
+Cerro Tanaro	0
+Cerro Veronese	1
+Cerro al Lambro	1
+Cerro al Volturno	0
+Cersosimo	0
+Certaldo	2
+Certosa di Pavia	2
+Cerva	0
+Cervara di Roma	0
+Cervarese Santa Croce	2
+Cervaro	2
+Cervasca	1
+Cervatto	0
+Cerveno	0
+Cervere	1
+Cervesina	0
+Cerveteri	3
+Cervia	3
+Cervicati	0
+Cervignano d'Adda	1
+Cervignano del Friuli	2
+Cervinara	2
+Cervino	2
+Cervo	0
+Cerzeto	0
+Cesa	2
+Cesana Brianza	1
+Cesana Torinese	0
+Cesano Boscone	3
+Cesano Maderno	3
+Cesara	0
+Cesarò	1
+Cesate	2
+Cesena	4
+Cesenatico	3
+Cesinali	1
+Cesio	0
+Cesiomaggiore	1
+Cessalto	1
+Cessaniti	1
+Cessapalombo	0
+Cessole	0
+Cetara	1
+Ceto	1
+Cetona	1
+Cetraro	2
+Ceva	2
+Cevo	0
+Challand-Saint-Anselme	0
+Challand-Saint-Victor	0
+Chambave	0
+Chamois	0
+Champdepraz	0
+Champorcher	0
+Charvensod	1
+Cherasco	2
+Cheremule	0
+Chialamberto	0
+Chiampo	2
+Chianche	0
+Chianciano Terme	2
+Chianni	0
+Chianocco	1
+Chiaramonte Gulfi	2
+Chiaramonti	1
+Chiarano	1
+Chiaravalle	2
+Chiaravalle Centrale	2
+Chiari	2
+Chiaromonte	1
+Chiauci	0
+Chiavari	3
+Chiavenna	2
+Chiaverano	1
+Chienes	1
+Chieri	3
+Chies d'Alpago	0
+Chiesa in Valmalenco	1
+Chiesanuova	0
+Chiesina Uzzanese	1
+Chieti	5
+Chieuti	1
+Chieve	1
+Chignolo Po	1
+Chignolo d'Isola	1
+Chioggia	3
+Chiomonte	0
+Chions	2
+Chiopris-Viscone	0
+Chitignano	0
+Chiuduno	2
+Chiuppano	1
+Chiuro	1
+Chiusa	2
+Chiusa Sclafani	1
+Chiusa di Pesio	1
+Chiusa di San Michele	1
+Chiusaforte	0
+Chiusanico	0
+Chiusano d'Asti	0
+Chiusano di San Domenico	1
+Chiusavecchia	0
+Chiusdino	1
+Chiusi	2
+Chiusi della Verna	1
+Chivasso	3
+Châtillon	1
+Ciampino	3
+Cianciana	1
+Cibiana di Cadore	0
+Cicagna	1
+Cicala	0
+Cicciano	2
+Cicerale	0
+Ciciliano	0
+Cicognolo	0
+Ciconio	0
+Cigliano	1
+Cigliè	0
+Cigognola	0
+Cigole	1
+Cilavegna	2
+Cimadolmo	1
+Cimbergo	0
+Ciminna	1
+Ciminà	0
+Cimitile	2
+Cimolais	0
+Cimone	0
+Cinaglio	0
+Cineto Romano	0
+Cingia de' Botti	0
+Cingoli	2
+Cinigiano	1
+Cinisello Balsamo	4
+Cinisi	2
+Cino	0
+Cinquefrondi	2
+Cintano	0
+Cinte Tesino	0
+Cinto Caomaggiore	1
+Cinto Euganeo	1
+Cinzano	0
+Ciorlano	0
+Cipressa	0
+Circello	1
+Cirigliano	0
+Cirimido	1
+Ciriè	2
+Cirò	1
+Cirò Marina	2
+Cis	0
+Cisano Bergamasco	2
+Cisano sul Neva	1
+Ciserano	2
+Cislago	2
+Cisliano	1
+Cison di Valmarino	1
+Cissone	0
+Cisterna d'Asti	0
+Cisterna di Latina	3
+Cisternino	2
+Citerna	1
+Cittadella	2
+Cittaducale	2
+Cittanova	2
+Cittareale	0
+Cittiglio	1
+Città Sant'Angelo	4
+Città della Pieve	2
+Città di Castello	3
+Civate	1
+Civezza	0
+Civezzano	1
+Civiasco	0
+Cividale del Friuli	2
+Cividate Camuno	1
+Cividate al Piano	2
+Civita	0
+Civita Castellana	2
+Civita d'Antino	2
+Civitacampomarano	0
+Civitaluparella	2
+Civitanova Marche	3
+Civitanova del Sannio	0
+Civitaquana	2
+Civitavecchia	3
+Civitella Alfedena	2
+Civitella Casanova	3
+Civitella Messer Raimondo	2
+Civitella Paganico	1
+Civitella Roveto	3
+Civitella San Paolo	1
+Civitella d'Agliano	1
+Civitella del Tronto	4
+Civitella di Romagna	1
+Civitella in Val di Chiana	2
+Civo	0
+Claino con Osteno	0
+Claut	0
+Clauzetto	0
+Clavesana	0
+Claviere	0
+Cles	2
+Cleto	0
+Clivio	1
+Clusone	2
+Coassolo Torinese	1
+Coazze	1
+Coazzolo	0
+Coccaglio	2
+Cocconato	1
+Cocquio-Trevisago	1
+Cocullo	2
+Codevigo	2
+Codevilla	0
+Codigoro	2
+Codogno	2
+Codognè	2
+Codroipo	2
+Codrongianos	0
+Coggiola	1
+Cogliate	2
+Cogne	0
+Cogoleto	2
+Cogollo del Cengio	1
+Cogorno	2
+Colazza	0
+Colceresa	2
+Colere	0
+Colfelice	1
+Coli	0
+Colico	2
+Collalto Sabino	0
+Collarmele	2
+Collazzone	1
+Colle Brianza	1
+Colle San Magno	0
+Colle Sannita	1
+Colle Santa Lucia	0
+Colle Umberto	2
+Colle d'Anchise	0
+Colle di Tora	0
+Colle di Val d'Elsa	3
+Collebeato	1
+Collecchio	2
+Collecorvino	4
+Colledara	3
+Colledimacine	2
+Colledimezzo	2
+Colleferro	3
+Collegiove	0
+Collegno	3
+Collelongo	2
+Collepardo	0
+Collepasso	2
+Collepietro	2
+Colleretto Castelnuovo	0
+Colleretto Giacosa	0
+Collesalvetti	2
+Collesano	1
+Colletorto	1
+Collevecchio	1
+Colli Verdi	0
+Colli a Volturno	0
+Colli al Metauro	2
+Colli del Tronto	1
+Colli sul Velino	0
+Colliano	1
+Collinas	0
+Collio	1
+Collobiano	0
+Colloredo di Monte Albano	1
+Colmurano	0
+Colobraro	0
+Cologna Veneta	2
+Cologne	2
+Cologno Monzese	3
+Cologno al Serio	2
+Colognola ai Colli	2
+Colonna	1
+Colonnella	3
+Colonno	0
+Colorina	0
+Colorno	2
+Colosimi	0
+Colturano	1
+Colverde	2
+Colzate	1
+Comabbio	0
+Comacchio	3
+Comano	0
+Comano Terme	1
+Comazzo	1
+Comeglians	0
+Comelico Superiore	1
+Comerio	1
+Comezzano-Cizzago	1
+Comignago	0
+Comiso	3
+Comitini	0
+Comiziano	1
+Commessaggio	0
+Commezzadura	0
+Como	4
+Compiano	0
+Comun Nuovo	1
+Comunanza	1
+Cona	1
+Conca Casale	0
+Conca dei Marini	0
+Conca della Campania	0
+Concamarise	0
+Concerviano	0
+Concesio	2
+Concordia Sagittaria	2
+Concordia sulla Secchia	2
+Concorezzo	2
+Condofuri	2
+Condove	1
+Condrò	0
+Conegliano	3
+Confienza	1
+Configni	0
+Conflenti	0
+Coniolo	0
+Conselice	2
+Conselve	2
+Contessa Entellina	1
+Contigliano	1
+Contrada	1
+Controguerra	3
+Controne	0
+Contursi Terme	1
+Contà	0
+Conversano	3
+Conza della Campania	0
+Conzano	0
+Copertino	3
+Copiano	1
+Copparo	2
+Corana	0
+Corato	3
+Corbara	1
+Corbetta	2
+Corbola	1
+Corchiano	1
+Corciano	3
+Cordenons	2
+Cordignano	2
+Cordovado	1
+Coreglia Antelminelli	2
+Coreglia Ligure	0
+Coreno Ausonio	1
+Corfinio	2
+Cori	2
+Coriano	2
+Corigliano d'Otranto	2
+Corigliano-Rossano	4
+Corinaldo	2
+Corio	1
+Corleone	2
+Corleto Monforte	0
+Corleto Perticara	1
+Cormano	2
+Cormons	2
+Corna Imagna	0
+Cornalba	0
+Cornale e Bastida	0
+Cornaredo	3
+Cornate d'Adda	2
+Cornedo Vicentino	2
+Cornedo all'Isarco	1
+Cornegliano Laudense	1
+Corneliano d'Alba	1
+Corniglio	1
+Corno Giovine	0
+Corno di Rosazzo	1
+Cornovecchio	0
+Cornuda	2
+Correggio	3
+Correzzana	1
+Correzzola	2
+Corrido	0
+Corridonia	2
+Corropoli	3
+Corsano	2
+Corsico	3
+Corsione	0
+Cortaccia sulla strada del vino	1
+Cortale	1
+Cortandone	0
+Cortanze	0
+Cortazzone	0
+Corte Brugnatella	0
+Corte Franca	2
+Corte Palasio	1
+Corte de' Cortesi con Cignone	0
+Corte de' Frati	0
+Cortemaggiore	1
+Cortemilia	1
+Corteno Golgi	1
+Cortenova	0
+Cortenuova	1
+Corteolona e Genzone	1
+Cortiglione	0
+Cortina d'Ampezzo	2
+Cortina sulla strada del vino	0
+Cortino	2
+Cortona	3
+Corvara	2
+Corvara in Badia	0
+Corvino San Quirico	0
+Corzano	0
+Coseano	1
+Cosenza	4
+Cosio Valtellino	2
+Cosio d'Arroscia	0
+Cosoleto	0
+Cossano Belbo	0
+Cossano Canavese	0
+Cossato	2
+Cosseria	0
+Cossignano	0
+Cossogno	0
+Cossoine	0
+Cossombrato	0
+Costa Masnaga	1
+Costa Serina	0
+Costa Valle Imagna	0
+Costa Vescovato	0
+Costa Volpino	2
+Costa de' Nobili	0
+Costa di Mezzate	1
+Costa di Rovigo	1
+Costabissara	2
+Costacciaro	0
+Costanzana	0
+Costarainera	0
+Costermano sul Garda	1
+Costigliole Saluzzo	1
+Costigliole d'Asti	2
+Cotignola	2
+Cotronei	2
+Cottanello	0
+Courmayeur	1
+Covo	1
+Cozzo	0
+Craco	0
+Crandola Valsassina	0
+Cravagliana	0
+Cravanzana	0
+Craveggia	0
+Creazzo	2
+Crecchio	3
+Credaro	1
+Credera Rubbiano	1
+Crema	3
+Cremella	1
+Cremenaga	0
+Cremeno	0
+Cremia	0
+Cremolino	0
+Cremona	4
+Cremosano	1
+Crescentino	2
+Crespadoro	0
+Crespiatica	1
+Crespina Lorenzana	2
+Crespino	1
+Cressa	1
+Crevacuore	1
+Crevalcore	2
+Crevoladossola	1
+Crispano	2
+Crispiano	2
+Crissolo	0
+Crocefieschi	0
+Crocetta del Montello	2
+Crodo	0
+Crognaleto	2
+Cropalati	0
+Cropani	1
+Crosia	2
+Crosio della Valle	0
+Crotone	4
+Crotta d'Adda	0
+Crova	0
+Croviana	0
+Crucoli	1
+Cuasso al Monte	1
+Cuccaro Vetere	0
+Cucciago	1
+Cuceglio	0
+Cuggiono	2
+Cugliate-Fabiasco	1
+Cuglieri	1
+Cugnoli	3
+Cumiana	2
+Cumignano sul Naviglio	0
+Cunardo	1
+Cuneo	4
+Cunico	0
+Cuorgnè	2
+Cupello	3
+Cupra Marittima	2
+Cupramontana	1
+Cura Carpignano	1
+Curcuris	0
+Cureggio	1
+Curiglia con Monteviasco	0
+Curinga	2
+Curino	0
+Curno	2
+Curon Venosta	1
+Cursi	1
+Curtarolo	2
+Curtatone	2
+Curti	2
+Cusago	1
+Cusano Milanino	2
+Cusano Mutri	1
+Cusino	0
+Cusio	0
+Custonaci	2
+Cutro	2
+Cutrofiano	2
+Cuveglio	1
+Cuvio	1
+Dairago	2
+Dalmine	3
+Dambel	0
+Danta di Cadore	0
+Darfo Boario Terme	2
+Dasà	0
+Davagna	1
+Daverio	1
+Davoli	2
+Dazio	0
+Decimomannu	2
+Decimoputzu	1
+Decollatura	1
+Dego	1
+Deiva Marina	0
+Delebio	1
+Delia	1
+Delianuova	1
+Deliceto	1
+Dello	2
+Demonte	1
+Denice	0
+Denno	0
+Dernice	0
+Derovere	0
+Deruta	2
+Dervio	1
+Desana	0
+Desenzano del Garda	3
+Desio	3
+Desulo	1
+Diamante	2
+Diano Arentino	0
+Diano Castello	1
+Diano Marina	2
+Diano San Pietro	0
+Diano d'Alba	1
+Dicomano	2
+Dignano	1
+Dimaro Folgarida	1
+Dinami	1
+Dipignano	1
+Diso	1
+Divignano	0
+Dizzasco	0
+Dobbiaco	1
+Doberdò del Lago	0
+Dogliani	1
+Dogliola	2
+Dogna	0
+Dolceacqua	1
+Dolcedo	0
+Dolcè	1
+Dolegna del Collio	0
+Dolianova	2
+Dolo	2
+Dolzago	1
+Domanico	0
+Domaso	0
+Domegge di Cadore	1
+Domicella	1
+Domodossola	2
+Domus de Maria	1
+Domusnovas	2
+Donato	0
+Dongo	1
+Donnas	1
+Donori	1
+Dorgali	2
+Dorio	0
+Dormelletto	1
+Dorno	1
+Dorzano	0
+Dosolo	1
+Dossena	0
+Dosso del Liro	0
+Doues	0
+Dovadola	1
+Dovera	1
+Dozza	2
+Dragoni	1
+Drapia	1
+Drena	0
+Drenchia	0
+Dresano	1
+Dro	1
+Dronero	2
+Druento	2
+Druogno	0
+Dualchi	0
+Dubino	1
+Due Carrare	2
+Dueville	2
+Dugenta	1
+Duino Aurisina	2
+Dumenza	0
+Duno	0
+Durazzano	1
+Duronia	0
+Dusino San Michele	0
+Eboli	3
+Edolo	1
+Egna	1
+Elice	3
+Elini	0
+Ello	0
+Elmas	2
+Elva	0
+Emarèse	0
+Empoli	3
+Endine Gaiano	1
+Enego	1
+Enemonzo	0
+Enna	4
+Entracque	0
+Entratico	1
+Envie	1
+Episcopia	0
+Eraclea	2
+Erba	2
+Erbezzo	0
+Erbusco	2
+Erbè	1
+Erchie	2
+Ercolano	3
+Erice	3
+Erli	0
+Erto e Casso	0
+Erula	0
+Erve	0
+Esanatoglia	1
+Escalaplano	1
+Escolca	0
+Esine	2
+Esino Lario	0
+Esperia	1
+Esporlatu	0
+Este	2
+Esterzili	0
+Etroubles	0
+Eupilio	1
+Exilles	0
+Fabbrica Curone	0
+Fabbriche di Vergemoli	0
+Fabbrico	2
+Fabriano	3
+Fabrica di Roma	2
+Fabrizia	1
+Fabro	1
+Faedis	1
+Faedo Valtellino	0
+Faenza	3
+Faeto	0
+Fagagna	2
+Faggeto Lario	0
+Faggiano	1
+Fagnano Alto	2
+Fagnano Castello	1
+Fagnano Olona	2
+Fai della Paganella	0
+Faicchio	1
+Falcade	1
+Falciano del Massico	1
+Falconara Albanese	0
+Falconara Marittima	3
+Falcone	1
+Faleria	1
+Falerna	1
+Falerone	1
+Fallo	2
+Faloppio	1
+Falvaterra	0
+Falzes	1
+Fanano	1
+Fanna	1
+Fano	4
+Fano Adriano	2
+Fara Filiorum Petri	3
+Fara Gera d'Adda	2
+Fara Novarese	1
+Fara Olivana con Sola	0
+Fara San Martino	3
+Fara Vicentino	1
+Fara in Sabina	2
+Fardella	0
+Farigliano	1
+Farindola	3
+Farini	0
+Farnese	1
+Farra d'Isonzo	1
+Farra di Soligo	2
+Fasano	3
+Fascia	0
+Fauglia	1
+Faule	0
+Favale di Malvaro	0
+Favara	3
+Favignana	1
+Favria	2
+Feisoglio	0
+Feletto	1
+Felino	2
+Felitto	0
+Felizzano	1
+Feltre	3
+Fenegrò	1
+Fenestrelle	0
+Ferentillo	1
+Ferentino	3
+Ferla	1
+Fermignano	2
+Fermo	4
+Ferno	2
+Feroleto Antico	1
+Feroleto della Chiesa	1
+Ferrandina	2
+Ferrara	4
+Ferrara di Monte Baldo	0
+Ferrazzano	1
+Ferrera Erbognone	0
+Ferrera di Varese	0
+Ferrere	1
+Ferriere	0
+Ferruzzano	0
+Fiamignano	0
+Fiano	1
+Fiano Romano	2
+Fiastra	0
+Fiavè	0
+Ficarazzi	2
+Ficarolo	1
+Ficarra	1
+Ficulle	1
+Fidenza	3
+Fierozzo	0
+Fiesco	0
+Fiesole	2
+Fiesse	1
+Fiesso Umbertiano	1
+Fiesso d'Artico	2
+Figino Serenza	2
+Figline Vegliaturo	0
+Figline e Incisa Valdarno	3
+Filacciano	0
+Filadelfia	2
+Filago	1
+Filandari	1
+Filattiera	1
+Filettino	0
+Filetto	2
+Filiano	1
+Filighera	0
+Filignano	0
+Filogaso	0
+Filottrano	2
+Finale Emilia	2
+Finale Ligure	2
+Fino Mornasco	2
+Fino del Monte	0
+Fiorano Canavese	0
+Fiorano Modenese	2
+Fiorano al Serio	1
+Fiorenzuola d'Arda	2
+Firenze	5
+Firenzuola	1
+Firmo	1
+Fiscaglia	2
+Fisciano	2
+Fiuggi	2
+Fiumalbo	0
+Fiumara	0
+Fiume Veneto	2
+Fiumedinisi	1
+Fiumefreddo Bruzio	1
+Fiumefreddo di Sicilia	2
+Fiumicello Villa Vicentina	2
+Fiumicino	4
+Fiuminata	0
+Fivizzano	2
+Fiè allo Sciliar	1
+Flaibano	0
+Flero	2
+Floresta	0
+Floridia	3
+Florinas	1
+Flumeri	1
+Fluminimaggiore	1
+Flussio	0
+Fobello	0
+Foggia	4
+Foglianise	1
+Fogliano Redipuglia	1
+Foglizzo	1
+Foiano della Chiana	2
+Foiano di Val Fortore	0
+Folgaria	1
+Folignano	2
+Foligno	3
+Follina	1
+Follo	2
+Follonica	3
+Fombio	1
+Fondachelli-Fantina	0
+Fondi	3
+Fonni	1
+Fontainemore	0
+Fontana Liri	1
+Fontanafredda	2
+Fontanarosa	1
+Fontanelice	1
+Fontanella	1
+Fontanellato	2
+Fontanelle	2
+Fontaneto d'Agogna	1
+Fontanetto Po	0
+Fontanigorda	0
+Fontanile	0
+Fontaniva	2
+Fonte	2
+Fonte Nuova	3
+Fontecchio	2
+Fontechiari	0
+Fontegreca	0
+Fonteno	0
+Fontevivo	2
+Fonzaso	1
+Foppolo	0
+Forano	1
+Force	0
+Forchia	0
+Forcola	0
+Fordongianus	0
+Forenza	1
+Foresto Sparso	1
+Forgaria nel Friuli	1
+Forino	2
+Forio	2
+Forlimpopoli	2
+Forlì	4
+Forlì del Sannio	0
+Formazza	0
+Formello	2
+Formia	3
+Formicola	1
+Formigara	0
+Formigine	3
+Formigliana	0
+Fornace	0
+Fornelli	1
+Forni Avoltri	0
+Forni di Sopra	0
+Forni di Sotto	0
+Forno Canavese	1
+Fornovo San Giovanni	1
+Fornovo di Taro	2
+Forte dei Marmi	2
+Fortezza	0
+Fortunago	0
+Forza d'Agrò	0
+Fosciandora	0
+Fosdinovo	1
+Fossa	2
+Fossacesia	4
+Fossalta di Piave	1
+Fossalta di Portogruaro	2
+Fossalto	0
+Fossano	3
+Fossato Serralta	0
+Fossato di Vico	1
+Fossombrone	2
+Fossò	2
+Foza	0
+Frabosa Soprana	0
+Frabosa Sottana	0
+Fraconalto	0
+Fragagnano	2
+Fragneto Monforte	1
+Fragneto l'Abate	0
+Fraine	2
+Framura	0
+Francavilla Angitola	1
+Francavilla Bisio	0
+Francavilla Fontana	3
+Francavilla Marittima	1
+Francavilla al Mare	5
+Francavilla d'Ete	0
+Francavilla di Sicilia	1
+Francavilla in Sinni	1
+Francica	1
+Francofonte	2
+Francolise	1
+Frascaro	0
+Frascarolo	0
+Frascati	3
+Frascineto	1
+Frassilongo	0
+Frassinelle Polesine	1
+Frassinello Monferrato	0
+Frassineto Po	0
+Frassinetto	0
+Frassino	0
+Frassinoro	1
+Frasso Sabino	0
+Frasso Telesino	1
+Fratta Polesine	1
+Fratta Todina	1
+Frattamaggiore	3
+Frattaminore	2
+Fratte Rosa	0
+Frazzanò	0
+Fregona	1
+Fresagrandinaria	2
+Fresonara	0
+Frigento	1
+Frignano	2
+Frinco	0
+Frisa	3
+Frisanco	0
+Front	1
+Frontino	0
+Frontone	0
+Frosinone	4
+Frosolone	1
+Frossasco	1
+Frugarolo	1
+Fubine Monferrato	1
+Fucecchio	3
+Fuipiano Valle Imagna	0
+Fumane	1
+Fumone	1
+Funes	1
+Furci	2
+Furci Siculo	1
+Furnari	1
+Furore	0
+Furtei	1
+Fuscaldo	2
+Fusignano	2
+Fusine	0
+Futani	0
+Fénis	1
+Gabbioneta-Binanuova	0
+Gabiano	0
+Gabicce Mare	2
+Gaby	0
+Gadesco-Pieve Delmona	1
+Gadoni	0
+Gaeta	3
+Gaggi	1
+Gaggiano	2
+Gaggio Montano	2
+Gaglianico	1
+Gagliano Aterno	2
+Gagliano Castelferrato	1
+Gagliano del Capo	2
+Gagliato	0
+Gagliole	0
+Gaiarine	2
+Gaiba	0
+Gaiola	0
+Gaiole in Chianti	1
+Gairo	1
+Gais	1
+Galati Mamertino	1
+Galatina	3
+Galatone	2
+Galatro	1
+Galbiate	2
+Galeata	1
+Galgagnano	0
+Gallarate	3
+Gallese	1
+Galliate	2
+Galliate Lombardo	0
+Galliavola	0
+Gallicano	1
+Gallicano nel Lazio	2
+Gallicchio	0
+Galliera	2
+Galliera Veneta	2
+Gallinaro	0
+Gallio	1
+Gallipoli	3
+Gallo Matese	0
+Gallodoro	0
+Galluccio	1
+Galtellì	1
+Galzignano Terme	1
+Gamalero	0
+Gambara	1
+Gambarana	0
+Gambasca	0
+Gambassi Terme	1
+Gambatesa	0
+Gambellara	1
+Gamberale	2
+Gambettola	2
+Gambolò	2
+Gambugliano	0
+Gandellino	0
+Gandino	2
+Gandosso	1
+Gangi	2
+Garaguso	0
+Garbagna	0
+Garbagna Novarese	0
+Garbagnate Milanese	3
+Garbagnate Monastero	1
+Garda	1
+Gardone Riviera	1
+Gardone Val Trompia	2
+Garessio	1
+Gargallo	1
+Gargazzone	1
+Gargnano	1
+Garlasco	2
+Garlate	1
+Garlenda	0
+Garniga Terme	0
+Garzeno	0
+Garzigliana	0
+Gasperina	1
+Gassino Torinese	2
+Gattatico	2
+Gatteo	2
+Gattico-Veruno	2
+Gattinara	2
+Gavardo	2
+Gavello	1
+Gaverina Terme	0
+Gavi	1
+Gavignano	1
+Gavirate	2
+Gavoi	1
+Gavorrano	2
+Gazoldo degli Ippoliti	1
+Gazzada Schianno	1
+Gazzaniga	2
+Gazzo	1
+Gazzo Veronese	2
+Gazzola	1
+Gazzuolo	1
+Gela	4
+Gemmano	0
+Gemona del Friuli	2
+Gemonio	1
+Genazzano	2
+Genga	1
+Genivolta	0
+Genola	1
+Genoni	0
+Genova	5
+Genuri	0
+Genzano di Lucania	2
+Genzano di Roma	3
+Gera Lario	0
+Gerace	1
+Geraci Siculo	1
+Gerano	0
+Gerenzago	0
+Gerenzano	2
+Gergei	0
+Germagnano	0
+Germagno	0
+Germignaga	1
+Gerocarne	1
+Gerola Alta	0
+Gerre de' Caprioli	0
+Gesico	0
+Gessate	2
+Gessopalena	3
+Gesturi	0
+Gesualdo	1
+Ghedi	2
+Ghemme	1
+Ghiffa	1
+Ghilarza	1
+Ghisalba	2
+Ghislarengo	0
+Giacciano con Baruchella	1
+Giaglione	0
+Gianico	1
+Giano Vetusto	0
+Giano dell'Umbria	1
+Giardinello	1
+Giardini-Naxos	2
+Giarole	0
+Giarratana	1
+Giarre	3
+Giave	0
+Giaveno	2
+Giavera del Montello	2
+Giba	1
+Gibellina	1
+Gifflenga	0
+Giffone	1
+Giffoni Sei Casali	2
+Giffoni Valle Piana	2
+Gignese	0
+Gignod	1
+Gildone	0
+Gimigliano	1
+Ginestra	0
+Ginestra degli Schiavoni	0
+Ginosa	3
+Gioi	0
+Gioia Sannitica	1
+Gioia Tauro	2
+Gioia dei Marsi	3
+Gioia del Colle	3
+Gioiosa Ionica	2
+Gioiosa Marea	2
+Giove	1
+Giovinazzo	3
+Giovo	1
+Girasole	0
+Girifalco	2
+Gissi	3
+Giuggianello	0
+Giugliano in Campania	4
+Giuliana	1
+Giuliano Teatino	2
+Giuliano di Roma	1
+Giulianova	5
+Giungano	0
+Giurdignano	1
+Giussago	2
+Giussano	3
+Giustenice	0
+Giustino	0
+Giusvalla	0
+Givoletto	1
+Gizzeria	1
+Glorenza	0
+Godega di Sant'Urbano	2
+Godiasco Salice Terme	1
+Godrano	0
+Goito	2
+Golasecca	1
+Golferenzo	0
+Golfo Aranci	1
+Gombito	0
+Gonars	1
+Goni	0
+Gonnesa	2
+Gonnoscodina	0
+Gonnosfanadiga	2
+Gonnosnò	0
+Gonnostramatza	0
+Gonzaga	2
+Gordona	1
+Gorga	0
+Gorgo al Monticano	1
+Gorgoglione	0
+Gorgonzola	2
+Goriano Sicoli	2
+Gorizia	4
+Gorla Maggiore	2
+Gorla Minore	2
+Gorlago	2
+Gorle	2
+Gornate Olona	1
+Gorno	1
+Goro	1
+Gorreto	0
+Gorzegno	0
+Gosaldo	0
+Gossolengo	2
+Gottasecca	0
+Gottolengo	2
+Govone	1
+Gozzano	2
+Gradara	1
+Gradisca d'Isonzo	2
+Grado	2
+Gradoli	0
+Graffignana	1
+Graffignano	1
+Graglia	1
+Gragnano	3
+Gragnano Trebbiense	1
+Grammichele	2
+Grana	0
+Granarolo dell'Emilia	2
+Grandate	1
+Grandola ed Uniti	0
+Graniti	1
+Granozzo con Monticello	0
+Grantola	0
+Grantorto	1
+Granze	1
+Grassano	2
+Grassobbio	2
+Gratteri	0
+Gravedona ed Uniti	1
+Gravellona Lomellina	1
+Gravellona Toce	2
+Gravere	0
+Gravina di Catania	3
+Gravina in Puglia	3
+Grazzanise	2
+Grazzano Badoglio	0
+Greccio	1
+Greci	0
+Greggio	0
+Gremiasco	0
+Gressan	1
+Gressoney-La-Trinité	0
+Gressoney-Saint-Jean	0
+Greve in Chianti	2
+Grezzago	1
+Grezzana	2
+Griante	0
+Gricignano di Aversa	2
+Grignasco	1
+Grigno	1
+Grimacco	0
+Grimaldi	1
+Grinzane Cavour	1
+Grisignano di Zocco	1
+Grisolia	1
+Grizzana Morandi	1
+Grognardo	0
+Gromo	0
+Grondona	0
+Grone	0
+Grontardo	0
+Gropello Cairoli	1
+Gropparello	1
+Groscavallo	0
+Grosio	1
+Grosotto	1
+Grosseto	4
+Grosso	0
+Grottaferrata	2
+Grottaglie	3
+Grottaminarda	2
+Grottammare	2
+Grottazzolina	1
+Grotte	2
+Grotte di Castro	1
+Grotteria	1
+Grottole	1
+Grottolella	1
+Gruaro	1
+Grugliasco	3
+Grumello Cremonese ed Uniti	1
+Grumello del Monte	2
+Grumento Nova	1
+Grumo Appula	2
+Grumo Nevano	2
+Grumolo delle Abbadesse	1
+Guagnano	2
+Gualdo	0
+Gualdo Cattaneo	2
+Gualdo Tadino	2
+Gualtieri	2
+Gualtieri Sicaminò	1
+Guamaggiore	0
+Guanzate	2
+Guarcino	1
+Guarda Veneta	0
+Guardabosone	0
+Guardamiglio	1
+Guardavalle	1
+Guardea	1
+Guardia Lombardi	1
+Guardia Perticara	0
+Guardia Piemontese	1
+Guardia Sanframondi	2
+Guardiagrele	4
+Guardialfiera	0
+Guardiaregia	0
+Guardistallo	0
+Guarene	1
+Guasila	1
+Guastalla	2
+Guazzora	0
+Gubbio	3
+Gudo Visconti	1
+Guglionesi	2
+Guidizzolo	2
+Guidonia Montecelio	4
+Guiglia	1
+Guilmi	2
+Gurro	0
+Guspini	2
+Gussago	2
+Gussola	1
+Hône	0
+Idro	1
+Iglesias	3
+Igliano	0
+Ilbono	1
+Illasi	2
+Illorai	0
+Imbersago	1
+Imer	0
+Imola	4
+Imperia	4
+Impruneta	2
+Inarzo	0
+Incisa Scapaccino	1
+Incudine	0
+Induno Olona	2
+Ingria	0
+Intragna	0
+Introbio	1
+Introd	0
+Introdacqua	3
+Inverigo	2
+Inverno e Monteleone	0
+Inverso Pinasca	0
+Inveruno	2
+Invorio	1
+Inzago	2
+Ionadi	1
+Irgoli	1
+Irma	0
+Irsina	2
+Isasca	0
+Isca sullo Ionio	1
+Ischia	2
+Ischia di Castro	1
+Ischitella	1
+Iseo	2
+Isera	1
+Isernia	4
+Isili	1
+Isnello	1
+Isola Dovarese	0
+Isola Rizza	1
+Isola Sant'Antonio	0
+Isola Vicentina	2
+Isola d'Asti	1
+Isola del Cantone	1
+Isola del Giglio	0
+Isola del Gran Sasso d'Italia	3
+Isola del Liri	2
+Isola del Piano	0
+Isola della Scala	2
+Isola delle Femmine	2
+Isola di Capo Rizzuto	2
+Isola di Fondra	0
+Isolabella	0
+Isolabona	0
+Isole Tremiti	0
+Isorella	1
+Ispani	0
+Ispica	2
+Ispra	2
+Issiglio	0
+Issime	0
+Isso	0
+Issogne	0
+Istrana	2
+Itala	1
+Itri	2
+Ittireddu	0
+Ittiri	2
+Ivrea	3
+Izano	1
+Jacurso	0
+Jelsi	1
+Jenne	0
+Jerago con Orago	2
+Jerzu	1
+Jesi	3
+Jesolo	3
+Jolanda di Savoia	1
+Joppolo	1
+Joppolo Giancaxio	0
+Jovençan	0
+L'Aquila	5
+La Cassa	1
+La Loggia	2
+La Maddalena	2
+La Magdeleine	0
+La Morra	1
+La Salle	1
+La Spezia	4
+La Thuile	0
+La Valle	0
+La Valle Agordina	0
+La Valletta Brianza	1
+Labico	2
+Labro	0
+Lacchiarella	2
+Lacco Ameno	1
+Lacedonia	1
+Laces	2
+Laconi	1
+Ladispoli	3
+Laerru	0
+Laganadi	0
+Laghi	0
+Laglio	0
+Lagnasco	0
+Lago	1
+Lagonegro	2
+Lagosanto	1
+Lagundo	1
+Laigueglia	1
+Lainate	3
+Laino	0
+Laino Borgo	1
+Laino Castello	0
+Laion	1
+Laives	2
+Lajatico	0
+Lallio	1
+Lama Mocogno	1
+Lama dei Peligni	2
+Lambrugo	1
+Lamezia Terme	4
+Lamon	1
+Lampedusa e Linosa	2
+Lamporecchio	2
+Lamporo	0
+Lana	2
+Lanciano	5
+Landiona	0
+Landriano	2
+Langhirano	2
+Langosco	0
+Lanusei	2
+Lanuvio	2
+Lanzada	0
+Lanzo Torinese	2
+Lapedona	0
+Lapio	1
+Lappano	0
+Larciano	2
+Lardirago	0
+Lariano	2
+Larino	2
+Las Plassas	0
+Lasa	1
+Lascari	1
+Lasnigo	0
+Lastebasse	0
+Lastra a Signa	2
+Latera	0
+Laterina Pergine Valdarno	2
+Laterza	2
+Latiano	2
+Latina	4
+Latisana	2
+Latronico	1
+Lattarico	1
+Lauco	0
+Laureana Cilento	0
+Laureana di Borrello	2
+Lauregno	0
+Laurenzana	1
+Lauria	2
+Lauriano	0
+Laurino	1
+Laurito	0
+Lauro	1
+Lavagna	2
+Lavagno	2
+Lavarone	0
+Lavello	2
+Lavena Ponte Tresa	2
+Laveno-Mombello	2
+Lavenone	0
+Laviano	0
+Lavis	2
+Lazise	2
+Lazzate	2
+Lecce	4
+Lecce nei Marsi	3
+Lecco	4
+Ledro	2
+Leffe	1
+Leggiuno	1
+Legnago	3
+Legnano	3
+Legnaro	2
+Lei	0
+Leini	2
+Leivi	1
+Lemie	0
+Lendinara	2
+Leni	0
+Lenna	0
+Leno	2
+Lenola	1
+Lenta	0
+Lentate sul Seveso	2
+Lentella	2
+Lentini	3
+Leonessa	1
+Leonforte	2
+Leporano	2
+Lequile	2
+Lequio Berria	0
+Lequio Tanaro	0
+Lercara Friddi	2
+Lerici	2
+Lerma	0
+Lesa	1
+Lesegno	0
+Lesignano de' Bagni	1
+Lesina	2
+Lesmo	2
+Lessolo	1
+Lessona	1
+Lestizza	1
+Letino	0
+Letojanni	1
+Lettere	2
+Lettomanoppello	3
+Lettopalena	2
+Levanto	2
+Levate	1
+Leverano	2
+Levice	0
+Levico Terme	2
+Levone	0
+Lezzeno	1
+Liberi	0
+Librizzi	1
+Licata	3
+Licciana Nardi	1
+Licenza	0
+Licodia Eubea	1
+Lierna	1
+Lignana	0
+Lignano Sabbiadoro	2
+Lillianes	0
+Limana	2
+Limatola	1
+Limbadi	1
+Limbiate	3
+Limena	2
+Limido Comasco	1
+Limina	0
+Limone Piemonte	0
+Limone sul Garda	0
+Limosano	0
+Linarolo	1
+Linguaglossa	2
+Lioni	2
+Lipari	2
+Lipomo	2
+Lirio	0
+Liscate	1
+Liscia	2
+Lisciano Niccone	0
+Lisio	0
+Lissone	3
+Liveri	1
+Livigno	2
+Livinallongo del Col di Lana	0
+Livo	0
+Livorno	4
+Livorno Ferraris	1
+Livraga	1
+Lizzanello	2
+Lizzano	2
+Lizzano in Belvedere	1
+Loano	2
+Loazzolo	0
+Locana	1
+Locate Varesino	1
+Locate di Triulzi	2
+Locatello	0
+Loceri	0
+Locorotondo	2
+Locri	2
+Loculi	0
+Lodi	4
+Lodi Vecchio	2
+Lodine	0
+Lodrino	1
+Lodè	1
+Lograto	1
+Loiano	1
+Loiri Porto San Paolo	1
+Lomagna	1
+Lomazzo	2
+Lombardore	1
+Lombriasco	0
+Lomello	1
+Lona-Lases	0
+Lonate Ceppino	1
+Lonate Pozzolo	2
+Lonato del Garda	2
+Londa	1
+Longano	0
+Longare	2
+Longarone	2
+Longhena	0
+Longi	1
+Longiano	2
+Longobardi	1
+Longobucco	1
+Longone Sabino	0
+Longone al Segrino	1
+Lonigo	2
+Loranzè	0
+Loreggia	2
+Loreglia	0
+Lorenzago di Cadore	0
+Loreo	1
+Loreto	2
+Loreto Aprutino	4
+Loria	2
+Loro Ciuffenna	2
+Loro Piceno	1
+Lorsica	0
+Losine	0
+Lotzorai	1
+Lovere	2
+Lovero	0
+Lozio	0
+Lozza	0
+Lozzo Atestino	1
+Lozzo di Cadore	0
+Lozzolo	0
+Lu e Cuccaro Monferrato	1
+Lubriano	0
+Lucca	4
+Lucca Sicula	1
+Lucera	3
+Lucignano	1
+Lucinasco	0
+Lucito	0
+Luco dei Marsi	4
+Lucoli	2
+Lugagnano Val d'Arda	1
+Lugnano in Teverina	1
+Lugo	3
+Lugo di Vicenza	1
+Luino	2
+Luisago	1
+Lula	0
+Lumarzo	1
+Lumezzane	3
+Lunamatrona	1
+Lunano	1
+Lungavilla	1
+Lungro	1
+Luni	2
+Luogosano	0
+Luogosanto	1
+Lupara	0
+Lurago Marinone	1
+Lurago d'Erba	2
+Lurano	1
+Luras	1
+Lurate Caccivio	2
+Lusciano	2
+Luserna	0
+Luserna San Giovanni	2
+Lusernetta	0
+Lusevera	0
+Lusia	1
+Lusiana Conco	1
+Lusigliè	0
+Luson	1
+Lustra	0
+Luvinate	0
+Luzzana	0
+Luzzara	2
+Luzzi	2
+Maccagno con Pino e Veddasca	1
+Maccastorna	0
+Macchia Valfortore	0
+Macchia d'Isernia	0
+Macchiagodena	1
+Macello	0
+Macerata	4
+Macerata Campania	2
+Macerata Feltria	1
+Macherio	2
+Maclodio	1
+Macomer	2
+Macra	0
+Macugnaga	0
+Maddaloni	3
+Madesimo	0
+Madignano	1
+Madone	1
+Madonna del Sasso	0
+Madruzzo	1
+Maenza	1
+Mafalda	0
+Magasa	0
+Magenta	3
+Maggiora	1
+Magherno	1
+Magione	2
+Magisano	0
+Magliano Alfieri	1
+Magliano Alpi	1
+Magliano Romano	0
+Magliano Sabina	1
+Magliano Vetere	0
+Magliano de' Marsi	3
+Magliano di Tenna	0
+Magliano in Toscana	1
+Maglie	2
+Magliolo	0
+Maglione	0
+Magnacavallo	1
+Magnago	2
+Magnano	0
+Magnano in Riviera	1
+Magomadas	0
+Magreglio	0
+Magrè sulla strada del vino	0
+Maida	1
+Maierato	1
+Maierà	0
+Maiolati Spontini	2
+Maiolo	0
+Maiori	2
+Mairago	0
+Mairano	1
+Maissana	0
+Majano	2
+Malagnino	1
+Malalbergo	2
+Malborghetto Valbruna	0
+Malcesine	1
+Malegno	1
+Maleo	1
+Malesco	0
+Maletto	1
+Malfa	0
+Malgesso	0
+Malgrate	1
+Malito	0
+Mallare	0
+Malles Venosta	2
+Malnate	2
+Malo	2
+Malonno	1
+Maltignano	1
+Malvagna	0
+Malvicino	0
+Malvito	1
+Malé	1
+Mammola	1
+Mamoiada	1
+Manciano	2
+Mandanici	0
+Mandas	1
+Mandatoriccio	1
+Mandela	0
+Mandello Vitta	0
+Mandello del Lario	2
+Manduria	3
+Manerba del Garda	1
+Manerbio	2
+Manfredonia	3
+Mango	0
+Mangone	1
+Maniace	1
+Maniago	2
+Manocalzati	1
+Manoppello	4
+Mansuè	1
+Manta	1
+Mantello	0
+Mantova	4
+Manzano	2
+Manziana	2
+Mapello	2
+Mappano	2
+Mara	0
+Maracalagonis	2
+Maranello	2
+Marano Equo	0
+Marano Lagunare	1
+Marano Marchesato	1
+Marano Principato	1
+Marano Ticino	1
+Marano Vicentino	2
+Marano di Napoli	3
+Marano di Valpolicella	1
+Marano sul Panaro	1
+Maranzana	0
+Maratea	2
+Marcallo con Casone	2
+Marcaria	2
+Marcedusa	0
+Marcellina	2
+Marcellinara	1
+Marcetelli	0
+Marcheno	1
+Marchirolo	1
+Marciana	1
+Marciana Marina	1
+Marcianise	3
+Marciano della Chiana	1
+Marcignago	1
+Marcon	2
+Marebbe	1
+Marene	1
+Mareno di Piave	2
+Marentino	0
+Maretto	0
+Margarita	0
+Margherita di Savoia	2
+Margno	0
+Mariana Mantovana	0
+Mariano Comense	3
+Mariano del Friuli	1
+Marianopoli	1
+Mariglianella	2
+Marigliano	3
+Marina di Gioiosa Ionica	2
+Marineo	2
+Marino	3
+Marlengo	1
+Marliana	1
+Marmentino	0
+Marmirolo	2
+Marmora	0
+Marnate	2
+Marone	1
+Maropati	1
+Marostica	2
+Marradi	1
+Marrubiu	1
+Marsaglia	0
+Marsala	4
+Marsciano	2
+Marsico Nuovo	1
+Marsicovetere	2
+Marta	1
+Martano	2
+Martellago	3
+Martello	0
+Martignacco	2
+Martignana di Po	1
+Martignano	1
+Martina Franca	3
+Martinengo	2
+Martiniana Po	0
+Martinsicuro	4
+Martirano	0
+Martirano Lombardo	0
+Martis	0
+Martone	0
+Marudo	1
+Maruggio	2
+Marzabotto	2
+Marzano	1
+Marzano Appio	1
+Marzano di Nola	1
+Marzi	0
+Marzio	0
+Masainas	0
+Masate	1
+Mascali	2
+Mascalucia	3
+Maschito	1
+Masciago Primo	0
+Maser	1
+Masera	1
+Maserada sul Piave	2
+Maserà di Padova	2
+Masi	1
+Masi Torello	1
+Masio	0
+Maslianico	1
+Masone	1
+Massa	4
+Massa Fermana	0
+Massa Lombarda	2
+Massa Lubrense	2
+Massa Marittima	2
+Massa Martana	1
+Massa d'Albe	3
+Massa di Somma	2
+Massa e Cozzile	2
+Massafra	3
+Massalengo	1
+Massanzago	2
+Massarosa	3
+Massazza	0
+Massello	0
+Masserano	1
+Massignano	1
+Massimeno	0
+Massimino	0
+Massino Visconti	0
+Massiola	0
+Masullas	0
+Matelica	2
+Matera	4
+Mathi	1
+Matino	2
+Matrice	0
+Mattie	0
+Mattinata	2
+Mazara del Vallo	3
+Mazzano	2
+Mazzano Romano	1
+Mazzarino	2
+Mazzarrone	1
+Mazzarrà Sant'Andrea	1
+Mazzin	0
+Mazzo di Valtellina	0
+Mazzè	1
+Meana Sardo	1
+Meana di Susa	0
+Meda	3
+Mede	2
+Medea	0
+Medesano	2
+Medicina	2
+Mediglia	2
+Medolago	1
+Medole	1
+Medolla	2
+Meduna di Livenza	1
+Meduno	1
+Megliadino San Vitale	1
+Meina	1
+Melara	1
+Melazzo	0
+Meldola	2
+Mele	1
+Melegnano	2
+Melendugno	2
+Meleti	0
+Melfi	2
+Melicucco	2
+Melicuccà	0
+Melilli	2
+Melissa	1
+Melissano	2
+Melito Irpino	1
+Melito di Napoli	3
+Melito di Porto Salvo	2
+Melizzano	1
+Melle	0
+Mello	0
+Melpignano	1
+Meltina	1
+Melzo	2
+Menaggio	1
+Menconico	0
+Mendatica	0
+Mendicino	2
+Menfi	2
+Mentana	3
+Meolo	2
+Merana	0
+Merano	3
+Merate	2
+Mercallo	1
+Mercatello sul Metauro	0
+Mercatino Conca	0
+Mercato San Severino	3
+Mercato Saraceno	2
+Mercenasco	0
+Mercogliano	2
+Mereto di Tomba	1
+Mergo	0
+Mergozzo	1
+Merlara	1
+Merlino	1
+Merone	1
+Merì	1
+Mesagne	3
+Mese	1
+Mesenzana	0
+Mesero	1
+Mesola	2
+Mesoraca	2
+Messina	5
+Mestrino	2
+Meta	2
+Mezzago	1
+Mezzana	0
+Mezzana Bigli	0
+Mezzana Mortigliengo	0
+Mezzana Rabattone	0
+Mezzane di Sotto	1
+Mezzanego	1
+Mezzanino	0
+Mezzano	1
+Mezzenile	0
+Mezzocorona	2
+Mezzojuso	1
+Mezzoldo	0
+Mezzolombardo	2
+Mezzomerico	0
+Miagliano	0
+Miane	1
+Miasino	0
+Miazzina	0
+Micigliano	0
+Miggiano	1
+Miglianico	3
+Miglierina	0
+Miglionico	1
+Mignanego	1
+Mignano Monte Lungo	1
+Milano	5
+Milazzo	3
+Milena	1
+Mileto	2
+Milis	1
+Militello Rosmarino	0
+Militello in Val di Catania	2
+Millesimo	1
+Milo	0
+Milzano	1
+Mineo	2
+Minerbe	1
+Minerbio	2
+Minervino Murge	2
+Minervino di Lecce	1
+Minori	1
+Minturno	2
+Minucciano	1
+Mioglia	0
+Mira	3
+Mirabella Eclano	2
+Mirabella Imbaccari	2
+Mirabello Monferrato	0
+Mirabello Sannitico	1
+Miradolo Terme	1
+Miranda	0
+Mirandola	3
+Mirano	3
+Mirto	0
+Misano Adriatico	2
+Misano di Gera d'Adda	1
+Misilmeri	3
+Misinto	2
+Missaglia	2
+Missanello	0
+Misterbianco	3
+Mistretta	2
+Moasca	0
+Moconesi	1
+Modena	4
+Modica	3
+Modigliana	1
+Modolo	0
+Modugno	3
+Moena	1
+Moggio	0
+Moggio Udinese	1
+Moglia	2
+Mogliano	1
+Mogliano Veneto	3
+Mogorella	0
+Mogoro	1
+Moiano	1
+Moimacco	1
+Moio Alcantara	0
+Moio de' Calvi	0
+Moio della Civitella	1
+Moiola	0
+Mola di Bari	3
+Molare	1
+Molazzana	0
+Molfetta	4
+Molina Aterno	2
+Molinara	1
+Molinella	2
+Molini di Triora	0
+Molino dei Torti	0
+Molise	0
+Moliterno	1
+Mollia	0
+Molochio	1
+Molteno	1
+Moltrasio	1
+Molveno	0
+Mombaldone	0
+Mombarcaro	0
+Mombaroccio	1
+Mombaruzzo	0
+Mombasiglio	0
+Mombello Monferrato	0
+Mombello di Torino	0
+Mombercelli	1
+Momo	1
+Mompantero	0
+Mompeo	0
+Momperone	0
+Monacilioni	0
+Monale	0
+Monasterace	1
+Monastero Bormida	0
+Monastero di Lanzo	0
+Monastero di Vasco	0
+Monasterolo Casotto	0
+Monasterolo del Castello	0
+Monasterolo di Savigliano	0
+Monastier di Treviso	1
+Monastir	1
+Moncalieri	3
+Moncalvo	1
+Moncenisio	0
+Moncestino	0
+Monchiero	0
+Monchio delle Corti	0
+Moncrivello	0
+Moncucco Torinese	0
+Mondaino	0
+Mondavio	1
+Mondolfo	2
+Mondovì	3
+Mondragone	3
+Moneglia	1
+Monesiglio	0
+Monfalcone	3
+Monforte San Giorgio	1
+Monforte d'Alba	1
+Monfumo	0
+Mongardino	0
+Monghidoro	1
+Mongiana	0
+Mongiardino Ligure	0
+Mongiuffi Melia	0
+Mongrando	1
+Mongrassano	1
+Monguelfo-Tesido	1
+Monguzzo	1
+Moniga del Garda	1
+Monleale	0
+Monno	0
+Monopoli	3
+Monreale	3
+Monrupino	0
+Monsampietro Morico	0
+Monsampolo del Tronto	1
+Monsano	1
+Monselice	2
+Monserrato	3
+Monsummano Terme	3
+Montabone	0
+Montacuto	0
+Montafia	0
+Montagano	0
+Montagna	1
+Montagna in Valtellina	1
+Montagnana	2
+Montagnareale	1
+Montaguto	0
+Montaione	1
+Montalbano Elicona	1
+Montalbano Jonico	2
+Montalcino	2
+Montaldeo	0
+Montaldo Bormida	0
+Montaldo Roero	0
+Montaldo Scarampi	0
+Montaldo Torinese	0
+Montaldo di Mondovì	0
+Montale	2
+Montalenghe	0
+Montallegro	1
+Montalto Carpasio	0
+Montalto Dora	1
+Montalto Pavese	0
+Montalto Uffugo	2
+Montalto delle Marche	1
+Montalto di Castro	2
+Montanaro	2
+Montanaso Lombardo	1
+Montanera	0
+Montano Antilia	1
+Montano Lucino	1
+Montappone	1
+Montaquila	1
+Montasola	0
+Montauro	1
+Montazzoli	2
+Monte Argentario	2
+Monte Castello di Vibio	1
+Monte Cavallo	0
+Monte Cerignone	0
+Monte Compatri	2
+Monte Cremasco	1
+Monte Giberto	0
+Monte Grimano Terme	0
+Monte Isola	1
+Monte Marenzo	1
+Monte Porzio	1
+Monte Porzio Catone	2
+Monte Rinaldo	0
+Monte Roberto	1
+Monte Romano	1
+Monte San Biagio	2
+Monte San Giacomo	1
+Monte San Giovanni Campano	2
+Monte San Giovanni in Sabina	0
+Monte San Giusto	2
+Monte San Martino	0
+Monte San Pietrangeli	1
+Monte San Pietro	2
+Monte San Savino	2
+Monte San Vito	2
+Monte Sant'Angelo	2
+Monte Santa Maria Tiberina	0
+Monte Urano	2
+Monte Vidon Combatte	0
+Monte Vidon Corrado	0
+Monte di Malo	1
+Monte di Procida	2
+Montebello Jonico	2
+Montebello Vicentino	2
+Montebello della Battaglia	1
+Montebello di Bertona	2
+Montebello sul Sangro	2
+Montebelluna	3
+Montebruno	0
+Montebuono	0
+Montecalvo Irpino	1
+Montecalvo Versiggia	0
+Montecalvo in Foglia	1
+Montecarlo	1
+Montecarotto	1
+Montecassiano	2
+Montecastello	0
+Montecastrilli	2
+Montecatini Val di Cecina	1
+Montecatini-Terme	2
+Montecchia di Crosara	1
+Montecchio	1
+Montecchio Emilia	2
+Montecchio Maggiore	3
+Montecchio Precalcino	1
+Montechiaro d'Acqui	0
+Montechiaro d'Asti	0
+Montechiarugolo	2
+Monteciccardo	1
+Montecilfone	0
+Montecopiolo	0
+Montecorice	1
+Montecorvino Pugliano	2
+Montecorvino Rovella	2
+Montecosaro	2
+Montecrestese	0
+Montecreto	0
+Montedinove	0
+Montedoro	1
+Montefalcione	1
+Montefalco	2
+Montefalcone Appennino	0
+Montefalcone di Val Fortore	1
+Montefalcone nel Sannio	1
+Montefano	1
+Montefelcino	1
+Monteferrante	2
+Montefiascone	2
+Montefino	2
+Montefiore Conca	1
+Montefiore dell'Aso	1
+Montefiorino	1
+Monteflavio	0
+Monteforte Cilento	0
+Monteforte Irpino	2
+Monteforte d'Alpone	2
+Montefortino	0
+Montefranco	0
+Montefredane	1
+Montefusco	0
+Montegabbione	0
+Montegalda	1
+Montegaldella	1
+Montegallo	0
+Montegioco	0
+Montegiordano	1
+Montegiorgio	2
+Montegranaro	2
+Montegridolfo	0
+Montegrino Valtravaglia	0
+Montegrosso Pian Latte	0
+Montegrosso d'Asti	1
+Montegrotto Terme	2
+Monteiasi	2
+Montelabbate	2
+Montelanico	1
+Montelapiano	2
+Monteleone Rocca Doria	0
+Monteleone Sabino	0
+Monteleone d'Orvieto	1
+Monteleone di Fermo	0
+Monteleone di Puglia	0
+Monteleone di Spoleto	0
+Montelepre	2
+Montelibretti	2
+Montella	2
+Montello	1
+Montelongo	0
+Montelparo	0
+Montelupo Albese	0
+Montelupo Fiorentino	2
+Montelupone	1
+Montemaggiore Belsito	1
+Montemagno	0
+Montemale di Cuneo	0
+Montemarano	1
+Montemarciano	2
+Montemarzino	0
+Montemesola	1
+Montemezzo	0
+Montemignaio	0
+Montemiletto	2
+Montemilone	1
+Montemitro	0
+Montemonaco	0
+Montemurlo	2
+Montemurro	0
+Montenars	0
+Montenero Sabino	0
+Montenero Val Cocchiara	0
+Montenero di Bisaccia	2
+Montenerodomo	2
+Monteodorisio	3
+Montepaone	1
+Monteparano	1
+Monteprandone	2
+Montepulciano	2
+Monterchi	1
+Montereale	3
+Montereale Valcellina	1
+Monterenzio	2
+Monteriggioni	2
+Monteroduni	1
+Monteroni d'Arbia	2
+Monteroni di Lecce	2
+Monterosi	1
+Monterosso Almo	1
+Monterosso Calabro	1
+Monterosso Grana	0
+Monterosso al Mare	0
+Monterotondo	3
+Monterotondo Marittimo	0
+Monterubbiano	1
+Montesano Salentino	1
+Montesano sulla Marcellana	2
+Montesarchio	2
+Montescaglioso	2
+Montescano	0
+Montescheno	0
+Montescudaio	1
+Montescudo-Monte Colombo	2
+Montese	1
+Montesegale	0
+Montesilvano	5
+Montespertoli	2
+Monteu Roero	1
+Monteu da Po	0
+Montevago	1
+Montevarchi	3
+Montevecchia	1
+Monteverde	0
+Monteverdi Marittimo	0
+Monteviale	1
+Montezemolo	0
+Monti	1
+Montiano	1
+Monticelli Brusati	1
+Monticelli Pavese	0
+Monticelli d'Ongina	2
+Monticello Brianza	1
+Monticello Conte Otto	2
+Monticello d'Alba	1
+Montichiari	3
+Monticiano	1
+Montieri	0
+Montiglio Monferrato	1
+Montignoso	2
+Montirone	2
+Montjovet	1
+Montodine	1
+Montoggio	1
+Montone	1
+Montopoli di Sabina	1
+Montopoli in Val d'Arno	2
+Montorfano	1
+Montorio Romano	1
+Montorio al Vomano	4
+Montorio nei Frentani	0
+Montoro	2
+Montorso Vicentino	1
+Montottone	0
+Montresta	0
+Montà	1
+Montù Beccaria	1
+Monvalle	1
+Monza	4
+Monzambano	1
+Monzuno	2
+Morano Calabro	1
+Morano sul Po	1
+Moransengo	0
+Moraro	0
+Morazzone	1
+Morbegno	2
+Morbello	0
+Morciano di Leuca	1
+Morciano di Romagna	2
+Morcone	2
+Mordano	1
+Morengo	1
+Mores	1
+Moresco	0
+Moretta	1
+Morfasso	0
+Morgano	1
+Morgex	1
+Morgongiori	0
+Mori	2
+Moriago della Battaglia	1
+Moricone	1
+Morigerati	0
+Morimondo	0
+Morino	3
+Moriondo Torinese	0
+Morlupo	2
+Mormanno	1
+Mornago	1
+Mornese	0
+Mornico Losana	0
+Mornico al Serio	1
+Morolo	1
+Morozzo	1
+Morra De Sanctis	0
+Morro Reatino	0
+Morro d'Alba	1
+Morro d'Oro	3
+Morrone del Sannio	0
+Morrovalle	2
+Morsano al Tagliamento	1
+Morsasco	0
+Mortara	2
+Mortegliano	2
+Morterone	0
+Moruzzo	1
+Moscazzano	0
+Moschiano	1
+Mosciano Sant'Angelo	4
+Moscufo	3
+Moso in Passiria	1
+Mossa	1
+Motta Baluffi	0
+Motta Camastra	0
+Motta Montecorvino	0
+Motta San Giovanni	2
+Motta Sant'Anastasia	2
+Motta Santa Lucia	0
+Motta Visconti	2
+Motta d'Affermo	0
+Motta de' Conti	0
+Motta di Livenza	2
+Mottafollone	0
+Mottalciata	0
+Motteggiana	1
+Mottola	2
+Mozzagrogna	3
+Mozzanica	1
+Mozzate	2
+Mozzecane	2
+Mozzo	2
+Muccia	0
+Muggia	2
+Muggiò	3
+Mugnano del Cardinale	2
+Mugnano di Napoli	3
+Mulazzano	2
+Mulazzo	1
+Mura	0
+Muravera	2
+Murazzano	0
+Murello	0
+Murialdo	0
+Murisengo	0
+Murlo	1
+Muro Leccese	2
+Muro Lucano	2
+Muros	0
+Muscoline	1
+Musei	1
+Musile di Piave	2
+Musso	0
+Mussolente	2
+Mussomeli	2
+Muzzana del Turgnano	1
+Muzzano	0
+Nago-Torbole	1
+Nalles	1
+Nanto	1
+Napoli	5
+Narbolia	1
+Narcao	1
+Nardodipace	0
+Nardò	3
+Narni	3
+Naro	2
+Narzole	1
+Nasino	0
+Naso	1
+Naturno	2
+Nave	2
+Navelli	2
+Naz-Sciaves	1
+Nazzano	0
+Ne	1
+Nebbiuno	1
+Negrar di Valpolicella	2
+Neirone	0
+Neive	1
+Nembro	2
+Nemi	1
+Nemoli	1
+Neoneli	0
+Nepi	2
+Nereto	4
+Nerola	1
+Nervesa della Battaglia	2
+Nerviano	2
+Nespolo	0
+Nesso	0
+Netro	0
+Nettuno	3
+Neviano	2
+Neviano degli Arduini	1
+Neviglie	0
+Niardo	1
+Nibbiola	0
+Nibionno	1
+Nichelino	3
+Nicolosi	2
+Nicorvo	0
+Nicosia	2
+Nicotera	2
+Niella Belbo	0
+Niella Tanaro	0
+Nimis	1
+Niscemi	3
+Nissoria	1
+Nizza Monferrato	2
+Nizza di Sicilia	1
+Noale	2
+Noasca	0
+Nocara	0
+Nocciano	3
+Nocera Inferiore	3
+Nocera Superiore	3
+Nocera Terinese	1
+Nocera Umbra	2
+Noceto	2
+Noci	2
+Nociglia	1
+Noepoli	0
+Nogara	2
+Nogaredo	1
+Nogarole Rocca	1
+Nogarole Vicentino	0
+Noicattaro	3
+Nola	3
+Nole	2
+Noli	1
+Nomaglio	0
+Nomi	0
+Nonantola	2
+None	2
+Nonio	0
+Noragugume	0
+Norbello	0
+Norcia	1
+Norma	1
+Nosate	0
+Notaresco	4
+Noto	3
+Nova Levante	1
+Nova Milanese	3
+Nova Ponente	1
+Nova Siri	2
+Novafeltria	2
+Novaledo	0
+Novalesa	0
+Novara	4
+Novara di Sicilia	0
+Novate Mezzola	1
+Novate Milanese	2
+Nove	2
+Novedrate	1
+Novella	1
+Novellara	2
+Novello	0
+Noventa Padovana	2
+Noventa Vicentina	2
+Noventa di Piave	2
+Novi Ligure	3
+Novi Velia	1
+Novi di Modena	2
+Noviglio	1
+Novoli	2
+Nucetto	0
+Nughedu San Nicolò	0
+Nughedu Santa Vittoria	0
+Nule	0
+Nulvi	1
+Numana	1
+Nuoro	4
+Nurachi	1
+Nuragus	0
+Nurallao	0
+Nuraminis	1
+Nureci	0
+Nurri	1
+Nus	1
+Nusco	1
+Nuvolento	1
+Nuvolera	1
+Nuxis	1
+Occhieppo Inferiore	1
+Occhieppo Superiore	1
+Occhiobello	2
+Occimiano	0
+Ocre	2
+Odalengo Grande	0
+Odalengo Piccolo	0
+Oderzo	3
+Odolo	1
+Ofena	2
+Offagna	1
+Offanengo	2
+Offida	2
+Offlaga	1
+Oggebbio	0
+Oggiona con Santo Stefano	1
+Oggiono	2
+Oglianico	0
+Ogliastro Cilento	1
+Olbia	3
+Olcenengo	0
+Oldenico	0
+Oleggio	2
+Oleggio Castello	1
+Olevano Romano	2
+Olevano di Lomellina	0
+Olevano sul Tusciano	2
+Olgiate Comasco	2
+Olgiate Molgora	2
+Olgiate Olona	2
+Olginate	2
+Oliena	2
+Oliva Gessi	0
+Olivadi	0
+Oliveri	1
+Oliveto Citra	1
+Oliveto Lario	0
+Oliveto Lucano	0
+Olivetta San Michele	0
+Olivola	0
+Ollastra	0
+Ollolai	0
+Ollomont	0
+Olmedo	1
+Olmeneta	0
+Olmo Gentile	0
+Olmo al Brembo	0
+Oltre il Colle	0
+Oltressenda Alta	0
+Oltrona di San Mamette	1
+Olzai	0
+Ome	1
+Omegna	2
+Omignano	1
+Onano	0
+Onanì	0
+Oncino	0
+Oneta	0
+Onifai	0
+Oniferi	0
+Ono San Pietro	0
+Onore	0
+Onzo	0
+Opera	2
+Opi	2
+Oppeano	2
+Oppido Lucano	1
+Oppido Mamertina	2
+Ora	1
+Orani	1
+Oratino	1
+Orbassano	3
+Orbetello	2
+Orciano Pisano	0
+Orco Feglino	0
+Ordona	1
+Orero	0
+Orgiano	1
+Orgosolo	1
+Oria	2
+Oricola	2
+Origgio	2
+Orino	0
+Orio Canavese	0
+Orio Litta	1
+Orio al Serio	1
+Oriolo	1
+Oriolo Romano	1
+Oristano	4
+Ormea	1
+Ormelle	1
+Ornago	1
+Ornavasso	1
+Ornica	0
+Orosei	2
+Orotelli	1
+Orria	0
+Orroli	1
+Orsago	1
+Orsara Bormida	0
+Orsara di Puglia	1
+Orsenigo	1
+Orsogna	3
+Orsomarso	0
+Orta Nova	2
+Orta San Giulio	0
+Orta di Atella	3
+Ortacesus	0
+Orte	2
+Ortelle	1
+Ortezzano	0
+Ortignano Raggiolo	0
+Ortisei	1
+Ortona	5
+Ortona dei Marsi	2
+Ortovero	1
+Ortucchio	3
+Ortueri	0
+Orune	1
+Orvieto	3
+Orvinio	0
+Orzinuovi	2
+Orzivecchi	1
+Osasco	0
+Osasio	0
+Oschiri	1
+Osidda	0
+Osiglia	0
+Osilo	1
+Osimo	3
+Osini	0
+Osio Sopra	2
+Osio Sotto	2
+Osnago	1
+Osoppo	1
+Ospedaletti	1
+Ospedaletto	0
+Ospedaletto Euganeo	2
+Ospedaletto Lodigiano	1
+Ospedaletto d'Alpinolo	1
+Ospitale di Cadore	0
+Ospitaletto	2
+Ossago Lodigiano	0
+Ossana	0
+Ossi	2
+Ossimo	0
+Ossona	1
+Ostana	0
+Ostellato	2
+Ostiano	1
+Ostiglia	2
+Ostra	2
+Ostra Vetere	1
+Ostuni	3
+Otranto	2
+Otricoli	1
+Ottana	1
+Ottati	0
+Ottaviano	3
+Ottiglio	0
+Ottobiano	0
+Ottone	0
+Oulx	1
+Ovada	2
+Ovaro	1
+Oviglio	0
+Ovindoli	2
+Ovodda	1
+Oyace	0
+Ozegna	0
+Ozieri	2
+Ozzano Monferrato	1
+Ozzano dell'Emilia	2
+Ozzero	0
+Pabillonis	1
+Pace del Mela	2
+Paceco	2
+Pacentro	2
+Pachino	3
+Paciano	0
+Padenghe sul Garda	1
+Paderna	0
+Paderno Dugnano	3
+Paderno Franciacorta	1
+Paderno Ponchielli	0
+Paderno d'Adda	1
+Padova	5
+Padria	0
+Padru	1
+Padula	2
+Paduli	1
+Paesana	1
+Paese	3
+Pagani	3
+Paganico Sabino	0
+Pagazzano	1
+Pagliara	0
+Paglieta	3
+Pagnacco	2
+Pagno	0
+Pagnona	0
+Pago Veiano	1
+Pago del Vallo di Lauro	1
+Paisco Loveno	0
+Paitone	1
+Paladina	1
+Palagano	1
+Palagianello	2
+Palagiano	2
+Palagonia	2
+Palaia	1
+Palanzano	0
+Palata	1
+Palau	1
+Palazzago	1
+Palazzo Adriano	1
+Palazzo Canavese	0
+Palazzo Pignano	1
+Palazzo San Gervasio	2
+Palazzolo Acreide	2
+Palazzolo Vercellese	0
+Palazzolo dello Stella	1
+Palazzolo sull'Oglio	2
+Palazzuolo sul Senio	0
+Palena	2
+Palermiti	0
+Palermo	5
+Palestrina	3
+Palestro	1
+Paliano	2
+Palizzi	1
+Pallagorio	0
+Pallanzeno	0
+Pallare	0
+Palma Campania	2
+Palma di Montechiaro	3
+Palmanova	2
+Palmariggi	1
+Palmas Arborea	0
+Palmi	2
+Palmiano	0
+Palmoli	2
+Palo del Colle	3
+Palombara Sabina	2
+Palombaro	2
+Palomonte	1
+Palosco	2
+Paludi	0
+Paluzza	1
+Palù	0
+Palù del Fersina	0
+Pamparato	0
+Pancalieri	1
+Pancarana	0
+Panchià	0
+Pandino	2
+Panettieri	0
+Panicale	2
+Pannarano	1
+Panni	0
+Pantelleria	2
+Pantigliate	2
+Paola	2
+Paolisi	1
+Papasidero	0
+Papozze	1
+Parabiago	3
+Parabita	2
+Paratico	1
+Parcines	1
+Parella	0
+Parenti	1
+Parete	2
+Pareto	0
+Parghelia	0
+Parlasco	0
+Parma	4
+Parodi Ligure	0
+Paroldo	0
+Parolise	0
+Parona	1
+Parrano	0
+Parre	1
+Partanna	2
+Partinico	3
+Paruzzaro	1
+Parzanica	0
+Pasian di Prato	2
+Pasiano di Pordenone	2
+Paspardo	0
+Passerano Marmorito	0
+Passignano sul Trasimeno	2
+Passirano	2
+Pastena	1
+Pastorano	1
+Pastrengo	1
+Pasturana	0
+Pasturo	1
+Paterno	1
+Paterno Calabro	0
+Paternopoli	1
+Paternò	3
+Patrica	1
+Pattada	1
+Patti	2
+Patù	1
+Pau	0
+Paularo	1
+Pauli Arbarei	0
+Paulilatino	1
+Paullo	2
+Paupisi	1
+Pavarolo	0
+Pavia	4
+Pavia di Udine	2
+Pavone Canavese	1
+Pavone del Mella	1
+Pavullo nel Frignano	2
+Pazzano	0
+Peccioli	1
+Pecetto Torinese	1
+Pecetto di Valenza	0
+Pedara	2
+Pedaso	1
+Pedavena	1
+Pedemonte	0
+Pederobba	2
+Pedesina	0
+Pedivigliano	0
+Pedrengo	2
+Peglio	0
+Pegognaga	2
+Peia	1
+Peio	1
+Pelago	2
+Pella	0
+Pellegrino Parmense	0
+Pellezzano	2
+Pellizzano	0
+Pelugo	0
+Penango	0
+Penna San Giovanni	0
+Penna Sant'Andrea	3
+Penna in Teverina	0
+Pennabilli	1
+Pennadomo	2
+Pennapiedimonte	2
+Penne	4
+Pentone	1
+Perano	3
+Perarolo di Cadore	0
+Perca	0
+Percile	0
+Perdasdefogu	1
+Perdaxius	0
+Perdifumo	1
+Pereto	2
+Perfugas	1
+Pergine Valsugana	3
+Pergola	2
+Perinaldo	0
+Perito	0
+Perledo	0
+Perletto	0
+Perlo	0
+Perloz	0
+Pernumia	1
+Pero	2
+Perosa Argentina	1
+Perosa Canavese	0
+Perrero	0
+Persico Dosimo	1
+Pertengo	0
+Pertica Alta	0
+Pertica Bassa	0
+Pertosa	0
+Pertusio	0
+Perugia	4
+Pesaro	4
+Pescaglia	1
+Pescantina	2
+Pescara	5
+Pescarolo ed Uniti	1
+Pescasseroli	3
+Pescate	1
+Pesche	1
+Peschici	1
+Peschiera Borromeo	3
+Peschiera del Garda	2
+Pescia	2
+Pescina	3
+Pesco Sannita	1
+Pescocostanzo	2
+Pescolanciano	0
+Pescopagano	1
+Pescopennataro	0
+Pescorocchiano	1
+Pescosansonesco	2
+Pescosolido	1
+Pessano con Bornago	2
+Pessina Cremonese	0
+Pessinetto	0
+Petacciato	1
+Petilia Policastro	2
+Petina	0
+Petralia Soprana	1
+Petralia Sottana	1
+Petrella Salto	0
+Petrella Tifernina	0
+Petriano	1
+Petriolo	1
+Petritoli	1
+Petrizzi	0
+Petronà	1
+Petrosino	2
+Petruro Irpino	0
+Pettenasco	0
+Pettinengo	1
+Pettineo	0
+Pettoranello del Molise	0
+Pettorano sul Gizio	2
+Pettorazza Grimani	1
+Peveragno	2
+Pezzana	0
+Pezzaze	1
+Pezzolo Valle Uzzone	0
+Piacenza	4
+Piacenza d'Adige	0
+Piadena Drizzona	1
+Piaggine	0
+Pian Camuno	1
+Piana Crixia	0
+Piana degli Albanesi	2
+Piana di Monte Verna	1
+Piancastagnaio	1
+Piancogno	1
+Piandimeleto	1
+Piane Crati	0
+Pianella	4
+Pianello Val Tidone	1
+Pianello del Lario	0
+Pianengo	1
+Pianezza	2
+Pianezze	1
+Pianfei	1
+Pianico	1
+Pianiga	2
+Piano di Sorrento	2
+Pianopoli	1
+Pianoro	2
+Piansano	1
+Piantedo	0
+Piario	0
+Piasco	1
+Piateda	1
+Piatto	0
+Piazza Armerina	3
+Piazza Brembana	0
+Piazza al Serchio	1
+Piazzatorre	0
+Piazzola sul Brenta	2
+Piazzolo	0
+Picciano	2
+Picerno	2
+Picinisco	0
+Pico	1
+Piea	0
+Piedicavallo	0
+Piedimonte Etneo	1
+Piedimonte Matese	2
+Piedimonte San Germano	2
+Piedimulera	1
+Piegaro	1
+Pienza	1
+Pieranica	0
+Pietra Ligure	2
+Pietra Marazzi	0
+Pietra de' Giorgi	0
+Pietrabbondante	0
+Pietrabruna	0
+Pietracamela	2
+Pietracatella	0
+Pietracupa	0
+Pietradefusi	1
+Pietraferrazzana	2
+Pietrafitta	0
+Pietragalla	1
+Pietralunga	1
+Pietramelara	1
+Pietramontecorvino	1
+Pietranico	2
+Pietrapaola	0
+Pietrapertosa	0
+Pietraperzia	2
+Pietraporzio	0
+Pietraroja	0
+Pietrarubbia	0
+Pietrasanta	3
+Pietrastornina	1
+Pietravairano	1
+Pietrelcina	1
+Pieve Albignola	0
+Pieve Emanuele	2
+Pieve Fissiraga	1
+Pieve Fosciana	1
+Pieve Ligure	1
+Pieve Porto Morone	1
+Pieve San Giacomo	1
+Pieve Santo Stefano	1
+Pieve Tesino	0
+Pieve Torina	0
+Pieve Vergonte	1
+Pieve a Nievole	2
+Pieve d'Olmi	0
+Pieve del Cairo	1
+Pieve del Grappa	2
+Pieve di Bono-Prezzo	1
+Pieve di Cadore	1
+Pieve di Cento	2
+Pieve di Soligo	2
+Pieve di Teco	0
+Pievepelago	1
+Piglio	1
+Pigna	0
+Pignataro Interamna	1
+Pignataro Maggiore	2
+Pignola	2
+Pignone	0
+Pigra	0
+Pila	0
+Pimentel	0
+Pimonte	2
+Pinarolo Po	1
+Pinasca	1
+Pincara	0
+Pinerolo	3
+Pineto	4
+Pino Torinese	2
+Pino d'Asti	0
+Pinzano al Tagliamento	1
+Pinzolo	1
+Piobbico	1
+Piobesi Torinese	1
+Piobesi d'Alba	0
+Piode	0
+Pioltello	3
+Piombino	3
+Piombino Dese	2
+Pioraco	0
+Piossasco	2
+Piove di Sacco	2
+Piovene Rocchette	2
+Piovà Massaia	0
+Piozzano	0
+Piozzo	0
+Piraino	1
+Pisa	4
+Pisano	0
+Piscina	1
+Piscinas	0
+Pisciotta	1
+Pisogne	2
+Pisoniano	0
+Pisticci	2
+Pistoia	4
+Pitigliano	1
+Piubega	1
+Piuro	1
+Piverone	0
+Pizzale	0
+Pizzighettone	2
+Pizzo	2
+Pizzoferrato	2
+Pizzoli	3
+Pizzone	0
+Pizzoni	0
+Placanica	0
+Plataci	0
+Platania	1
+Platì	1
+Plaus	0
+Plesio	0
+Ploaghe	1
+Plodio	0
+Pocapaglia	1
+Pocenia	1
+Podenzana	1
+Podenzano	2
+Pofi	1
+Poggiardo	2
+Poggibonsi	3
+Poggio Bustone	1
+Poggio Catino	0
+Poggio Imperiale	1
+Poggio Mirteto	2
+Poggio Moiano	1
+Poggio Nativo	1
+Poggio Picenze	2
+Poggio Renatico	2
+Poggio Rusco	2
+Poggio San Lorenzo	0
+Poggio San Marcello	0
+Poggio San Vicino	0
+Poggio Sannita	0
+Poggio Torriana	1
+Poggio a Caiano	2
+Poggiodomo	0
+Poggiofiorito	2
+Poggiomarino	3
+Poggioreale	1
+Poggiorsini	0
+Poggiridenti	1
+Pogliano Milanese	2
+Pognana Lario	0
+Pognano	1
+Pogno	1
+Poirino	2
+Pojana Maggiore	1
+Polaveno	1
+Polcenigo	1
+Polesella	1
+Polesine Zibello	1
+Poli	1
+Polia	0
+Policoro	2
+Polignano a Mare	2
+Polinago	1
+Polino	0
+Polistena	2
+Polizzi Generosa	1
+Polla	2
+Pollein	1
+Pollena Trocchia	2
+Pollenza	2
+Pollica	1
+Pollina	1
+Pollone	1
+Pollutri	3
+Polonghera	0
+Polpenazze del Garda	1
+Polverara	1
+Polverigi	1
+Pomarance	2
+Pomaretto	0
+Pomarico	1
+Pomaro Monferrato	0
+Pomarolo	1
+Pombia	1
+Pomezia	3
+Pomigliano d'Arco	3
+Pompei	3
+Pompeiana	0
+Pompiano	1
+Pomponesco	1
+Pompu	0
+Poncarale	2
+Ponderano	1
+Ponna	0
+Ponsacco	2
+Ponso	1
+Pont-Canavese	1
+Pont-Saint-Martin	1
+Pontassieve	3
+Pontboset	0
+Ponte	1
+Ponte Buggianese	2
+Ponte Gardena	0
+Ponte Lambro	1
+Ponte Nizza	0
+Ponte Nossa	1
+Ponte San Nicolò	2
+Ponte San Pietro	2
+Ponte dell'Olio	1
+Ponte di Legno	1
+Ponte di Piave	2
+Ponte in Valtellina	1
+Ponte nelle Alpi	2
+Pontebba	1
+Pontecagnano Faiano	3
+Pontecchio Polesine	1
+Pontechianale	0
+Pontecorvo	2
+Pontecurone	1
+Pontedassio	1
+Pontedera	3
+Pontelandolfo	1
+Pontelatone	1
+Pontelongo	1
+Pontenure	2
+Ponteranica	2
+Pontestura	1
+Pontevico	2
+Pontey	0
+Ponti	0
+Ponti sul Mincio	1
+Pontida	1
+Pontinia	2
+Pontinvrea	0
+Pontirolo Nuovo	1
+Pontoglio	2
+Pontremoli	2
+Ponza	1
+Ponzano Monferrato	0
+Ponzano Romano	0
+Ponzano Veneto	2
+Ponzano di Fermo	1
+Ponzone	0
+Popoli	4
+Poppi	2
+Porano	1
+Porcari	2
+Porcia	2
+Pordenone	4
+Porlezza	1
+Pornassio	0
+Porpetto	1
+Portacomaro	1
+Portalbera	1
+Porte	0
+Porte di Rendena	1
+Portici	3
+Portico di Caserta	2
+Portico e San Benedetto	0
+Portigliola	0
+Porto Azzurro	1
+Porto Ceresio	1
+Porto Cesareo	2
+Porto Empedocle	2
+Porto Mantovano	2
+Porto Recanati	2
+Porto San Giorgio	2
+Porto Sant'Elpidio	3
+Porto Tolle	2
+Porto Torres	3
+Porto Valtravaglia	1
+Porto Viro	2
+Portobuffolè	0
+Portocannone	1
+Portoferraio	2
+Portofino	0
+Portogruaro	3
+Portomaggiore	2
+Portopalo di Capo Passero	1
+Portoscuso	2
+Portovenere	1
+Portula	0
+Posada	1
+Posina	0
+Positano	1
+Possagno	1
+Posta	0
+Posta Fibreno	0
+Postal	1
+Postalesio	0
+Postiglione	1
+Postua	0
+Potenza	4
+Potenza Picena	2
+Pove del Grappa	1
+Povegliano	2
+Povegliano Veronese	2
+Poviglio	2
+Povoletto	2
+Pozzaglia Sabina	0
+Pozzaglio ed Uniti	0
+Pozzallo	2
+Pozzilli	1
+Pozzo d'Adda	2
+Pozzol Groppo	0
+Pozzolengo	1
+Pozzoleone	1
+Pozzolo Formigaro	1
+Pozzomaggiore	1
+Pozzonovo	1
+Pozzuoli	4
+Pozzuolo Martesana	2
+Pozzuolo del Friuli	2
+Pradalunga	1
+Pradamano	1
+Pradleves	0
+Pragelato	0
+Praia a Mare	2
+Praiano	1
+Pralboino	1
+Prali	0
+Pralormo	1
+Pralungo	1
+Pramaggiore	1
+Pramollo	0
+Prarolo	0
+Prarostino	0
+Prasco	0
+Prascorsano	0
+Prata Camportaccio	1
+Prata Sannita	1
+Prata d'Ansidonia	2
+Prata di Pordenone	2
+Prata di Principato Ultra	1
+Pratella	1
+Pratiglione	0
+Prato	4
+Prato Carnico	0
+Prato Sesia	1
+Prato allo Stelvio	1
+Pratola Peligna	4
+Pratola Serra	1
+Pratovecchio Stia	2
+Pravisdomini	1
+Pray	1
+Prazzo	0
+Precenicco	0
+Preci	0
+Predaia	2
+Predappio	2
+Predazzo	1
+Predoi	0
+Predore	1
+Predosa	1
+Preganziol	2
+Pregnana Milanese	2
+Prelà	0
+Premana	1
+Premariacco	1
+Premeno	0
+Premia	0
+Premilcuore	0
+Premolo	0
+Premosello-Chiovenda	1
+Preone	0
+Prepotto	0
+Preseglie	1
+Presenzano	1
+Presezzo	1
+Presicce-Acquarica	2
+Pressana	1
+Pretoro	2
+Prevalle	2
+Prezza	2
+Priero	0
+Prignano Cilento	0
+Prignano sulla Secchia	1
+Primaluna	1
+Primiero San Martino di Castrozza	2
+Priocca	1
+Priola	0
+Priolo Gargallo	2
+Priverno	2
+Prizzi	2
+Proceno	0
+Procida	2
+Propata	0
+Proserpio	0
+Prossedi	0
+Provaglio Val Sabbia	0
+Provaglio d'Iseo	2
+Proves	0
+Provvidenti	0
+Prunetto	0
+Pré-Saint-Didier	0
+Puegnago del Garda	1
+Puglianello	0
+Pula	2
+Pulfero	0
+Pulsano	2
+Pumenengo	1
+Pusiano	0
+Putifigari	0
+Putignano	3
+Quadrelle	1
+Quadri	2
+Quagliuzzo	0
+Qualiano	3
+Quaranti	0
+Quaregna Cerreto	1
+Quargnento	0
+Quarna Sopra	0
+Quarna Sotto	0
+Quarona	1
+Quarrata	3
+Quart	1
+Quarto	3
+Quarto d'Altino	2
+Quartu Sant'Elena	4
+Quartucciu	2
+Quassolo	0
+Quattordio	1
+Quattro Castella	2
+Quero Vas	1
+Quiliano	2
+Quincinetto	0
+Quindici	1
+Quingentole	0
+Quintano	0
+Quinto Vercellese	0
+Quinto Vicentino	2
+Quinto di Treviso	2
+Quinzano d'Oglio	2
+Quistello	2
+Rabbi	0
+Racale	2
+Racalmuto	2
+Racconigi	2
+Raccuja	0
+Racines	1
+Radda in Chianti	1
+Raddusa	1
+Radicofani	0
+Radicondoli	0
+Raffadali	2
+Ragalna	1
+Ragogna	1
+Ragusa	4
+Raiano	3
+Ramacca	2
+Rancio Valcuvia	0
+Ranco	0
+Randazzo	2
+Ranica	2
+Ranzanico	0
+Ranzo	0
+Rapagnano	1
+Rapallo	3
+Rapino	2
+Rapolano Terme	2
+Rapolla	1
+Rapone	0
+Rassa	0
+Rasun-Anterselva	1
+Rasura	0
+Ravanusa	2
+Ravarino	2
+Ravascletto	0
+Ravello	1
+Ravenna	4
+Raveo	0
+Raviscanina	0
+Re	0
+Rea	0
+Realmonte	1
+Reana del Rojale	2
+Reano	1
+Recale	2
+Recanati	3
+Recco	2
+Recetto	0
+Recoaro Terme	2
+Redavalle	0
+Redondesco	0
+Refrancore	1
+Refrontolo	1
+Regalbuto	2
+Reggello	2
+Reggio di Calabria	4
+Reggio nell'Emilia	4
+Reggiolo	2
+Reino	0
+Reitano	0
+Remanzacco	2
+Remedello	1
+Renate	1
+Rende	3
+Renon	2
+Resana	2
+Rescaldina	2
+Resia	0
+Resiutta	0
+Resuttano	1
+Retorbido	1
+Revello	1
+Revigliasco d'Asti	0
+Revine Lago	1
+Rezzago	0
+Rezzato	2
+Rezzo	0
+Rezzoaglio	0
+Rho	3
+Rhêmes-Notre-Dame	0
+Rhêmes-Saint-Georges	0
+Riace	1
+Rialto	0
+Riano	2
+Riardo	1
+Ribera	2
+Ribordone	0
+Ricadi	1
+Ricaldone	0
+Riccia	2
+Riccione	3
+Riccò del Golfo di Spezia	1
+Ricengo	1
+Ricigliano	0
+Riese Pio X	2
+Riesi	2
+Rieti	4
+Rifiano	0
+Rifreddo	0
+Rignano Flaminio	2
+Rignano Garganico	1
+Rignano sull'Arno	2
+Rigolato	0
+Rimella	0
+Rimini	4
+Rio	1
+Rio Saliceto	2
+Rio di Pusteria	1
+Riofreddo	0
+Riola Sardo	1
+Riolo Terme	2
+Riolunato	0
+Riomaggiore	1
+Rionero Sannitico	0
+Rionero in Vulture	2
+Ripa Teatina	3
+Ripabottoni	0
+Ripacandida	1
+Ripalimosani	1
+Ripalta Arpina	0
+Ripalta Cremasca	1
+Ripalta Guerina	0
+Riparbella	1
+Ripatransone	1
+Ripe San Ginesio	0
+Ripi	2
+Riposto	2
+Rittana	0
+Riva Ligure	1
+Riva del Garda	2
+Riva del Po	2
+Riva di Solto	0
+Riva presso Chieri	1
+Rivalba	0
+Rivalta Bormida	0
+Rivalta di Torino	2
+Rivamonte Agordino	0
+Rivanazzano Terme	2
+Rivara	1
+Rivarolo Canavese	2
+Rivarolo Mantovano	1
+Rivarolo del Re ed Uniti	1
+Rivarone	0
+Rivarossa	1
+Rive	0
+Rive d'Arcano	1
+Rivello	1
+Rivergaro	2
+Rivignano Teor	2
+Rivisondoli	2
+Rivodutri	0
+Rivoli	3
+Rivoli Veronese	1
+Rivolta d'Adda	2
+Rizziconi	2
+Roana	1
+Roaschia	0
+Roascio	0
+Roasio	1
+Roatto	0
+Robassomero	1
+Robbiate	2
+Robbio	2
+Robecchetto con Induno	1
+Robecco Pavese	0
+Robecco d'Oglio	1
+Robecco sul Naviglio	2
+Robella	0
+Robilante	1
+Roburent	0
+Rocca Canavese	1
+Rocca Canterano	0
+Rocca Cigliè	0
+Rocca Grimalda	0
+Rocca Imperiale	1
+Rocca Massima	0
+Rocca Pia	2
+Rocca Pietore	0
+Rocca Priora	2
+Rocca San Casciano	1
+Rocca San Felice	0
+Rocca San Giovanni	3
+Rocca Santa Maria	2
+Rocca Santo Stefano	0
+Rocca Sinibalda	0
+Rocca Susella	0
+Rocca d'Arazzo	0
+Rocca d'Arce	0
+Rocca d'Evandro	1
+Rocca de' Baldi	1
+Rocca de' Giorgi	0
+Rocca di Botte	2
+Rocca di Cambio	2
+Rocca di Cave	0
+Rocca di Mezzo	2
+Rocca di Neto	2
+Rocca di Papa	2
+Roccabascerana	1
+Roccabernarda	1
+Roccabianca	1
+Roccabruna	1
+Roccacasale	2
+Roccadaspide	2
+Roccafiorita	0
+Roccafluvione	1
+Roccaforte Ligure	0
+Roccaforte Mondovì	1
+Roccaforte del Greco	0
+Roccaforzata	1
+Roccafranca	1
+Roccagiovine	0
+Roccagloriosa	1
+Roccagorga	1
+Roccalbegna	0
+Roccalumera	1
+Roccamandolfi	0
+Roccamena	1
+Roccamonfina	1
+Roccamontepiano	3
+Roccamorice	2
+Roccanova	1
+Roccantica	0
+Roccapalumba	1
+Roccapiemonte	2
+Roccarainola	2
+Roccaraso	3
+Roccaromana	0
+Roccascalegna	2
+Roccasecca	2
+Roccasecca dei Volsci	0
+Roccasicura	0
+Roccasparvera	0
+Roccaspinalveti	2
+Roccastrada	2
+Roccavaldina	0
+Roccaverano	0
+Roccavignale	0
+Roccavione	1
+Roccavivara	0
+Roccella Ionica	2
+Roccella Valdemone	0
+Rocchetta Belbo	0
+Rocchetta Ligure	0
+Rocchetta Nervina	0
+Rocchetta Palafea	0
+Rocchetta Sant'Antonio	1
+Rocchetta Tanaro	0
+Rocchetta a Volturno	0
+Rocchetta di Vara	0
+Rocchetta e Croce	0
+Rodano	1
+Roddi	1
+Roddino	0
+Rodello	0
+Rodengo	0
+Rodengo Saiano	2
+Rodero	0
+Rodi Garganico	1
+Rodigo	2
+Rodì Milici	1
+Rofrano	1
+Rogeno	1
+Roggiano Gravina	2
+Roghudi	0
+Rogliano	2
+Rognano	0
+Rogno	1
+Rogolo	0
+Roiate	0
+Roio del Sangro	2
+Roisan	0
+Roletto	1
+Rolo	1
+Roma	5
+Romagnano Sesia	1
+Romagnano al Monte	0
+Romagnese	0
+Romana	0
+Romanengo	1
+Romano Canavese	1
+Romano d'Ezzelino	2
+Romano di Lombardia	2
+Romans d'Isonzo	1
+Rombiolo	1
+Romeno	0
+Romentino	2
+Rometta	2
+Ronago	1
+Roncade	2
+Roncadelle	2
+Roncaro	0
+Roncegno Terme	1
+Roncello	1
+Ronchi Valsugana	0
+Ronchi dei Legionari	2
+Ronchis	1
+Ronciglione	2
+Ronco Biellese	1
+Ronco Briantino	1
+Ronco Canavese	0
+Ronco Scrivia	1
+Ronco all'Adige	2
+Roncobello	0
+Roncoferraro	2
+Roncofreddo	1
+Roncola	0
+Roncà	1
+Rondanina	0
+Rondissone	1
+Ronsecco	0
+Ronzo-Chienis	0
+Ronzone	0
+Roppolo	0
+Rorà	0
+Rosarno	2
+Rosasco	0
+Rosate	2
+Rosazza	0
+Rosciano	3
+Roscigno	0
+Rose	1
+Rosello	2
+Roseto Capo Spulico	1
+Roseto Valfortore	0
+Roseto degli Abruzzi	5
+Rosignano Marittimo	3
+Rosignano Monferrato	1
+Rosolina	2
+Rosolini	3
+Rosora	1
+Rossa	0
+Rossana	0
+Rossano Veneto	2
+Rossiglione	1
+Rosta	1
+Rosà	2
+Rota Greca	0
+Rota d'Imagna	0
+Rotella	0
+Rotello	0
+Rotonda	1
+Rotondella	1
+Rotondi	1
+Rottofreno	2
+Rotzo	0
+Roure	0
+Rovasenda	0
+Rovato	2
+Rovegno	0
+Rovellasca	2
+Rovello Porro	2
+Roverbella	2
+Roverchiara	1
+Roveredo di Guà	1
+Roveredo in Piano	2
+Rovereto	3
+Roverè Veronese	1
+Roverè della Luna	1
+Rovescala	0
+Rovetta	1
+Roviano	0
+Rovigo	4
+Rovito	1
+Rovolon	1
+Rozzano	3
+Roè Volciano	1
+Rubano	2
+Rubiana	1
+Rubiera	2
+Ruda	1
+Rudiano	2
+Rueglio	0
+Ruffano	2
+Ruffia	0
+Ruffrè-Mendola	0
+Rufina	2
+Ruinas	0
+Rumo	0
+Ruoti	1
+Russi	2
+Rutigliano	2
+Rutino	0
+Ruviano	1
+Ruvo del Monte	0
+Ruvo di Puglia	3
+Sabaudia	2
+Sabbio Chiese	1
+Sabbioneta	1
+Sacco	0
+Saccolongo	1
+Sacile	2
+Sacrofano	2
+Sadali	0
+Sagama	0
+Sagliano Micca	1
+Sagrado	1
+Sagron Mis	0
+Saint-Christophe	1
+Saint-Denis	0
+Saint-Marcel	0
+Saint-Nicolas	0
+Saint-Oyen	0
+Saint-Pierre	1
+Saint-Rhémy-en-Bosses	0
+Saint-Vincent	1
+Sala Baganza	2
+Sala Biellese	0
+Sala Bolognese	2
+Sala Comacina	0
+Sala Consilina	2
+Sala Monferrato	0
+Salandra	1
+Salaparuta	1
+Salara	0
+Salasco	0
+Salassa	1
+Salbertrand	0
+Salcedo	0
+Salcito	0
+Sale	1
+Sale Marasino	1
+Sale San Giovanni	0
+Sale delle Langhe	0
+Salemi	2
+Salento	1
+Salerano Canavese	0
+Salerano sul Lambro	1
+Salerno	4
+Salgareda	2
+Sali Vercellese	0
+Salice Salentino	2
+Saliceto	0
+Salisano	0
+Salizzole	1
+Salle	2
+Salmour	0
+Salorno	1
+Salsomaggiore Terme	2
+Saltrio	1
+Saludecio	1
+Saluggia	1
+Salussola	1
+Saluzzo	2
+Salve	1
+Salvirola	0
+Salvitelle	0
+Salza Irpina	0
+Salza di Pinerolo	0
+Salzano	2
+Salò	2
+Samarate	2
+Samassi	2
+Samatzai	1
+Sambuca Pistoiese	1
+Sambuca di Sicilia	2
+Sambuci	0
+Sambuco	0
+Sammichele di Bari	2
+Samo	0
+Samolaco	1
+Samone	1
+Sampeyre	0
+Samugheo	1
+San Bartolomeo Val Cavargna	0
+San Bartolomeo al Mare	1
+San Bartolomeo in Galdo	2
+San Basile	0
+San Basilio	0
+San Bassano	1
+San Bellino	0
+San Benedetto Belbo	0
+San Benedetto Po	2
+San Benedetto Ullano	1
+San Benedetto Val di Sambro	1
+San Benedetto dei Marsi	3
+San Benedetto del Tronto	3
+San Benedetto in Perillis	2
+San Benigno Canavese	2
+San Bernardino Verbano	0
+San Biagio Platani	1
+San Biagio Saracinisco	0
+San Biagio della Cima	0
+San Biagio di Callalta	2
+San Biase	0
+San Bonifacio	3
+San Buono	2
+San Calogero	1
+San Candido	1
+San Canzian d'Isonzo	2
+San Carlo Canavese	1
+San Casciano dei Bagni	1
+San Casciano in Val di Pesa	2
+San Cassiano	1
+San Cataldo	3
+San Cesareo	2
+San Cesario di Lecce	2
+San Cesario sul Panaro	2
+San Chirico Nuovo	0
+San Chirico Raparo	0
+San Cipirello	2
+San Cipriano Picentino	2
+San Cipriano Po	0
+San Cipriano d'Aversa	2
+San Clemente	2
+San Colombano Belmonte	0
+San Colombano Certenoli	1
+San Colombano al Lambro	2
+San Cono	1
+San Cosmo Albanese	0
+San Costantino Albanese	0
+San Costantino Calabro	1
+San Costanzo	1
+San Cristoforo	0
+San Damiano Macra	0
+San Damiano al Colle	0
+San Damiano d'Asti	2
+San Daniele Po	0
+San Daniele del Friuli	2
+San Demetrio Corone	1
+San Demetrio ne' Vestini	3
+San Didero	0
+San Donaci	2
+San Donato Milanese	3
+San Donato Val di Comino	1
+San Donato di Lecce	2
+San Donato di Ninea	0
+San Donà di Piave	3
+San Dorligo della Valle	2
+San Fele	1
+San Felice Circeo	2
+San Felice a Cancello	2
+San Felice del Benaco	1
+San Felice del Molise	0
+San Felice sul Panaro	2
+San Ferdinando	1
+San Ferdinando di Puglia	2
+San Fermo della Battaglia	2
+San Fili	1
+San Filippo del Mela	2
+San Fior	2
+San Fiorano	1
+San Floriano del Collio	0
+San Floro	0
+San Francesco al Campo	1
+San Fratello	1
+San Gavino Monreale	2
+San Gemini	1
+San Genesio Atesino	1
+San Genesio ed Uniti	1
+San Gennaro Vesuviano	2
+San Germano Chisone	1
+San Germano Vercellese	1
+San Gervasio Bresciano	1
+San Giacomo Filippo	0
+San Giacomo Vercellese	0
+San Giacomo degli Schiavoni	0
+San Giacomo delle Segnate	1
+San Gillio	1
+San Gimignano	2
+San Ginesio	1
+San Giorgio Albanese	1
+San Giorgio Bigarello	2
+San Giorgio Canavese	1
+San Giorgio Ionico	2
+San Giorgio La Molara	1
+San Giorgio Lucano	0
+San Giorgio Monferrato	0
+San Giorgio Morgeto	1
+San Giorgio Piacentino	2
+San Giorgio Scarampi	0
+San Giorgio a Cremano	3
+San Giorgio a Liri	1
+San Giorgio del Sannio	2
+San Giorgio della Richinvelda	1
+San Giorgio delle Pertiche	2
+San Giorgio di Lomellina	0
+San Giorgio di Nogaro	2
+San Giorgio di Piano	2
+San Giorgio in Bosco	2
+San Giorgio su Legnano	2
+San Giorio di Susa	0
+San Giovanni Bianco	2
+San Giovanni Gemini	2
+San Giovanni Ilarione	2
+San Giovanni Incarico	1
+San Giovanni Lipioni	2
+San Giovanni Lupatoto	3
+San Giovanni Rotondo	3
+San Giovanni Suergiu	2
+San Giovanni Teatino	4
+San Giovanni Valdarno	2
+San Giovanni a Piro	1
+San Giovanni al Natisone	2
+San Giovanni del Dosso	0
+San Giovanni di Fassa	1
+San Giovanni di Gerace	0
+San Giovanni in Croce	1
+San Giovanni in Fiore	2
+San Giovanni in Galdo	0
+San Giovanni in Marignano	2
+San Giovanni in Persiceto	3
+San Giovanni la Punta	3
+San Giuliano Milanese	3
+San Giuliano Terme	3
+San Giuliano del Sannio	0
+San Giuliano di Puglia	0
+San Giuseppe Jato	2
+San Giuseppe Vesuviano	3
+San Giustino	2
+San Giusto Canavese	1
+San Godenzo	0
+San Gregorio Magno	1
+San Gregorio Matese	0
+San Gregorio d'Ippona	1
+San Gregorio da Sassola	1
+San Gregorio di Catania	2
+San Gregorio nelle Alpi	1
+San Lazzaro di Savena	3
+San Leo	1
+San Leonardo	0
+San Leonardo in Passiria	1
+San Leucio del Sannio	1
+San Lorenzello	1
+San Lorenzo	1
+San Lorenzo Bellizzi	0
+San Lorenzo Dorsino	1
+San Lorenzo Isontino	1
+San Lorenzo Maggiore	1
+San Lorenzo Nuovo	1
+San Lorenzo al Mare	0
+San Lorenzo del Vallo	1
+San Lorenzo di Sebato	1
+San Lorenzo in Campo	1
+San Luca	1
+San Lucido	2
+San Lupo	0
+San Mango Piemonte	1
+San Mango d'Aquino	1
+San Mango sul Calore	0
+San Marcellino	2
+San Marcello	1
+San Marcello Piteglio	2
+San Marco Argentano	2
+San Marco Evangelista	2
+San Marco d'Alunzio	1
+San Marco dei Cavoti	1
+San Marco in Lamis	2
+San Marco la Catola	0
+San Martino Alfieri	0
+San Martino Buon Albergo	2
+San Martino Canavese	0
+San Martino Sannita	0
+San Martino Siccomario	2
+San Martino Valle Caudina	1
+San Martino al Tagliamento	0
+San Martino d'Agri	0
+San Martino dall'Argine	1
+San Martino del Lago	0
+San Martino di Finita	0
+San Martino di Lupari	2
+San Martino di Venezze	1
+San Martino in Badia	1
+San Martino in Passiria	1
+San Martino in Pensilis	1
+San Martino in Rio	2
+San Martino in Strada	1
+San Martino sulla Marrucina	2
+San Marzano Oliveto	0
+San Marzano di San Giuseppe	2
+San Marzano sul Sarno	2
+San Massimo	0
+San Maurizio Canavese	2
+San Maurizio d'Opaglio	1
+San Mauro Castelverde	1
+San Mauro Cilento	0
+San Mauro Forte	1
+San Mauro Marchesato	1
+San Mauro Pascoli	2
+San Mauro Torinese	2
+San Mauro di Saline	0
+San Mauro la Bruca	0
+San Michele Mondovì	1
+San Michele Salentino	2
+San Michele al Tagliamento	2
+San Michele all'Adige	1
+San Michele di Ganzaria	1
+San Michele di Serino	1
+San Miniato	3
+San Nazzaro	0
+San Nazzaro Sesia	0
+San Nazzaro Val Cavargna	0
+San Nicandro Garganico	2
+San Nicola Arcella	1
+San Nicola Baronia	0
+San Nicola Manfredi	1
+San Nicola da Crissa	0
+San Nicola dell'Alto	0
+San Nicola la Strada	3
+San Nicolò Gerrei	0
+San Nicolò d'Arcidano	1
+San Nicolò di Comelico	0
+San Pancrazio	1
+San Pancrazio Salentino	2
+San Paolo	1
+San Paolo Albanese	0
+San Paolo Bel Sito	1
+San Paolo Solbrito	0
+San Paolo d'Argon	2
+San Paolo di Civitate	2
+San Paolo di Jesi	0
+San Pellegrino Terme	1
+San Pier Niceto	1
+San Pier d'Isonzo	1
+San Piero Patti	1
+San Pietro Apostolo	1
+San Pietro Avellana	0
+San Pietro Clarenza	2
+San Pietro Infine	0
+San Pietro Mosezzo	1
+San Pietro Mussolino	1
+San Pietro Val Lemina	0
+San Pietro Vernotico	2
+San Pietro Viminario	1
+San Pietro a Maida	1
+San Pietro al Natisone	1
+San Pietro al Tanagro	1
+San Pietro di Cadore	1
+San Pietro di Caridà	0
+San Pietro di Feletto	2
+San Pietro di Morubio	1
+San Pietro in Amantea	0
+San Pietro in Cariano	2
+San Pietro in Casale	2
+San Pietro in Cerro	0
+San Pietro in Gu	1
+San Pietro in Guarano	1
+San Pietro in Lama	1
+San Pio delle Camere	2
+San Polo Matese	0
+San Polo d'Enza	2
+San Polo dei Cavalieri	1
+San Polo di Piave	1
+San Ponso	0
+San Possidonio	1
+San Potito Sannitico	1
+San Potito Ultra	1
+San Prisco	2
+San Procopio	0
+San Prospero	2
+San Quirico d'Orcia	1
+San Quirino	1
+San Raffaele Cimena	1
+San Roberto	1
+San Rocco al Porto	1
+San Romano in Garfagnana	0
+San Rufo	1
+San Salvatore Monferrato	1
+San Salvatore Telesino	1
+San Salvatore di Fitalia	0
+San Salvo	4
+San Sebastiano Curone	0
+San Sebastiano al Vesuvio	2
+San Sebastiano da Po	1
+San Secondo Parmense	2
+San Secondo di Pinerolo	1
+San Severino Lucano	1
+San Severino Marche	2
+San Severo	3
+San Siro	1
+San Sossio Baronia	1
+San Sostene	0
+San Sosti	1
+San Sperate	2
+San Stino di Livenza	2
+San Tammaro	2
+San Teodoro	1
+San Tomaso Agordino	0
+San Valentino Torio	2
+San Valentino in Abruzzo Citeriore	3
+San Venanzo	1
+San Vendemiano	2
+San Vero Milis	1
+San Vincenzo	2
+San Vincenzo La Costa	1
+San Vincenzo Valle Roveto	3
+San Vitaliano	2
+San Vito	1
+San Vito Chietino	4
+San Vito Lo Capo	1
+San Vito Romano	1
+San Vito al Tagliamento	2
+San Vito al Torre	0
+San Vito dei Normanni	2
+San Vito di Cadore	1
+San Vito di Fagagna	1
+San Vito di Leguzzano	1
+San Vito sullo Ionio	1
+San Vittore Olona	2
+San Vittore del Lazio	1
+San Zeno Naviglio	1
+San Zeno di Montagna	0
+San Zenone al Lambro	1
+San Zenone al Po	0
+San Zenone degli Ezzelini	2
+Sanarica	1
+Sandigliano	1
+Sandrigo	2
+Sanfront	1
+Sanfrè	1
+Sangano	1
+Sangiano	1
+Sangineto	0
+Sanguinetto	1
+Sanluri	2
+Sannazzaro de' Burgondi	2
+Sannicandro di Bari	2
+Sannicola	2
+Sanremo	3
+Sansepolcro	2
+Sant'Agapito	0
+Sant'Agata Bolognese	2
+Sant'Agata Feltria	1
+Sant'Agata Fossili	0
+Sant'Agata de' Goti	2
+Sant'Agata del Bianco	0
+Sant'Agata di Esaro	1
+Sant'Agata di Militello	2
+Sant'Agata di Puglia	1
+Sant'Agata li Battiati	2
+Sant'Agata sul Santerno	1
+Sant'Agnello	2
+Sant'Albano Stura	1
+Sant'Alessio Siculo	0
+Sant'Alessio con Vialone	0
+Sant'Alessio in Aspromonte	0
+Sant'Alfio	1
+Sant'Ambrogio di Torino	1
+Sant'Ambrogio di Valpolicella	2
+Sant'Ambrogio sul Garigliano	0
+Sant'Anastasia	3
+Sant'Anatolia di Narco	0
+Sant'Andrea Apostolo dello Ionio	1
+Sant'Andrea Frius	1
+Sant'Andrea del Garigliano	1
+Sant'Andrea di Conza	1
+Sant'Angelo Le Fratte	0
+Sant'Angelo Limosano	0
+Sant'Angelo Lodigiano	2
+Sant'Angelo Lomellina	0
+Sant'Angelo Muxaro	0
+Sant'Angelo Romano	1
+Sant'Angelo a Cupolo	1
+Sant'Angelo a Fasanella	0
+Sant'Angelo a Scala	0
+Sant'Angelo all'Esca	0
+Sant'Angelo d'Alife	1
+Sant'Angelo dei Lombardi	1
+Sant'Angelo del Pesco	0
+Sant'Angelo di Brolo	1
+Sant'Angelo di Piove di Sacco	2
+Sant'Angelo in Pontano	0
+Sant'Angelo in Vado	1
+Sant'Anna Arresi	1
+Sant'Anna d'Alfaedo	1
+Sant'Antimo	3
+Sant'Antioco	2
+Sant'Antonino di Susa	1
+Sant'Antonio Abate	2
+Sant'Antonio di Gallura	1
+Sant'Apollinare	1
+Sant'Arcangelo	2
+Sant'Arcangelo Trimonte	0
+Sant'Arpino	2
+Sant'Arsenio	1
+Sant'Egidio alla Vibrata	4
+Sant'Egidio del Monte Albino	2
+Sant'Elena	1
+Sant'Elena Sannita	0
+Sant'Elia Fiumerapido	2
+Sant'Elia a Pianisi	1
+Sant'Elpidio a Mare	2
+Sant'Eufemia a Maiella	2
+Sant'Eufemia d'Aspromonte	1
+Sant'Eusanio Forconese	2
+Sant'Eusanio del Sangro	3
+Sant'Ilario d'Enza	2
+Sant'Ilario dello Ionio	0
+Sant'Ippolito	1
+Sant'Olcese	2
+Sant'Omero	4
+Sant'Omobono Terme	1
+Sant'Onofrio	1
+Sant'Oreste	1
+Sant'Orsola Terme	0
+Sant'Urbano	1
+Santa Brigida	0
+Santa Caterina Albanese	0
+Santa Caterina Villarmosa	2
+Santa Caterina dello Ionio	1
+Santa Cesarea Terme	1
+Santa Cristina Gela	0
+Santa Cristina Valgardena	1
+Santa Cristina d'Aspromonte	0
+Santa Cristina e Bissone	1
+Santa Croce Camerina	2
+Santa Croce del Sannio	0
+Santa Croce di Magliano	1
+Santa Croce sull'Arno	2
+Santa Domenica Talao	0
+Santa Domenica Vittoria	0
+Santa Elisabetta	1
+Santa Fiora	1
+Santa Flavia	2
+Santa Giuletta	1
+Santa Giusta	1
+Santa Giustina	2
+Santa Giustina in Colle	2
+Santa Luce	1
+Santa Lucia del Mela	1
+Santa Lucia di Piave	2
+Santa Lucia di Serino	0
+Santa Margherita Ligure	2
+Santa Margherita di Belice	2
+Santa Margherita di Staffora	0
+Santa Maria Capua Vetere	3
+Santa Maria Coghinas	0
+Santa Maria Hoè	1
+Santa Maria Imbaro	3
+Santa Maria Maggiore	0
+Santa Maria Nuova	1
+Santa Maria a Monte	2
+Santa Maria a Vico	2
+Santa Maria del Cedro	1
+Santa Maria del Molise	0
+Santa Maria della Versa	1
+Santa Maria di Licodia	2
+Santa Maria di Sala	2
+Santa Maria la Carità	2
+Santa Maria la Fossa	1
+Santa Maria la Longa	1
+Santa Marina	1
+Santa Marina Salina	0
+Santa Marinella	2
+Santa Ninfa	2
+Santa Paolina	0
+Santa Severina	1
+Santa Sofia	1
+Santa Sofia d'Epiro	1
+Santa Teresa Gallura	2
+Santa Teresa di Riva	2
+Santa Venerina	2
+Santa Vittoria d'Alba	1
+Santa Vittoria in Matenano	0
+Santadi	1
+Santarcangelo di Romagna	3
+Sante Marie	2
+Santena	2
+Santeramo in Colle	3
+Santhià	2
+Santi Cosma e Damiano	2
+Santo Stefano Belbo	1
+Santo Stefano Lodigiano	1
+Santo Stefano Quisquina	1
+Santo Stefano Roero	0
+Santo Stefano Ticino	1
+Santo Stefano al Mare	1
+Santo Stefano d'Aveto	0
+Santo Stefano del Sole	1
+Santo Stefano di Cadore	1
+Santo Stefano di Camastra	1
+Santo Stefano di Magra	2
+Santo Stefano di Rogliano	1
+Santo Stefano di Sessanio	2
+Santo Stefano in Aspromonte	0
+Santomenna	0
+Santopadre	0
+Santorso	2
+Santu Lussurgiu	1
+Sanza	1
+Sanzeno	0
+Saonara	2
+Saponara	1
+Sappada	0
+Sapri	2
+Saracena	1
+Saracinesco	0
+Sarcedo	2
+Sarconi	0
+Sardara	1
+Sardigliano	0
+Sarego	2
+Sarentino	2
+Sarezzano	0
+Sarezzo	2
+Sarmato	1
+Sarmede	1
+Sarnano	1
+Sarnico	2
+Sarno	3
+Sarnonico	0
+Saronno	3
+Sarre	1
+Sarroch	2
+Sarsina	1
+Sarteano	1
+Sartirana Lomellina	1
+Sarule	1
+Sarzana	3
+Sassano	1
+Sassari	4
+Sassello	1
+Sassetta	0
+Sassinoro	0
+Sasso Marconi	2
+Sasso di Castalda	0
+Sassocorvaro Auditore	2
+Sassofeltrio	0
+Sassoferrato	2
+Sassuolo	3
+Satriano	1
+Satriano di Lucania	1
+Sauris	0
+Sauze d'Oulx	0
+Sauze di Cesana	0
+Sava	2
+Savelli	0
+Saviano	2
+Savigliano	3
+Savignano Irpino	0
+Savignano sul Panaro	2
+Savignano sul Rubicone	2
+Savignone	1
+Saviore dell'Adamello	0
+Savoca	1
+Savogna	0
+Savogna d'Isonzo	1
+Savoia di Lucania	0
+Savona	4
+Scafa	3
+Scafati	3
+Scagnello	0
+Scala	1
+Scala Coeli	0
+Scaldasole	0
+Scalea	2
+Scalenghe	1
+Scaletta Zanclea	1
+Scampitella	0
+Scandale	1
+Scandiano	3
+Scandicci	3
+Scandolara Ravara	0
+Scandolara Ripa d'Oglio	0
+Scandriglia	1
+Scanno	3
+Scano di Montiferro	1
+Scansano	1
+Scanzano Jonico	2
+Scanzorosciate	2
+Scapoli	0
+Scarlino	1
+Scarmagno	0
+Scarnafigi	1
+Scarperia e San Piero	2
+Scena	1
+Scerni	3
+Scheggia e Pascelupo	0
+Scheggino	0
+Schiavi di Abruzzo	2
+Schiavon	1
+Schignano	0
+Schilpario	0
+Schio	3
+Schivenoglia	0
+Sciacca	3
+Sciara	1
+Scicli	3
+Scido	0
+Scigliano	0
+Scilla	2
+Scillato	0
+Sciolze	1
+Scisciano	2
+Sclafani Bagni	0
+Scontrone	2
+Scopa	0
+Scopello	0
+Scoppito	3
+Scordia	2
+Scorrano	2
+Scorzè	2
+Scurcola Marsicana	3
+Scurelle	0
+Scurzolengo	0
+Seborga	0
+Secinaro	2
+Seclì	1
+Secugnago	1
+Sedegliano	1
+Sedico	2
+Sedilo	1
+Sedini	0
+Sedriano	2
+Sedrina	1
+Sefro	0
+Segariu	0
+Seggiano	0
+Segni	2
+Segonzano	1
+Segrate	3
+Segusino	1
+Selargius	3
+Selci	0
+Selegas	0
+Sella Giudicarie	1
+Sellano	0
+Sellero	1
+Sellia	0
+Sellia Marina	2
+Selva dei Molini	0
+Selva di Cadore	0
+Selva di Progno	0
+Selva di Val Gardena	1
+Selvazzano Dentro	3
+Selvino	1
+Semestene	0
+Semiana	0
+Seminara	1
+Semproniano	0
+Senago	3
+Senale-San Felice	0
+Senales	0
+Seneghe	1
+Senerchia	0
+Seniga	1
+Senigallia	3
+Senis	0
+Senise	2
+Senna Comasco	1
+Senna Lodigiana	1
+Sennariolo	0
+Sennori	2
+Senorbì	1
+Sepino	1
+Sequals	1
+Seravezza	2
+Serdiana	1
+Seregno	3
+Seren del Grappa	1
+Sergnano	1
+Seriate	3
+Serina	1
+Serino	2
+Serle	1
+Sermide e Felonica	2
+Sermoneta	2
+Sernaglia della Battaglia	2
+Sernio	0
+Serole	0
+Serra Riccò	2
+Serra San Bruno	2
+Serra San Quirico	1
+Serra Sant'Abbondio	0
+Serra d'Aiello	0
+Serra de' Conti	1
+Serracapriola	1
+Serradifalco	2
+Serralunga d'Alba	0
+Serralunga di Crea	0
+Serramanna	2
+Serramazzoni	2
+Serramezzana	0
+Serramonacesca	2
+Serrapetrona	0
+Serrara Fontana	1
+Serrastretta	1
+Serrata	0
+Serravalle Langhe	0
+Serravalle Pistoiese	2
+Serravalle Scrivia	2
+Serravalle Sesia	2
+Serravalle a Po	1
+Serravalle di Chienti	0
+Serre	1
+Serrenti	2
+Serri	0
+Serrone	1
+Sersale	1
+Servigliano	1
+Sessa Aurunca	3
+Sessa Cilento	0
+Sessame	0
+Sessano del Molise	0
+Sesta Godano	0
+Sestino	0
+Sesto	1
+Sesto Calende	2
+Sesto Campano	1
+Sesto Fiorentino	3
+Sesto San Giovanni	4
+Sesto al Reghena	2
+Sesto ed Uniti	1
+Sestola	1
+Sestri Levante	2
+Sestriere	0
+Sestu	2
+Settala	2
+Settefrati	0
+Settime	0
+Settimo Milanese	2
+Settimo Rottaro	0
+Settimo San Pietro	2
+Settimo Torinese	3
+Settimo Vittone	1
+Settingiano	1
+Setzu	0
+Seui	0
+Seulo	0
+Seveso	3
+Sezzadio	0
+Sezze	3
+Sfruz	0
+Sgonico	1
+Sgurgola	1
+Siamaggiore	0
+Siamanna	0
+Siano	2
+Siapiccia	0
+Sicignano degli Alburni	1
+Siculiana	1
+Siddi	0
+Siderno	2
+Siena	4
+Sigillo	1
+Signa	2
+Silandro	2
+Silanus	1
+Silea	2
+Siligo	0
+Siliqua	1
+Silius	0
+Sillano Giuncugnano	0
+Sillavengo	0
+Silvano Pietra	0
+Silvano d'Orba	1
+Silvi	4
+Simala	0
+Simaxis	1
+Simbario	0
+Simeri Crichi	1
+Sinagra	1
+Sinalunga	2
+Sindia	1
+Sini	0
+Sinio	0
+Siniscola	2
+Sinnai	2
+Sinopoli	1
+Siracusa	4
+Sirignano	1
+Siris	0
+Sirmione	2
+Sirolo	1
+Sirone	1
+Sirtori	1
+Sissa Trecasali	2
+Siurgus Donigala	1
+Siziano	2
+Sizzano	0
+Sluderno	1
+Smerillo	0
+Soave	2
+Socchieve	0
+Soddì	0
+Sogliano Cavour	1
+Sogliano al Rubicone	1
+Soglio	0
+Soiano del Lago	1
+Solagna	1
+Solarino	2
+Solaro	2
+Solarolo	1
+Solarolo Rainerio	0
+Solarussa	1
+Solbiate Arno	1
+Solbiate Olona	2
+Solbiate con Cagno	1
+Soldano	0
+Soleminis	1
+Solero	1
+Solesino	2
+Soleto	2
+Solferino	1
+Soliera	2
+Solignano	1
+Solofra	2
+Solonghello	0
+Solopaca	1
+Solto Collina	1
+Solza	1
+Somaglia	1
+Somano	0
+Somma Lombardo	2
+Somma Vesuviana	3
+Sommacampagna	2
+Sommariva Perno	1
+Sommariva del Bosco	2
+Sommatino	2
+Sommo	0
+Sona	2
+Soncino	2
+Sondalo	1
+Sondrio	4
+Songavazzo	0
+Sonico	0
+Sonnino	2
+Sora	3
+Soraga di Fassa	0
+Soragna	1
+Sorano	1
+Sorbo San Basile	0
+Sorbo Serpico	0
+Sorbolo Mezzani	2
+Sordevolo	0
+Sordio	1
+Soresina	2
+Sorgono	1
+Sorgà	1
+Sori	1
+Sorianello	0
+Soriano Calabro	1
+Soriano nel Cimino	2
+Sorico	0
+Soriso	0
+Sorisole	2
+Sormano	0
+Sorradile	0
+Sorrento	2
+Sorso	2
+Sortino	2
+Sospiro	1
+Sospirolo	1
+Sossano	1
+Sostegno	0
+Sotto il Monte Giovanni XXIII	1
+Sover	0
+Soverato	2
+Sovere	2
+Soveria Mannelli	1
+Soveria Simeri	1
+Soverzene	0
+Sovicille	2
+Sovico	2
+Sovizzo	2
+Sovramonte	1
+Sozzago	0
+Spadafora	2
+Spadola	0
+Sparanise	2
+Sparone	0
+Specchia	1
+Spello	2
+Sperlinga	0
+Sperlonga	1
+Sperone	1
+Spessa	0
+Spezzano Albanese	2
+Spezzano della Sila	1
+Spiazzo	0
+Spigno Monferrato	0
+Spigno Saturnia	1
+Spilamberto	2
+Spilimbergo	2
+Spilinga	0
+Spinadesco	1
+Spinazzola	2
+Spinea	3
+Spineda	0
+Spinete	0
+Spineto Scrivia	0
+Spinetoli	2
+Spino d'Adda	2
+Spinone al Lago	0
+Spinoso	1
+Spirano	2
+Spoleto	3
+Spoltore	4
+Spongano	1
+Spormaggiore	0
+Sporminore	0
+Spotorno	1
+Spresiano	2
+Spriana	0
+Squillace	1
+Squinzano	2
+Staffolo	1
+Stagno Lombardo	1
+Staiti	0
+Stalettì	1
+Stanghella	1
+Staranzano	2
+Statte	2
+Stazzano	1
+Stazzema	1
+Stazzona	0
+Stefanaconi	1
+Stella	1
+Stella Cilento	0
+Stellanello	0
+Stelvio	0
+Stenico	0
+Sternatia	1
+Stezzano	2
+Stienta	1
+Stigliano	1
+Stignano	0
+Stilo	1
+Stimigliano	1
+Stintino	1
+Stio	0
+Stornara	2
+Stornarella	2
+Storo	1
+Stra	2
+Stradella	2
+Strambinello	0
+Strambino	2
+Strangolagalli	1
+Stregna	0
+Strembo	0
+Stresa	1
+Strevi	1
+Striano	2
+Strona	0
+Stroncone	1
+Strongoli	2
+Stroppiana	0
+Stroppo	0
+Strozza	0
+Sturno	1
+Suardi	0
+Subbiano	2
+Subiaco	2
+Succivo	2
+Sueglio	0
+Suelli	0
+Suello	1
+Suisio	1
+Sulbiate	1
+Sulmona	5
+Sulzano	1
+Sumirago	2
+Summonte	1
+Suni	0
+Suno	1
+Supersano	1
+Supino	1
+Surano	1
+Surbo	2
+Susa	2
+Susegana	2
+Sustinente	1
+Sutera	0
+Sutri	2
+Sutrio	0
+Suvereto	1
+Suzzara	3
+Taceno	0
+Tadasuni	0
+Taggia	2
+Tagliacozzo	4
+Taglio di Po	2
+Tagliolo Monferrato	1
+Taibon Agordino	1
+Taino	1
+Taipana	0
+Talamello	0
+Talamona	1
+Talana	0
+Taleggio	0
+Talla	0
+Talmassons	1
+Tambre	0
+Taormina	2
+Tarano	0
+Taranta Peligna	2
+Tarantasca	1
+Taranto	5
+Tarcento	2
+Tarquinia	2
+Tarsia	1
+Tartano	0
+Tarvisio	1
+Tarzo	1
+Tassarolo	0
+Taurano	1
+Taurasi	1
+Taurianova	2
+Taurisano	2
+Tavagnacco	2
+Tavagnasco	0
+Tavazzano con Villavesco	2
+Tavenna	0
+Taverna	1
+Tavernerio	2
+Tavernola Bergamasca	1
+Tavernole sul Mella	0
+Taviano	2
+Tavigliano	0
+Tavoleto	0
+Tavullia	2
+Teana	0
+Teano	2
+Teggiano	2
+Teglio	1
+Teglio Veneto	1
+Telese Terme	2
+Telgate	1
+Telti	1
+Telve	1
+Telve di Sopra	0
+Tempio Pausania	2
+Temù	0
+Tenna	0
+Tenno	1
+Teolo	2
+Teora	1
+Teramo	5
+Terdobbiate	0
+Terelle	0
+Terento	1
+Terenzo	0
+Tergu	0
+Terlano	1
+Terlizzi	3
+Terme Vigliatore	2
+Termeno sulla strada del vino	1
+Termini Imerese	3
+Termoli	3
+Ternate	1
+Ternengo	0
+Terni	4
+Terno d'Isola	2
+Terracina	3
+Terragnolo	0
+Terralba	2
+Terranova Sappo Minulio	0
+Terranova da Sibari	1
+Terranova dei Passerini	0
+Terranova di Pollino	0
+Terranuova Bracciolini	2
+Terrasini	2
+Terrassa Padovana	1
+Terravecchia	0
+Terrazzo	1
+Terre Roveresche	2
+Terre d'Adige	1
+Terre del Reno	2
+Terricciola	1
+Terruggia	0
+Tertenia	1
+Terzigno	2
+Terzo	0
+Terzo d'Aquileia	1
+Terzolas	0
+Terzorio	0
+Tesero	1
+Tesimo	1
+Tessennano	0
+Testico	0
+Teti	0
+Teulada	1
+Teverola	2
+Tezze sul Brenta	2
+Thiene	3
+Thiesi	1
+Tiana	0
+Ticengo	0
+Ticineto	0
+Tiggiano	1
+Tiglieto	0
+Tigliole	1
+Tignale	0
+Tinnura	0
+Tione degli Abruzzi	2
+Tione di Trento	1
+Tirano	2
+Tires	0
+Tiriolo	1
+Tirolo	1
+Tissi	1
+Tito	2
+Tivoli	3
+Tizzano Val Parma	1
+Toano	1
+Tocco Caudio	1
+Tocco da Casauria	3
+Toceno	0
+Todi	2
+Toffia	0
+Toirano	1
+Tolentino	3
+Tolfa	2
+Tollegno	1
+Tollo	3
+Tolmezzo	2
+Tolve	1
+Tombolo	2
+Ton	0
+Tonara	1
+Tonco	0
+Tonengo	0
+Tonezza del Cimone	0
+Tora e Piccilli	0
+Torano Castello	1
+Torano Nuovo	3
+Torbole Casaglia	2
+Torcegno	0
+Torchiara	1
+Torchiarolo	2
+Torella dei Lombardi	1
+Torella del Sannio	0
+Torgiano	2
+Torgnon	0
+Torino	5
+Torino di Sangro	3
+Toritto	2
+Torlino Vimercati	0
+Tornaco	0
+Tornareccio	3
+Tornata	0
+Tornimparte	3
+Torno	0
+Tornolo	0
+Toro	0
+Torpè	1
+Torraca	0
+Torralba	0
+Torrazza Coste	1
+Torrazza Piemonte	1
+Torrazzo	0
+Torre Annunziata	3
+Torre Beretti e Castellaro	0
+Torre Boldone	2
+Torre Bormida	0
+Torre Cajetani	0
+Torre Canavese	0
+Torre Le Nocelle	0
+Torre Mondovì	0
+Torre Orsaia	1
+Torre Pallavicina	0
+Torre Pellice	1
+Torre San Giorgio	0
+Torre San Patrizio	1
+Torre Santa Susanna	2
+Torre d'Arese	0
+Torre d'Isola	1
+Torre de' Busi	1
+Torre de' Negri	0
+Torre de' Passeri	3
+Torre de' Picenardi	1
+Torre de' Roveri	1
+Torre del Greco	4
+Torre di Mosto	1
+Torre di Ruggiero	0
+Torre di Santa Maria	0
+Torreano	1
+Torrebelvicino	2
+Torrebruna	2
+Torrecuso	1
+Torreglia	2
+Torregrotta	2
+Torremaggiore	2
+Torrenova	1
+Torresina	0
+Torretta	1
+Torrevecchia Pia	1
+Torrevecchia Teatina	3
+Torri del Benaco	1
+Torri di Quartesolo	2
+Torri in Sabina	0
+Torrice	1
+Torricella	1
+Torricella Peligna	2
+Torricella Sicura	3
+Torricella Verzate	0
+Torricella del Pizzo	0
+Torricella in Sabina	0
+Torriglia	1
+Torrile	2
+Torrioni	0
+Torrita Tiberina	0
+Torrita di Siena	2
+Tortolì	2
+Tortona	3
+Tortora	2
+Tortorella	0
+Tortoreto	4
+Tortorici	2
+Torviscosa	1
+Toscolano-Maderno	2
+Tossicia	2
+Tovo San Giacomo	1
+Tovo di Sant'Agata	0
+Trabia	2
+Tradate	2
+Tramatza	0
+Trambileno	0
+Tramonti	1
+Tramonti di Sopra	0
+Tramonti di Sotto	0
+Tramutola	1
+Trana	1
+Trani	3
+Traona	1
+Trapani	4
+Trappeto	1
+Trarego Viggiona	0
+Trasacco	4
+Trasaghis	1
+Trasquera	0
+Tratalias	0
+Travacò Siccomario	1
+Travagliato	2
+Travedona-Monate	1
+Traversella	0
+Traversetolo	2
+Traves	0
+Travesio	1
+Travo	1
+Tre Ville	0
+Trebaseleghe	2
+Trebisacce	2
+Trecase	2
+Trecastagni	2
+Trecastelli	2
+Trecate	2
+Trecchina	1
+Trecenta	1
+Tredozio	0
+Treglio	3
+Tregnago	1
+Treia	2
+Treiso	0
+Tremestieri Etneo	3
+Tremezzina	2
+Tremosine sul Garda	1
+Trentinara	1
+Trento	4
+Trentola Ducenta	2
+Trenzano	2
+Treppo Grande	1
+Treppo Ligosullo	0
+Trepuzzi	2
+Trequanda	0
+Tresana	1
+Trescore Balneario	2
+Trescore Cremasco	1
+Tresignana	2
+Tresivio	1
+Tresnuraghes	0
+Trevenzuolo	1
+Trevi	2
+Trevi nel Lazio	1
+Trevico	0
+Treviglio	3
+Trevignano	2
+Trevignano Romano	2
+Treville	0
+Treviolo	2
+Treviso	4
+Treviso Bresciano	0
+Trezzano Rosa	1
+Trezzano sul Naviglio	3
+Trezzo Tinella	0
+Trezzo sull'Adda	2
+Trezzone	0
+Tribano	1
+Tribiano	1
+Tribogna	0
+Tricarico	2
+Tricase	2
+Tricerro	0
+Tricesimo	2
+Triei	0
+Trieste	5
+Triggiano	3
+Trigolo	1
+Trinitapoli	2
+Trinità	1
+Trinità d'Agultu e Vignola	1
+Trino	2
+Triora	0
+Tripi	0
+Trisobbio	0
+Trissino	2
+Triuggio	2
+Trivento	1
+Trivigliano	1
+Trivignano Udinese	1
+Trivigno	0
+Trivolzio	1
+Trodena nel parco naturale	0
+Trofarello	2
+Troia	2
+Troina	2
+Tromello	1
+Trontano	1
+Tronzano Lago Maggiore	0
+Tronzano Vercellese	1
+Tropea	2
+Trovo	0
+Truccazzano	2
+Tubre	0
+Tufara	0
+Tufillo	2
+Tufino	1
+Tufo	0
+Tuglie	2
+Tuili	0
+Tula	1
+Tuoro sul Trasimeno	1
+Turania	0
+Turano Lodigiano	1
+Turate	2
+Turbigo	2
+Turi	2
+Turri	0
+Turriaco	1
+Turrivalignani	2
+Tursi	2
+Tusa	1
+Tuscania	2
+Ubiale Clanezzo	0
+Uboldo	2
+Ucria	0
+Udine	4
+Ugento	2
+Uggiano la Chiesa	1
+Uggiate-Trevano	1
+Ulassai	1
+Ultimo	1
+Ulà Tirso	0
+Umbertide	2
+Umbriatico	0
+Urago d'Oglio	1
+Uras	1
+Urbana	1
+Urbania	2
+Urbe	0
+Urbino	2
+Urbisaglia	1
+Urgnano	2
+Uri	1
+Ururi	1
+Urzulei	0
+Uscio	1
+Usellus	0
+Usini	1
+Usmate Velate	2
+Ussana	1
+Ussaramanna	0
+Ussassai	0
+Usseaux	0
+Usseglio	0
+Ussita	0
+Ustica	0
+Uta	2
+Uzzano	2
+Vaccarizzo Albanese	0
+Vacone	0
+Vacri	3
+Vadena	0
+Vado Ligure	2
+Vagli Sotto	0
+Vaglia	2
+Vaglio Basilicata	1
+Vaglio Serra	0
+Vaiano	2
+Vaiano Cremasco	1
+Vaie	0
+Vailate	1
+Vairano Patenora	2
+Vajont	1
+Val Brembilla	1
+Val Liona	1
+Val Masino	0
+Val Rezzo	0
+Val della Torre	1
+Val di Chy	0
+Val di Nizza	0
+Val di Vizze	1
+Val di Zoldo	1
+Valbondione	0
+Valbrembo	1
+Valbrenta	2
+Valbrevenna	0
+Valbrona	1
+Valchiusa	0
+Valdagno	3
+Valdaone	0
+Valdaora	1
+Valdastico	0
+Valdengo	1
+Valderice	2
+Valdidentro	1
+Valdieri	0
+Valdilana	2
+Valdina	0
+Valdisotto	1
+Valdobbiadene	2
+Valduggia	1
+Valeggio	0
+Valeggio sul Mincio	2
+Valentano	1
+Valenza	2
+Valenzano	2
+Valera Fratta	1
+Valfabbrica	1
+Valfenera	1
+Valfloriana	0
+Valfornace	0
+Valfurva	1
+Valganna	1
+Valgioie	0
+Valgoglio	0
+Valgrana	0
+Valgreghentino	1
+Valgrisenche	0
+Valguarnera Caropepe	2
+Vallada Agordina	0
+Vallanzengo	0
+Vallarsa	0
+Vallata	1
+Valle Agricola	0
+Valle Aurina	2
+Valle Cannobina	0
+Valle Castellana	2
+Valle Lomellina	1
+Valle Salimbene	1
+Valle San Nicolao	0
+Valle dell'Angelo	0
+Valle di Cadore	1
+Valle di Casies	1
+Valle di Maddaloni	1
+Vallebona	0
+Vallecorsa	1
+Vallecrosia	2
+Valledolmo	1
+Valledoria	1
+Vallefiorita	1
+Vallefoglia	2
+Vallelaghi	1
+Vallelonga	0
+Vallelunga Pratameno	1
+Vallemaio	0
+Vallepietra	0
+Vallerano	1
+Vallermosa	1
+Vallerotonda	1
+Vallesaccarda	0
+Valleve	0
+Valli del Pasubio	1
+Vallinfreda	0
+Vallio Terme	0
+Vallo Torinese	0
+Vallo della Lucania	2
+Vallo di Nera	0
+Valloriate	0
+Valmacca	0
+Valmadrera	2
+Valmontone	2
+Valmorea	1
+Valmozzola	0
+Valnegra	0
+Valpelline	0
+Valperga	1
+Valprato Soana	0
+Valsamoggia	3
+Valsavarenche	0
+Valsinni	1
+Valsolda	1
+Valstrona	0
+Valtopina	0
+Valtorta	0
+Valtournenche	1
+Valva	1
+Valvarrone	0
+Valvasone Arzene	1
+Valverde	2
+Valvestino	0
+Vandoies	1
+Vanzaghello	2
+Vanzago	2
+Vanzone con San Carlo	0
+Vaprio d'Adda	2
+Vaprio d'Agogna	0
+Varallo	2
+Varallo Pombia	2
+Varano Borghi	1
+Varano de' Melegari	1
+Varapodio	1
+Varazze	2
+Varco Sabino	0
+Varedo	2
+Varenna	0
+Varese	4
+Varese Ligure	1
+Varisella	0
+Varmo	1
+Varna	1
+Varsi	0
+Varzi	1
+Varzo	1
+Vasanello	1
+Vasia	0
+Vasto	5
+Vastogirardi	0
+Vauda Canavese	0
+Vazzano	0
+Vazzola	2
+Vecchiano	2
+Vedano Olona	2
+Vedano al Lambro	2
+Vedelago	2
+Vedeseta	0
+Veduggio con Colzano	1
+Veggiano	1
+Veglie	2
+Veglio	0
+Vejano	1
+Veleso	0
+Velezzo Lomellina	0
+Velletri	3
+Vellezzo Bellini	1
+Velo Veronese	0
+Velo d'Astico	1
+Velturno	1
+Venafro	2
+Venaria Reale	3
+Venarotta	1
+Venasca	0
+Venaus	0
+Vendone	0
+Venegono Inferiore	2
+Venegono Superiore	2
+Venetico	1
+Venezia	5
+Veniano	1
+Venosa	2
+Ventasso	1
+Venticano	1
+Ventimiglia	3
+Ventimiglia di Sicilia	1
+Ventotene	0
+Venzone	1
+Verano	0
+Verano Brianza	2
+Verbania	3
+Verbicaro	1
+Vercana	0
+Verceia	0
+Vercelli	4
+Vercurago	1
+Verdellino	2
+Verdello	2
+Verderio	2
+Verduno	0
+Vergato	2
+Verghereto	1
+Vergiate	2
+Vermezzo con Zelo	2
+Vermiglio	1
+Vernante	0
+Vernasca	1
+Vernate	1
+Vernazza	0
+Vernio	2
+Vernole	2
+Verolanuova	2
+Verolavecchia	1
+Verolengo	1
+Veroli	3
+Verona	5
+Veronella	1
+Verrayes	0
+Verretto	0
+Verrone	0
+Verrua Po	0
+Verrua Savoia	0
+Verrès	1
+Vertemate con Minoprio	1
+Vertova	1
+Verucchio	2
+Vervio	0
+Verzegnis	0
+Verzino	1
+Verzuolo	2
+Vescovana	1
+Vescovato	1
+Vesime	0
+Vespolate	1
+Vessalico	0
+Vestenanova	1
+Vestignè	0
+Vestone	1
+Vetralla	2
+Vetto	1
+Vezza d'Alba	1
+Vezza d'Oglio	0
+Vezzano Ligure	2
+Vezzano sul Crostolo	1
+Vezzi Portio	0
+Viadana	2
+Viadanica	0
+Viagrande	2
+Viale	0
+Vialfrè	0
+Viano	1
+Viareggio	4
+Viarigi	0
+Vibo Valentia	4
+Vibonati	1
+Vicalvi	0
+Vicari	1
+Vicchio	2
+Vicenza	4
+Vico Equense	3
+Vico del Gargano	2
+Vico nel Lazio	1
+Vicoforte	1
+Vicoli	2
+Vicolungo	0
+Vicopisano	2
+Vicovaro	1
+Viddalba	1
+Vidigulfo	2
+Vidor	1
+Vidracco	0
+Vieste	2
+Vietri di Potenza	1
+Vietri sul Mare	2
+Vigano San Martino	0
+Viganò	1
+Vigarano Mainarda	2
+Vigasio	2
+Vigevano	4
+Viggianello	1
+Viggiano	1
+Viggiù	2
+Vighizzolo d'Este	0
+Vigliano Biellese	2
+Vigliano d'Asti	0
+Vignale Monferrato	0
+Vignanello	1
+Vignate	2
+Vignola	3
+Vignola-Falesina	0
+Vignole Borbera	1
+Vignolo	1
+Vignone	0
+Vigo di Cadore	0
+Vigodarzere	2
+Vigolo	0
+Vigolzone	1
+Vigone	2
+Vigonovo	2
+Vigonza	3
+Viguzzolo	1
+Villa Bartolomea	2
+Villa Basilica	1
+Villa Biscossi	0
+Villa Carcina	2
+Villa Castelli	2
+Villa Celiera	2
+Villa Collemandina	0
+Villa Cortese	2
+Villa Estense	1
+Villa Faraldi	0
+Villa Guardia	2
+Villa Lagarina	1
+Villa Latina	0
+Villa Literno	2
+Villa Minozzo	1
+Villa San Giovanni	2
+Villa San Giovanni in Tuscia	0
+Villa San Pietro	1
+Villa San Secondo	0
+Villa Sant'Angelo	2
+Villa Sant'Antonio	0
+Villa Santa Lucia	1
+Villa Santa Lucia degli Abruzzi	2
+Villa Santa Maria	2
+Villa Santina	1
+Villa Santo Stefano	1
+Villa Verde	0
+Villa d'Adda	1
+Villa d'Almè	2
+Villa d'Ogna	1
+Villa del Bosco	0
+Villa del Conte	2
+Villa di Briano	2
+Villa di Chiavenna	0
+Villa di Serio	2
+Villa di Tirano	1
+Villabassa	0
+Villabate	2
+Villachiara	0
+Villacidro	2
+Villadeati	0
+Villadose	2
+Villadossola	2
+Villafalletto	1
+Villafranca Padovana	2
+Villafranca Piemonte	1
+Villafranca Sicula	0
+Villafranca Tirrena	2
+Villafranca d'Asti	1
+Villafranca di Verona	3
+Villafranca in Lunigiana	1
+Villafrati	1
+Villaga	1
+Villagrande Strisaili	1
+Villalago	2
+Villalba	1
+Villalfonsina	2
+Villalvernia	0
+Villamagna	3
+Villamaina	0
+Villamar	1
+Villamarzana	0
+Villamassargia	1
+Villamiroglio	0
+Villandro	1
+Villanova Biellese	0
+Villanova Canavese	0
+Villanova Marchesana	0
+Villanova Mondovì	2
+Villanova Monferrato	1
+Villanova Monteleone	1
+Villanova Solaro	0
+Villanova Truschedu	0
+Villanova Tulo	0
+Villanova d'Albenga	1
+Villanova d'Ardenghi	0
+Villanova d'Asti	2
+Villanova del Battista	1
+Villanova del Ghebbo	1
+Villanova del Sillaro	1
+Villanova di Camposampiero	2
+Villanova sull'Arda	1
+Villanovaforru	0
+Villanovafranca	0
+Villanterio	1
+Villanuova sul Clisi	2
+Villaperuccio	0
+Villapiana	2
+Villaputzu	1
+Villar Dora	1
+Villar Focchiardo	1
+Villar Pellice	0
+Villar Perosa	1
+Villar San Costanzo	1
+Villarbasse	1
+Villarboit	0
+Villareggia	0
+Villaricca	3
+Villaromagnano	0
+Villarosa	2
+Villasalto	0
+Villasanta	2
+Villasimius	1
+Villasor	2
+Villaspeciosa	1
+Villastellone	1
+Villata	1
+Villaurbana	1
+Villavallelonga	2
+Villaverla	2
+Ville d'Anaunia	1
+Ville di Fiemme	1
+Villeneuve	0
+Villesse	1
+Villetta Barrea	2
+Villette	0
+Villimpenta	1
+Villongo	2
+Villorba	2
+Vilminore di Scalve	0
+Vimercate	3
+Vimodrone	2
+Vinadio	0
+Vinchiaturo	1
+Vinchio	0
+Vinci	2
+Vinovo	2
+Vinzaglio	0
+Viola	0
+Vione	0
+Vipiteno	2
+Virle Piemonte	0
+Visano	1
+Vische	0
+Visciano	1
+Visco	0
+Visone	0
+Visso	0
+Vistarino	1
+Vistrorio	0
+Vita	1
+Viterbo	4
+Viticuso	0
+Vito d'Asio	0
+Vitorchiano	1
+Vittoria	4
+Vittorio Veneto	3
+Vittorito	2
+Vittuone	2
+Vitulano	1
+Vitulazio	2
+Vivaro	0
+Vivaro Romano	0
+Viverone	0
+Vizzini	2
+Vizzola Ticino	0
+Vizzolo Predabissi	1
+Viù	0
+Vo'	1
+Vobarno	2
+Vobbia	0
+Vocca	0
+Vodo Cadore	0
+Voghera	3
+Voghiera	1
+Vogogna	1
+Volano	1
+Volla	3
+Volongo	0
+Volpago del Montello	2
+Volpara	0
+Volpedo	0
+Volpeglino	0
+Volpiano	2
+Volta Mantovana	2
+Voltaggio	0
+Voltago Agordino	0
+Volterra	2
+Voltido	0
+Volturara Appula	0
+Volturara Irpina	1
+Volturino	1
+Volvera	2
+Vottignasco	0
+Zaccanopoli	0
+Zafferana Etnea	2
+Zagarise	1
+Zagarolo	2
+Zambrone	1
+Zandobbio	1
+Zanica	2
+Zanè	2
+Zapponeta	1
+Zavattarello	0
+Zeccone	1
+Zeddiani	0
+Zelbio	0
+Zelo Buon Persico	2
+Zeme	0
+Zenevredo	0
+Zenson di Piave	1
+Zerba	0
+Zerbo	0
+Zerbolò	1
+Zerfaliu	0
+Zeri	0
+Zermeghedo	0
+Zero Branco	2
+Zevio	2
+Ziano Piacentino	1
+Ziano di Fiemme	1
+Zibido San Giacomo	2
+Zignago	0
+Zimella	1
+Zimone	0
+Zinasco	1
+Zoagli	1
+Zocca	1
+Zogno	2
+Zola Predosa	2
+Zollino	1
+Zone	0
+Zoppola	2
+Zoppè di Cadore	0
+Zovencedo	0
+Zubiena	0
+Zuccarello	0
+Zugliano	2
+Zuglio	0
+Zumaglia	0
+Zumpano	1
+Zungoli	0
+Zungri	1

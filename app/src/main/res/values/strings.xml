@@ -113,6 +113,8 @@
     <!-- Option to enable auto capitalization of sentences -->
     <string name="word_processor_correction">Word processor correction</string>
     <string name="word_processor_correction_summary">Fix missing accents, TWo INitial capitals and accidental cAPS LOCK when you type a space</string>
+    <string name="smart_spacing">"Smart spacing (Italian)"</string>
+    <string name="smart_spacing_summary">"Separates words typed together or with a letter instead of the space (cianocpiazza → ciano piazza), recognizes Italian towns and adds a space after , ! ?"</string>
     <string name="auto_cap">Auto-capitalization</string>
     <!-- Description for option to enable auto capitalization of sentences -->
     <string name="auto_cap_summary">Capitalize the first word of each sentence</string>

@@ -526,6 +526,8 @@ public class LatinIME extends InputMethodService implements
         mInputLogic.updateEmojiDictionary(locale);
         if (currentSettingsValues.mWordProcessorCorrection)
             helium314.keyboard.latin.inputlogic.WordProcessorCorrection.INSTANCE.preload(this, locale);
+        if (currentSettingsValues.mSmartSpacing && !helium314.keyboard.latin.suggestions.SmartTyping.hasPlaces())
+            new Thread(() -> helium314.keyboard.latin.utils.PlacesLoader.load(getApplicationContext())).start();
         // LanguageTool needs a few seconds and ~30 MB: preload it only for people who actually use the check
         if (KtxKt.prefs(this).getBoolean(PREF_GRAMMAR_CHECK_USED, false))
             GrammarChecker.INSTANCE.preload(this, locale);

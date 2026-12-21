@@ -71,6 +71,7 @@ fun TextCorrectionScreen(
         Settings.PREF_WORD_PROCESSOR_CORRECTION,
         Settings.PREF_AUTO_CAP,
         R.string.settings_category_space,
+        Settings.PREF_SMART_SPACING,
         Settings.PREF_KEY_USE_DOUBLE_SPACE_PERIOD,
         Settings.PREF_AUTOSPACE_AFTER_PUNCTUATION,
         Settings.PREF_AUTOSPACE_AFTER_SUGGESTION,
@@ -160,6 +161,9 @@ fun createCorrectionSettings(context: Context) = listOf(
         R.string.word_processor_correction, R.string.word_processor_correction_summary
     ) {
         SwitchPreference(it, Defaults.PREF_WORD_PROCESSOR_CORRECTION)
+    },
+    Setting(context, Settings.PREF_SMART_SPACING, R.string.smart_spacing, R.string.smart_spacing_summary) {
+        SwitchPreference(it, Defaults.PREF_SMART_SPACING)
     },
     Setting(context, Settings.PREF_AUTO_CAP,
         R.string.auto_cap, R.string.auto_cap_summary

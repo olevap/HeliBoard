@@ -53,3 +53,15 @@ I parametri (soglie di frequenza, tetti) sono in cima allo script: alzare le sog
 - `dictdump.py` — legge un .dict v202 e lo riscrive in TSV (la ricompilazione dà un file identico).
 - `build_dict.sh` + `BuildDict.java` + `stubs/` — compila l'encoder di HeliBoard (`latin/makedict`) per il PC.
 - `check_dict.py` — controlli di qualità: peso, parole indispensabili, errori assenti, tabella coerente.
+
+## Terzo passaggio: `refine_it.py` (4.3-bb8)
+
+Parte dal dizionario 4.3-bb7 (commit 76e46da) e cambia soprattutto i suggerimenti: le coppie di parole ora vengono
+da circa 110.000 frasi colloquiali, Tatoeba (file di test di Tatoeba-Challenge, CC BY 2.0 FR) e sottotitoli XED
+(Helsinki-NLP), invece che quasi solo dal Parlamento europeo. Alza anche la frequenza dei comuni più grandi e di
+quelli abruzzesi e aggiunge 226 parole che esistevano solo con la maiuscola ("Aspettami").
+Parola giusta tra le 3 proposte sopra i tasti, su frasi tenute da parte: 10,6% -> 20,1% prima di scrivere,
+28,7% -> 45,2% dopo una lettera (qui conta anche `SmartTyping.orderCompletions`).
+
+`assets/places/it.txt` contiene i comuni italiani (comuni-json, dati ISTAT) con un'importanza da 0 a 5 in base agli
+abitanti; quelli delle province di L'Aquila, Pescara, Teramo e Chieti sono alzati di 2.

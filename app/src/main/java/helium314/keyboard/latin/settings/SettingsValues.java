@@ -154,6 +154,7 @@ public class SettingsValues {
     public final boolean mBackspaceRevertsAutocorrect;
     public final boolean mAutoCorrectShortcuts;
     public final boolean mWordProcessorCorrection;
+    public final boolean mSmartSpacing;
     public final boolean mSuggestionsEnabled;
     private final boolean mOverrideShowingSuggestions;
     public final boolean mSuggestClipboardContent;
@@ -237,6 +238,10 @@ public class SettingsValues {
         mAutoCorrectShortcuts = prefs.getBoolean(Settings.PREF_AUTOCORRECT_SHORTCUTS, Defaults.PREF_AUTOCORRECT_SHORTCUTS);
         mWordProcessorCorrection = prefs.getBoolean(Settings.PREF_WORD_PROCESSOR_CORRECTION, Defaults.PREF_WORD_PROCESSOR_CORRECTION)
                 && mInputAttributes.mShouldShowSuggestions // not in password fields or fields that ask for no suggestions
+                && !InputTypeUtils.isUriOrEmailType(mInputAttributes.mInputType);
+        mSmartSpacing = prefs.getBoolean(Settings.PREF_SMART_SPACING, Defaults.PREF_SMART_SPACING)
+                && "it".equals(mLocale.getLanguage()) // weights and place names are for Italian only
+                && mInputAttributes.mShouldShowSuggestions
                 && !InputTypeUtils.isUriOrEmailType(mInputAttributes.mInputType);
         mBackspaceRevertsAutocorrect = prefs.getBoolean(Settings.PREF_BACKSPACE_REVERTS_AUTOCORRECT, Defaults.PREF_BACKSPACE_REVERTS_AUTOCORRECT);
         mBigramPredictionEnabled = prefs.getBoolean(Settings.PREF_BIGRAM_PREDICTIONS, Defaults.PREF_BIGRAM_PREDICTIONS);

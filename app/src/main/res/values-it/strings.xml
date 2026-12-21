@@ -24,6 +24,8 @@
     <string name="use_double_space_period_summary">Doppio tocco sulla barra spaziatrice per inserire un punto seguito da uno spazio</string>
     <string name="word_processor_correction">"Correzione stile word processor"</string>
     <string name="word_processor_correction_summary">"Corregge accenti mancanti (piu → più, perchè → perché), DUe MAiuscole iniziali e bLOC MAIUSC premuto per errore"</string>
+    <string name="smart_spacing">"Spazi intelligenti"</string>
+    <string name="smart_spacing_summary">"Separa le parole attaccate o con una lettera al posto dello spazio (cianocpiazza → ciano piazza), riconosce i comuni italiani e aggiunge lo spazio dopo , ! ?"</string>
     <string name="auto_cap">"Maiuscole automatiche"</string>
     <string name="auto_cap_summary">"Iniziale maiuscola per la prima parola di ogni frase"</string>
     <string name="edit_personal_dictionary">"Dizionario personale"</string>

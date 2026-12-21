@@ -97,6 +97,24 @@ public interface DictionaryFacilitator {
             final String dictNamePrefix,
             @Nullable final DictionaryInitializationListener listener);
 
+    /**
+     * Tastiera BB: frequency (0-255) of the word in the main dictionaries, -1 if unknown.
+     * Words the user added or taught, and contacts, count as fairly common words.
+     */
+    default int getWordFrequency(String word) {
+        return Dictionary.NOT_A_PROBABILITY;
+    }
+
+    /** Tastiera BB: like getWordFrequency, only main dictionaries, ignoring case and accents */
+    default int getWordFrequencyIgnoringCaseAndAccents(String word) {
+        return Dictionary.NOT_A_PROBABILITY;
+    }
+
+    /** Tastiera BB: frequency of the word when it follows previousWord, in the main dictionaries */
+    default int getWordFrequencyAfter(String previousWord, String word) {
+        return Dictionary.NOT_A_PROBABILITY;
+    }
+
     /** removes the word from all editable dictionaries, and adds it to a blacklist in case it's in a read-only dictionary */
     void removeWord(String word);
 

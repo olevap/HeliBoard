@@ -115,7 +115,13 @@ class Suggest(private val mDictionaryFacilitator: DictionaryFacilitator) {
         val firstOccurrenceOfTypedWordInSuggestions = SuggestedWordInfo.removeDupsAndTypedWord(capitalizedTypedWord, suggestionsContainer)
         makeFirstTwoSuggestionsNonEmoji(suggestionsContainer)
 
-        val (allowsToBeAutoCorrected, hasAutoCorrection) = shouldBeAutoCorrected(
+        val smartTyping = if (resultsArePredictions || textAtCursor != null) null
+            else applySmartTyping(wordComposer, capitalizedTypedWord, typedWordFirstOccurrenceWordInfo != null, capsMode,
+                suggestionsContainer, suggestionResults, ngramContext, keyboard, isCorrectionEnabled) {
+                getNextWordSuggestions(ngramContext, keyboard, inputStyleIfNotPrediction, settingsValuesForSuggestion)
+            }
+
+        val (allowsToBeAutoCorrected, hasAutoCorrection) = smartTyping ?: shouldBeAutoCorrected(
             trailingSingleQuotesCount,
             capitalizedTypedWord,
             suggestionsContainer.firstOrNull(),
@@ -175,6 +181,77 @@ class Suggest(private val mDictionaryFacilitator: DictionaryFacilitator) {
         val isTypedWordValid = firstOccurrenceOfTypedWordInSuggestions > -1 || (!resultsArePredictions && !allowsToBeAutoCorrected)
         return SuggestedWords(suggestionsList, suggestionResults.rawSuggestions, typedWordInfo,
             isTypedWordValid, hasAutoCorrection || correctToCapitalizedWord, false, inputStyle, sequenceNumber)
+    }
+
+    /**
+     * Tastiera BB: lets [SmartTyping] choose the correction (missing spaces, towns, typos) and reorders [container].
+     * Returns the same pair as [shouldBeAutoCorrected], or null if the normal logic should be used.
+     */
+    private fun applySmartTyping(
+        wordComposer: WordComposer, typedWord: String, isKnown: Boolean, capsMode: CapsMode,
+        container: ArrayList<SuggestedWordInfo>, suggestionResults: SuggestionResults, ngramContext: NgramContext,
+        keyboard: Keyboard, isCorrectionEnabled: Boolean, nextWordSuggestions: () -> SuggestionResults
+    ): Pair<Boolean, Boolean>? {
+        if (!Settings.getValues().mSmartSpacing || wordComposer.isResumed || wordComposer.isCursorFrontOrMiddleOfComposingWord
+            || !mDictionaryFacilitator.hasAtLeastOneInitializedMainDictionary()) return null
+        // shortcuts and whitelisted words are decided by the user or by the dictionary
+        val first = container.firstOrNull()
+        if (first != null && (first.isKindOf(SuggestedWordInfo.KIND_WHITELIST) || first.isKindOf(SuggestedWordInfo.KIND_SHORTCUT))) return null
+
+        val previousWord = ngramContext.getNthPrevWord(1)?.toString()?.takeIf { it.isNotEmpty() }
+        val words = container.filter { !it.isEmoji && it.wordToReplace == null }
+        val pointers = wordComposer.composedDataSnapshot.mInputPointers
+        // 1 with the default auto-correction confidence, lower with a more aggressive one
+        val caution = (mAutoCorrectionThreshold / DEFAULT_THRESHOLD).coerceIn(0.3f, 2.5f).toDouble()
+        val result = SmartTyping.rank(typedWord, pointers.xCoordinates, pointers.yCoordinates, previousWord,
+            words.map { it.word }, isKnown, geometryOf(keyboard), smartTypingLexicon, caution) ?: return null
+
+        val infos = LinkedHashMap<String, SuggestedWordInfo>()
+        words.forEach { infos.putIfAbsent(it.word, it) }
+        fun infoFor(word: String) = infos.getOrPut(word) {
+            SuggestedWordInfo(word, "", first?.score ?: 0,
+                SuggestedWordInfo.KIND_CORRECTION or SuggestedWordInfo.KIND_FLAG_APPROPRIATE_FOR_AUTO_CORRECTION,
+                suggestionResults.firstOrNull()?.sourceDict ?: Dictionary.DICTIONARY_HARDCODED,
+                SuggestedWordInfo.NOT_AN_INDEX, SuggestedWordInfo.NOT_A_CONFIDENCE)
+        }
+
+        // completions: words that usually follow the previous one come first
+        val afterPrevious = if (typedWord.length > MAX_LENGTH_FOR_CONTEXT_COMPLETION) emptyList()
+            else nextWordSuggestions().filter { !it.isEmoji }.map { capitalize(it.word, capsMode, mDictionaryFacilitator.mainLocale) }
+        val ordered = SmartTyping.orderCompletions(typedWord, previousWord, words.map { it.word }, afterPrevious).toMutableList()
+        val best = result.ranked.firstOrNull()
+        if (best != null && (result.autoCorrect || !isKnown && best.contains(' '))) {
+            ordered.remove(best)
+            ordered.add(if (result.autoCorrect) 0 else minOf(1, ordered.size), best)
+        }
+        ordered.remove(typedWord)
+        val others = container.filter { it.isEmoji || it.wordToReplace != null }
+        container.clear()
+        ordered.mapTo(container) { infoFor(it) }
+        container.addAll(others)
+
+        val hasAutoCorrection = result.autoCorrect && isCorrectionEnabled && !wordComposer.hasDigits()
+            && !(wordComposer.isMostlyCaps && !wordComposer.isAllUpperCase)
+        return !isKnown to hasAutoCorrection
+    }
+
+    private val smartTypingLexicon = object : SmartTyping.Lexicon {
+        override fun frequency(word: String) = mDictionaryFacilitator.getWordFrequency(word)
+        override fun frequencyIgnoringCaseAndAccents(word: String) = mDictionaryFacilitator.getWordFrequencyIgnoringCaseAndAccents(word)
+        override fun frequencyAfter(prev: String, word: String) = mDictionaryFacilitator.getWordFrequencyAfter(prev, word)
+    }
+
+    // the key positions of the last used keyboard
+    @Volatile private var smartTypingGeometry: Pair<Keyboard, SmartTyping.Geometry>? = null
+
+    private fun geometryOf(keyboard: Keyboard): SmartTyping.Geometry {
+        smartTypingGeometry?.let { if (it.first === keyboard) return it.second }
+        val geometry = SmartTyping.Geometry(keyboard.mMostCommonKeyWidth.toFloat(), keyboard.mMostCommonKeyHeight.toFloat())
+        keyboard.sortedKeys.forEach {
+            geometry.addKey(it.code, it.x.toFloat(), it.y.toFloat(), it.width.toFloat(), it.height.toFloat())
+        }
+        smartTypingGeometry = keyboard to geometry
+        return geometry
     }
 
     // returns [allowsToBeAutoCorrected, hasAutoCorrection]
@@ -400,6 +477,10 @@ class Suggest(private val mDictionaryFacilitator: DictionaryFacilitator) {
 
         // Close to -2**31
         private const val SUPPRESS_SUGGEST_THRESHOLD = -2000000000
+
+        // auto-correction threshold for the default confidence, see SettingsValues
+        private const val DEFAULT_THRESHOLD = 0.188f
+        private const val MAX_LENGTH_FOR_CONTEXT_COMPLETION = 4
 
         private const val MAXIMUM_AUTO_CORRECT_LENGTH_FOR_GERMAN = 12
         // TODO: should we add Finnish here?
