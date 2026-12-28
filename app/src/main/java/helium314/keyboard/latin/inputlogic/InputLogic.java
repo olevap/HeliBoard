@@ -111,6 +111,9 @@ public final class InputLogic {
     }
 
     public LastComposedWord mLastComposedWord = LastComposedWord.NOT_A_COMPOSED_WORD;
+    // Tastiera BB: last correction made by fixTextWithPreviousWords, and the last one undone with backspace
+    private String mLastPhraseFix = null;
+    private String mRejectedPhraseFix = null;
     // This has package visibility so it can be accessed from InputLogicHandler.
     /* package */ final WordComposer mWordComposer;
     public final RichInputConnection mConnection;
@@ -161,6 +164,8 @@ public final class InputLogic {
      * @param settingsValues the current settings values
      */
     public void startInput(String combiningSpec, SettingsValues settingsValues) {
+        mLastPhraseFix = null;
+        mRejectedPhraseFix = null;
         mConnection.onStartInput();
         if (!mWordComposer.getTypedWord().isEmpty()) {
             // For messaging apps that offer send button, the IME does not get the opportunity
@@ -1901,6 +1906,7 @@ public final class InputLogic {
         final CharSequence originallyTypedWord = mLastComposedWord.mTypedWord;
         final CharSequence committedWord = mLastComposedWord.mCommittedWord;
         final String committedWordString = committedWord.toString();
+        if (committedWordString.equals(mLastPhraseFix)) mRejectedPhraseFix = mLastPhraseFix; // don't insist
         final int cancelLength = committedWord.length();
         final String separatorString = mLastComposedWord.mSeparatorString;
         // If our separator is a space, we won't actually commit it,
@@ -2389,10 +2395,16 @@ public final class InputLogic {
         if (TextUtils.isEmpty(before)) return;
         final String text = before.toString();
         final String fixed = SmartTyping.fixTextBeforeCursor(text);
-        if (fixed == null || fixed.length() > text.length()) return;
+        if (fixed == null || fixed.length() > text.length() || fixed.equals(mRejectedPhraseFix)) return;
         mConnection.deleteTextBeforeCursor(fixed.length());
         mConnection.commitText(fixed, 1);
-        mLastComposedWord.deactivate(); // more than one word changed, so the last one can't be reverted alone
+        mLastPhraseFix = fixed;
+        // backspace now brings back all the words that were changed, not only the last one
+        final LastComposedWord last = mLastComposedWord;
+        last.deactivate();
+        if (last == LastComposedWord.NOT_A_COMPOSED_WORD) return;
+        mLastComposedWord = new LastComposedWord(last.mEvents, last.mInputPointers, text.substring(text.length() - fixed.length()),
+                fixed, last.mSeparatorString, last.mNgramContext, last.mCapitalizedMode);
     }
 
     /** Tastiera BB: commit a word-processor style correction (accents, double capitals, caps lock). */

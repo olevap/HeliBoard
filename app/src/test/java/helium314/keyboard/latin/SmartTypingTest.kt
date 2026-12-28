@@ -25,7 +25,7 @@ class SmartTypingTest {
     }
 
     @BeforeTest fun setPlaces() =
-        SmartTyping.setPlaces(listOf("# commento", "Roma\t5", "Barisciano\t3", "Rocca di Mezzo\t2", "Prato\t4"))
+        SmartTyping.setPlaces(listOf("# commento", "Roma\t5", "Barisciano\t3", "Rocca di Mezzo\t2", "Prato\t4", "La Cassa\t1?", "La Spezia\t4"))
 
     private fun rank(typed: String, prev: String? = null, known: Boolean = false, candidates: List<String> = emptyList()) =
         SmartTyping.rank(typed, null, null, prev, candidates, known, geometry, lexicon, 1.0)!!
@@ -56,5 +56,21 @@ class SmartTypingTest {
         assertEquals("è stata", SmartTyping.fixTextBeforeCursor("la riunione e stata"))
         assertNull(SmartTyping.fixTextBeforeCursor("vado a Rocca di Mezzo"))
         assertNull(SmartTyping.fixTextBeforeCursor("un bel prato"))
+    }
+
+    @Test fun `common words are not towns`() {
+        assertNull(SmartTyping.fixTextBeforeCursor("dov'è la cassa"))
+        assertNull(SmartTyping.fixTextBeforeCursor("la cassa"))
+        assertFalse(rank("cassa", "la", known = true).autoCorrect)
+        assertEquals("La Cassa", SmartTyping.fixTextBeforeCursor("abito a la cassa"))
+        assertEquals("La Cassa", SmartTyping.fixTextBeforeCursor("comune di la cassa"))
+        assertEquals("La Spezia", SmartTyping.fixTextBeforeCursor("bella la spezia"))
+    }
+
+    @Test fun `stato can be a noun`() {
+        assertNull(SmartTyping.fixTextBeforeCursor("tra mercato e stato"))
+        assertNull(SmartTyping.fixTextBeforeCursor("mercato e stato sociale"))
+        assertEquals("è stato", SmartTyping.fixTextBeforeCursor("dove e stato"))
+        assertEquals("è stato fatto", SmartTyping.fixTextBeforeCursor("il lavoro e stato fatto"))
     }
 }

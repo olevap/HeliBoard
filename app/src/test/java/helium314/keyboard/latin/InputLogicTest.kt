@@ -28,6 +28,7 @@ import helium314.keyboard.latin.inputlogic.SpaceState
 import helium314.keyboard.latin.settings.Settings
 import helium314.keyboard.latin.suggestions.SuggestedWords
 import helium314.keyboard.latin.suggestions.SuggestedWordInfo
+import helium314.keyboard.latin.suggestions.SmartTyping
 import helium314.keyboard.latin.utils.ScriptUtils
 import helium314.keyboard.latin.utils.SubtypeSettings
 import helium314.keyboard.latin.utils.getTimestampFormatter
@@ -664,6 +665,21 @@ class InputLogicTest {
         getAutocorrectedWithSpaceAfter("hello", "hullo")
         functionalKeyPress(KeyCode.DELETE)
         assertEquals("hello", text)
+    }
+
+    @Test fun phraseFixCanBeUndone() { // Tastiera BB
+        latinIME.switchToSubtype(SubtypeSettings.getResourceSubtypesForLocale("it".constructLocale()).first())
+        SmartTyping.setPlaces(listOf("Rocca di Mezzo\t2"))
+        setInputType(InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_AUTO_CORRECT)
+        setText("vado a rocca di ")
+        chainInput("mezzo")
+        getAutocorrectedWithSpaceAfter("mezzo", "mezzo")
+        assertEquals("vado a Rocca di Mezzo ", text)
+        functionalKeyPress(KeyCode.DELETE)
+        assertEquals("vado a rocca di mezzo", text)
+        // don't correct it again
+        getAutocorrectedWithSpaceAfter("mezzo", "mezzo")
+        assertEquals("vado a rocca di mezzo ", text)
     }
 
     @Test fun `remove glide typing word on delete`() {

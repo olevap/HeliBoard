@@ -10,6 +10,7 @@ permissions:
 
 jobs:
   build:
+    needs: typing-test # niente release se la correzione è rotta
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -68,7 +69,7 @@ jobs:
       - name: Prova la correzione intelligente
         run: |
           chmod +x gradlew
-          ./gradlew testDebugUnitTest --tests '*SmartTypingTest*'
+          ./gradlew testDebugUnitTest --tests '*SmartTypingTest*' --tests '*InputLogicTest.phraseFix*'
 
   grammar-test:
     # prova LanguageTool su un vero Android (emulatore), con la build debug minimizzata come la release

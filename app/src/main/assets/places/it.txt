@@ -1,4 +1,5 @@
 # Comuni italiani (dati ISTAT, progetto comuni-json, licenza MIT): nome<TAB>importanza 0-5
+# "?" = sono anche parole comuni ("la cassa"): maiuscole solo dopo "a", "da", "via", "comune di"
 Abano Terme	2
 Abbadia Cerreto	0
 Abbadia Lariana	1
@@ -1119,7 +1120,7 @@ Camerana	0
 Camerano	2
 Camerano Casasco	0
 Camerata Cornello	0
-Camerata Nuova	0
+Camerata Nuova	0?
 Camerata Picena	1
 Cameri	2
 Camerino	2
@@ -1270,7 +1271,7 @@ Capitignano	2
 Capizzi	1
 Capizzone	0
 Capo d'Orlando	2
-Capo di Ponte	1
+Capo di Ponte	1?
 Capodimonte	1
 Capodrise	2
 Capoliveri	1
@@ -1282,7 +1283,7 @@ Capoterra	3
 Capovalle	0
 Cappadocia	2
 Cappella Cantone	0
-Cappella Maggiore	1
+Cappella Maggiore	1?
 Cappella de' Picenardi	0
 Cappelle sul Tavo	3
 Capracotta	0
@@ -2209,7 +2210,7 @@ Collesalvetti	2
 Collesano	1
 Colletorto	1
 Collevecchio	1
-Colli Verdi	0
+Colli Verdi	0?
 Colli a Volturno	0
 Colli al Metauro	2
 Colli del Tronto	1
@@ -2733,7 +2734,7 @@ Filottrano	2
 Finale Emilia	2
 Finale Ligure	2
 Fino Mornasco	2
-Fino del Monte	0
+Fino del Monte	0?
 Fiorano Canavese	0
 Fiorano Modenese	2
 Fiorano al Serio	1
@@ -2794,7 +2795,7 @@ Fontanigorda	0
 Fontanile	0
 Fontaniva	2
 Fonte	2
-Fonte Nuova	3
+Fonte Nuova	3?
 Fontecchio	2
 Fontechiari	0
 Fontegreca	0
@@ -2825,8 +2826,8 @@ Formigliana	0
 Fornace	0
 Fornelli	1
 Forni Avoltri	0
-Forni di Sopra	0
-Forni di Sotto	0
+Forni di Sopra	0?
+Forni di Sotto	0?
 Forno Canavese	1
 Fornovo San Giovanni	1
 Fornovo di Taro	2
@@ -3349,15 +3350,15 @@ Joppolo	1
 Joppolo Giancaxio	0
 Jovençan	0
 L'Aquila	5
-La Cassa	1
-La Loggia	2
+La Cassa	1?
+La Loggia	2?
 La Maddalena	2
 La Magdeleine	0
-La Morra	1
+La Morra	1?
 La Salle	1
 La Spezia	4
 La Thuile	0
-La Valle	0
+La Valle	0?
 La Valle Agordina	0
 La Valletta Brianza	1
 Labico	2
@@ -4643,9 +4644,9 @@ Ollolai	0
 Ollomont	0
 Olmedo	1
 Olmeneta	0
-Olmo Gentile	0
+Olmo Gentile	0?
 Olmo al Brembo	0
-Oltre il Colle	0
+Oltre il Colle	0?
 Oltressenda Alta	0
 Oltrona di San Mamette	1
 Olzai	0
@@ -4971,8 +4972,8 @@ Perosa Canavese	0
 Perrero	0
 Persico Dosimo	1
 Pertengo	0
-Pertica Alta	0
-Pertica Bassa	0
+Pertica Alta	0?
+Pertica Bassa	0?
 Pertosa	0
 Pertusio	0
 Perugia	4
@@ -5670,7 +5671,7 @@ Rocca Canterano	0
 Rocca Cigliè	0
 Rocca Grimalda	0
 Rocca Imperiale	1
-Rocca Massima	0
+Rocca Massima	0?
 Rocca Pia	2
 Rocca Pietore	0
 Rocca Priora	2
@@ -7204,8 +7205,8 @@ Tradate	2
 Tramatza	0
 Trambileno	0
 Tramonti	1
-Tramonti di Sopra	0
-Tramonti di Sotto	0
+Tramonti di Sopra	0?
+Tramonti di Sotto	0?
 Tramutola	1
 Trana	1
 Trani	3
@@ -7225,7 +7226,7 @@ Traversetolo	2
 Traves	0
 Travesio	1
 Travo	1
-Tre Ville	0
+Tre Ville	0?
 Trebaseleghe	2
 Trebisacce	2
 Trecase	2
@@ -7429,7 +7430,7 @@ Vallada Agordina	0
 Vallanzengo	0
 Vallarsa	0
 Vallata	1
-Valle Agricola	0
+Valle Agricola	0?
 Valle Aurina	2
 Valle Cannobina	0
 Valle Castellana	2
@@ -7671,12 +7672,12 @@ Villa Carcina	2
 Villa Castelli	2
 Villa Celiera	2
 Villa Collemandina	0
-Villa Cortese	2
+Villa Cortese	2?
 Villa Estense	1
 Villa Faraldi	0
 Villa Guardia	2
 Villa Lagarina	1
-Villa Latina	0
+Villa Latina	0?
 Villa Literno	2
 Villa Minozzo	1
 Villa San Giovanni	2
@@ -7690,12 +7691,12 @@ Villa Santa Lucia degli Abruzzi	2
 Villa Santa Maria	2
 Villa Santina	1
 Villa Santo Stefano	1
-Villa Verde	0
+Villa Verde	0?
 Villa d'Adda	1
 Villa d'Almè	2
 Villa d'Ogna	1
-Villa del Bosco	0
-Villa del Conte	2
+Villa del Bosco	0?
+Villa del Conte	2?
 Villa di Briano	2
 Villa di Chiavenna	0
 Villa di Serio	2

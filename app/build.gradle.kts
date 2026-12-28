@@ -60,8 +60,8 @@ android {
         applicationId = "olevap.tastierabb"
         minSdk = 26 // Tastiera BB: niente desugaring dei metodi di interfaccia, che rompeva fastutil (LanguageTool)
         targetSdk = 37
-        versionCode = 4308
-        versionName = "4.3-bb8"
+        versionCode = 4309
+        versionName = "4.3-bb9"
         ndk {
             abiFilters.clear()
             abiFilters.addAll(listOf("arm64-v8a")) // Tastiera BB: solo telefoni a 64 bit (CMF Phone 1, P40)

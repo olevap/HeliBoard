@@ -112,6 +112,14 @@ public final class SmartTyping {
     /** dopo queste parole "e" è quasi sempre "è" */
     private static final Set<String> BEFORE_VERB = new HashSet<>(Arrays.asList("non", "mi", "ti", "ci", "vi", "gli",
             "ne", "lo", "chi", "qual", "dov", "com", "cos"));
+    /** dopo queste parole "e stato" è sempre "è stato" */
+    private static final Set<String> BEFORE_HAS_BEEN = new HashSet<>(Arrays.asList("non", "mi", "ti", "ci", "vi", "gli",
+            "ne", "lui", "chi", "che", "cosa", "come", "dove", "quando", "perché", "questo", "quello", "c'", "ce", "se",
+            "mai", "sempre", "già", "poi", "anche", "ieri", "oggi", "invece", "forse"));
+    private static final Set<String> AFTER_HAS_BEEN = new HashSet<>(Arrays.asList("un", "uno", "una", "molto", "bello",
+            "bellissimo", "brutto", "bravo", "bravissimo", "difficile", "facile", "davvero", "proprio", "fatto", "detto",
+            "messo", "preso", "scritto", "letto", "visto", "chiuso", "aperto", "deciso", "scelto", "risolto", "rimosso",
+            "perso", "speso", "corretto", "rotto", "ucciso", "trasmesso", "ammesso", "promosso", "prodotto", "tolto"));
     /** nomi comuni che dopo "via", "piazza"... diventano il nome della strada */
     private static final Map<String, String> STREET_NAMES = new HashMap<>();
     static {
@@ -136,13 +144,16 @@ public final class SmartTyping {
     private static volatile Map<String, String> placeParts = Collections.emptyMap();
     /** comuni di più parole, in minuscolo: "rocca di mezzo" -> "Rocca di Mezzo" */
     private static volatile Map<String, String> longPlaces = Collections.emptyMap();
+    /** comuni di più parole che sono anche parole comuni: "la cassa", "oltre il colle" */
+    private static volatile Set<String> ambiguousPlaces = Collections.emptySet();
     private static final int[] PLACE_FREQUENCY = {75, 88, 100, 114, 130, 145};
 
-    /** Righe "nome TAB importanza (0-5)"; quelle che iniziano con # sono commenti. */
+    /** Righe "nome TAB importanza (0-5)", più "?" se il nome è fatto di parole comuni; quelle che iniziano con # sono commenti. */
     public static void setPlaces(Collection<String> lines) {
         final Map<String, Place> byKey = new HashMap<>(lines.size() * 2);
         final Map<String, String> parts = new HashMap<>();
         final Map<String, String> longNames = new HashMap<>();
+        final Set<String> ambiguous = new HashSet<>();
         for (String line : lines) {
             final int tab = line.indexOf('\t');
             if (tab <= 0 || line.charAt(0) == '#') continue;
@@ -151,18 +162,20 @@ public final class SmartTyping {
             byKey.put(placeKey(name), new Place(name, PLACE_FREQUENCY[rank]));
             final String[] words = name.split(" ");
             if (words.length > 1) longNames.put(strip(name), name);
+            if (line.endsWith("?")) ambiguous.add(strip(name));
             if (words.length > 2 && words[0].startsWith("San")) { // "San Demetrio ne' Vestini" si scrive San Demetrio
                 final String shortName = words[0] + " " + words[1];
                 byKey.putIfAbsent(placeKey(shortName), new Place(shortName, PLACE_FREQUENCY[rank]));
                 longNames.putIfAbsent(strip(shortName), shortName);
             }
-            for (int i = 1; i < words.length; i++) {
+            for (int i = 1; i < words.length && !line.endsWith("?"); i++) {
                 if (Character.isUpperCase(words[i].charAt(0)))
                     parts.put(strip(words[i - 1]) + " " + strip(words[i]), words[i]);
             }
         }
         places = byKey;
         placeParts = parts;
+        ambiguousPlaces = ambiguous;
         longPlaces = longNames;
     }
 
@@ -193,10 +206,14 @@ public final class SmartTyping {
      * @return il testo giusto, con lo stesso numero di lettere, o null se non c'è nulla da cambiare
      */
     public static String fixWithPreviousWords(String typed, List<String> previousWords) {
-        if (previousWords.size() > 1 && "e".equals(previousWords.get(0))
-                && !"chiesa".equalsIgnoreCase(previousWords.get(1)) // "chiesa e stato"
-                && (typed.equals("stata") || typed.equals("stato") || typed.equals("stati")))
+        if (previousWords.size() > 1 && "e".equals(previousWords.get(0)) && previousWords.get(1) != null
+                && (typed.equals("stata") || (typed.equals("stato") || typed.equals("stati"))
+                    && BEFORE_HAS_BEEN.contains(previousWords.get(1).toLowerCase(Locale.ITALIAN))))
             return "è " + typed;
+        // "mercato e stato" può essere giusto: dopo un nome si decide con la parola che segue, "il lavoro e stato fatto"
+        if (previousWords.size() > 2 && "stato".equals(previousWords.get(0)) && "e".equals(previousWords.get(1))
+                && previousWords.get(2) != null && isAfterHasBeen(typed))
+            return "è stato " + typed;
         // città che sono anche parole comuni: "abito a prato", "comune di fossa"
         if (previousWords.size() > 1 && previousWords.get(0) != null && previousWords.get(1) != null) {
             final Place place = places.get(placeKey(typed));
@@ -216,9 +233,27 @@ public final class SmartTyping {
             if (word == null || word.isEmpty()) break;
             text = word + " " + text;
             final String name = names.get(strip(text));
-            if (name != null && !name.equals(text)) found = name;
+            if (name == null || name.equals(text)) continue;
+            if (ambiguousPlaces.contains(strip(text)) && !isPlaceContext(previousWords, i + 1)) continue;
+            found = name;
         }
         return found;
+    }
+
+    /** true se le parole da index in poi annunciano di sicuro un luogo: "a", "da", "via", "comune di" */
+    private static boolean isPlaceContext(List<String> previousWords, int index) {
+        final String near = index < previousWords.size() ? previousWords.get(index) : null;
+        if (near == null) return false;
+        final String before = near.toLowerCase(Locale.ITALIAN);
+        if (before.equals("a") || before.equals("ad") || before.equals("da") || STREETS.contains(before)) return true;
+        final String far = index + 1 < previousWords.size() ? previousWords.get(index + 1) : null;
+        return before.equals("di") && "comune".equalsIgnoreCase(far);
+    }
+
+    /** parole che possono seguire "è stato" ma non il nome "stato": "fatto", "deciso", "bello", "un" */
+    private static boolean isAfterHasBeen(String word) {
+        return AFTER_HAS_BEEN.contains(word)
+                || word.length() > 4 && (word.endsWith("ato") || word.endsWith("uto") || word.endsWith("ito"));
     }
 
     public static boolean hasPlaces() {
