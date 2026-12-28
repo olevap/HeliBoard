@@ -668,12 +668,12 @@ class InputLogicTest {
     }
 
     @Test fun phraseFixCanBeUndone() { // Tastiera BB
-        latinIME.switchToSubtype(SubtypeSettings.getResourceSubtypesForLocale("it".constructLocale()).first())
         SmartTyping.setPlaces(listOf("Rocca di Mezzo\t2"))
         setInputType(InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_AUTO_CORRECT)
         setText("vado a rocca di ")
+        latinIME.switchToSubtype(SubtypeSettings.getResourceSubtypesForLocale("it".constructLocale()).first()) // after setText, which resets it
+        assertEquals("it", settingsValues.mLocale.language)
         chainInput("mezzo")
-        println("DIAG ${settingsValues.mLocale} smart=${settingsValues.mSmartSpacing} auto=${settingsValues.mAutoCorrectEnabled} composing=$composingText fix=${SmartTyping.fixTextBeforeCursor(text)}")
         getAutocorrectedWithSpaceAfter("mezzo", "mezzo")
         assertEquals("vado a Rocca di Mezzo ", text)
         functionalKeyPress(KeyCode.DELETE)
