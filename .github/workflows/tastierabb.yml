@@ -2,7 +2,7 @@ name: Tastiera BB APK
 
 on:
   push:
-    branches: [ main, spazi-intelligenti ]
+    branches: [ main ]
   workflow_dispatch:
 
 permissions:
@@ -27,9 +27,6 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleRelease
 
-      - name: Prova la correzione intelligente
-        run: ./gradlew testRunTestsUnitTest --tests '*SmartTypingTest*'
-
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
@@ -53,6 +50,25 @@ jobs:
           name: reports
           path: '*/build/reports'
         if: ${{ failure() }}
+
+  typing-test:
+    # prova la correzione intelligente (spazi, comuni, indirizzi)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - uses: gradle/actions/setup-gradle@v3
+
+      - name: Prova la correzione intelligente
+        run: |
+          chmod +x gradlew
+          ./gradlew testRunTestsUnitTest --tests '*SmartTypingTest*'
 
   grammar-test:
     # prova LanguageTool su un vero Android (emulatore), con la build debug minimizzata come la release
