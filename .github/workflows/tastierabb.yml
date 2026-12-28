@@ -61,7 +61,7 @@ jobs:
       - name: Set up JDK
         uses: actions/setup-java@v4
         with:
-          java-version: '17'
+          java-version: '21' # lo chiede Robolectric per simulare Android 16
           distribution: 'temurin'
 
       - uses: gradle/actions/setup-gradle@v3
@@ -70,6 +70,13 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew testDebugUnitTest --tests '*SmartTypingTest*' --tests '*InputLogicTest.phraseFix*'
+
+      - name: Archive reports for failed job
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports
+          path: 'app/build/test-results'
+        if: ${{ failure() }}
 
   grammar-test:
     # prova LanguageTool su un vero Android (emulatore), con la build debug minimizzata come la release
