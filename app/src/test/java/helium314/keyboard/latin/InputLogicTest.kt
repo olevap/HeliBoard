@@ -673,6 +673,7 @@ class InputLogicTest {
         setInputType(InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_AUTO_CORRECT)
         setText("vado a rocca di ")
         chainInput("mezzo")
+        println("DIAG ${settingsValues.mLocale} smart=${settingsValues.mSmartSpacing} auto=${settingsValues.mAutoCorrectEnabled} composing=$composingText fix=${SmartTyping.fixTextBeforeCursor(text)}")
         getAutocorrectedWithSpaceAfter("mezzo", "mezzo")
         assertEquals("vado a Rocca di Mezzo ", text)
         functionalKeyPress(KeyCode.DELETE)

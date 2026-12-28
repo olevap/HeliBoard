@@ -71,6 +71,10 @@ jobs:
           chmod +x gradlew
           ./gradlew testDebugUnitTest --tests '*SmartTypingTest*' --tests '*InputLogicTest.phraseFix*'
 
+      - name: Mostra gli errori dei test
+        run: grep -rhE -A3 "<failure|DIAG" app/build/test-results | cut -c1-400 | head -60
+        if: ${{ failure() }}
+
       - name: Archive reports for failed job
         uses: actions/upload-artifact@v4
         with:
